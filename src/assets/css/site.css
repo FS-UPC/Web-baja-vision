@@ -408,6 +408,12 @@ main { display: block; padding-bottom: 3rem; }
 .box { border: 2px solid var(--border-soft); border-radius: var(--radius); padding: 1.25rem 1.5rem; background: var(--bg); margin-block: 1.5rem; }
 .box > :last-child { margin-bottom: 0; }
 .box > h2:first-child, .box > h3:first-child { margin-top: 0; }
+.box--brand { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-start; }
+.box--brand > div { flex: 1 1 18rem; }
+.box--brand > div > :first-child { margin-top: 0; }
+.box--brand > div > :last-child { margin-bottom: 0; }
+.brand-tile { display: inline-grid; place-items: center; width: 4.5rem; height: 4.5rem; flex: none; border-radius: 1rem; background: var(--brand); }
+.brand-tile svg { width: 2.75rem; height: 2.75rem; fill: #fff; }
 .in-brief { border: 3px solid var(--zone, var(--primary)); background: var(--bg); font-size: 1.15rem; }
 .in-brief h2 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.4rem; }
 .in-brief li + li { margin-top: 0.6em; }
@@ -701,7 +707,7 @@ legend { font-weight: 700; padding: 0 0.3rem; }
   .main-nav a .dot { border: 2px solid CanvasText; }
   .steps > li::before { border: 2px solid CanvasText; color: CanvasText; background: Canvas; }
   .bar span { background: Highlight; forced-color-adjust: none; }
-  .flag, .logo-tile, .swatch, .qr-box__code, .sim__view { forced-color-adjust: none; }
+  .flag, .logo-tile, .brand-tile, .swatch, .qr-box__code, .sim__view { forced-color-adjust: none; }
   .btn[aria-pressed="true"], .seg input:checked + span, .tool-link[aria-current] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
   .main-nav a[aria-current] { border-color: Highlight; }
   a:focus-visible, .zone-card__links a:focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
