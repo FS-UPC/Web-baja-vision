@@ -408,12 +408,9 @@ main { display: block; padding-bottom: 3rem; }
 .box { border: 2px solid var(--border-soft); border-radius: var(--radius); padding: 1.25rem 1.5rem; background: var(--bg); margin-block: 1.5rem; }
 .box > :last-child { margin-bottom: 0; }
 .box > h2:first-child, .box > h3:first-child { margin-top: 0; }
-.box--brand { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-start; }
-.box--brand > div { flex: 1 1 18rem; }
-.box--brand > div > :first-child { margin-top: 0; }
-.box--brand > div > :last-child { margin-bottom: 0; }
-.brand-tile { display: inline-grid; place-items: center; width: 4.5rem; height: 4.5rem; flex: none; border-radius: 1rem; background: var(--brand); }
-.brand-tile svg { width: 2.75rem; height: 2.75rem; fill: #fff; }
+.heading-brand { display: flex; align-items: center; gap: 0.5rem; }
+.brand-tile { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; flex: none; border-radius: 0.3em; background: var(--brand); }
+.brand-tile svg { width: 0.85em; height: 0.85em; fill: #fff; }
 .in-brief { border: 3px solid var(--zone, var(--primary)); background: var(--bg); font-size: 1.15rem; }
 .in-brief h2 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.4rem; }
 .in-brief li + li { margin-top: 0.6em; }
