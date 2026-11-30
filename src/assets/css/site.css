@@ -598,8 +598,6 @@ label { font-weight: 700; }
 .choice { font-weight: 400; }
 fieldset { border: 2px solid var(--border-soft); border-radius: var(--radius); padding: 0.75rem 1rem 1rem; margin: 0 0 1.25rem; min-width: 0; }
 legend { font-weight: 700; padding: 0 0.3rem; }
-.feedback { max-width: 44rem; }
-.feedback .note { display: block; margin-top: 0.3rem; }
 
 /* Assistent de recursos */
 .assistant { max-width: 52rem; }

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Take part in user testing · Low Vision Network</title>
-<meta name="description" content="An accessible form for participants and any user to evaluate the website before launch: compatibility with assistive technology, legibility and content.">
+<title>Take part in user testing · Baixa visió en xarxa</title>
+<meta name="description" content="How to take part in testing the website before launch: feedback form and WhatsApp channel with project updates.">
 <meta name="theme-color" content="#0a3a6b">
-<meta property="og:title" content="Take part in user testing · Low Vision Network">
-<meta property="og:description" content="An accessible form for participants and any user to evaluate the website before launch: compatibility with assistive technology, legibility and content.">
+<meta property="og:title" content="Take part in user testing · Baixa visió en xarxa">
+<meta property="og:description" content="How to take part in testing the website before launch: feedback form and WhatsApp channel with project updates.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <link rel="alternate" hreflang="ca" href="../ca/validacio.html">
@@ -147,7 +147,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <a class="brand" href="index.html">
       <svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M5 32C12 19.5 21.5 13 32 13s20 6.5 27 19c-7 12.5-16.5 19-27 19S12 44.5 5 32z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="10.5" fill="currentColor"/><circle cx="32" cy="32" r="4" fill="none" stroke="var(--bg)" stroke-width="2.5"/><circle cx="5" cy="32" r="4.5" fill="currentColor"/><circle cx="59" cy="32" r="4.5" fill="currentColor"/><circle cx="32" cy="13" r="4.5" fill="currentColor"/><circle cx="32" cy="51" r="4.5" fill="currentColor"/></svg>
       <span>
-        <span class="brand__name">Low Vision Network</span>
+        <span class="brand__name" lang="ca">Baixa visió en xarxa</span>
         <span class="brand__tag">Accessible knowledge about low vision</span>
       </span>
     </a>
@@ -200,84 +200,18 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
       <li>Whether you find what you are looking for in one or two clicks.</li>
       <li>Whether the content is clear, useful and realistic.</li>
     </ul>
-    <p>All questions are optional except those marked as required. We do not ask for your name.</p>
   </section>
 
-  <section aria-labelledby="formulari">
-    <h2 id="formulari">Feedback form</h2>
-    <form class="feedback" data-feedback action="" method="post" data-email="" data-subject="Low Vision Network website testing" novalidate>
-      <div class="callout callout--small" id="fb-errors" data-errors role="alert" tabindex="-1" hidden>
-        <p><strong>Some required answers are missing.</strong> Please check the fields marked as required.</p>
-      </div>
+  <section aria-labelledby="formulari" class="box">
+    <h2 id="formulari"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg> Feedback form</h2>
+    <p>We collect feedback with a Google Forms questionnaire. It opens on Google's website and your answers go straight to the project team.</p>
+    <p class="btn-row"><a class="btn" href="https://forms.gle/WFPgvEh2wkeji5eSA"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Open the feedback form</span></a></p>
+  </section>
 
-      <fieldset>
-        <legend>Who are you? (required)</legend>
-        <label class="choice"><input type="radio" name="profile" value="patient" required> Person with low vision or blindness</label>
-        <label class="choice"><input type="radio" name="profile" value="family"> Family member or someone interested</label>
-        <label class="choice"><input type="radio" name="profile" value="professional"> Professional</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-code">Participant code, if we gave you one (optional)</label>
-        <input type="text" id="fb-code" name="code" autocomplete="off" size="10">
-      </p>
-
-      <fieldset>
-        <legend>How do you use the website? Tick all that apply.</legend>
-        <label class="choice"><input type="checkbox" name="technology" value="screen-reader"> Screen reader (VoiceOver, TalkBack, NVDA, JAWS)</label>
-        <label class="choice"><input type="checkbox" name="technology" value="braille"> Braille display</label>
-        <label class="choice"><input type="checkbox" name="technology" value="magnification"> Screen magnification or large text</label>
-        <label class="choice"><input type="checkbox" name="technology" value="os-contrast"> Operating system high-contrast mode</label>
-        <label class="choice"><input type="checkbox" name="technology" value="bar"> This website's accessibility bar</label>
-        <label class="choice"><input type="checkbox" name="technology" value="none"> No particular aid</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-device">Device and browser (optional)</label>
-        <input type="text" id="fb-device" name="device" autocomplete="off">
-        <span class="note">For example: iPhone with Safari, Windows computer with Chrome.</span>
-      </p>
-
-      <fieldset>
-        <legend>Did you find what you were looking for? (required)</legend>
-        <label class="choice"><input type="radio" name="found" value="yes" required> Yes, quickly</label>
-        <label class="choice"><input type="radio" name="found" value="partly"> Partly, or it was hard</label>
-        <label class="choice"><input type="radio" name="found" value="no"> No</label>
-      </fieldset>
-
-      <fieldset>
-        <legend>How easy is it to read with your sight or screen reader?</legend>
-        <label class="choice"><input type="radio" name="reading" value="5"> Very easy</label>
-        <label class="choice"><input type="radio" name="reading" value="4"> Easy</label>
-        <label class="choice"><input type="radio" name="reading" value="3"> So-so</label>
-        <label class="choice"><input type="radio" name="reading" value="2"> Difficult</label>
-        <label class="choice"><input type="radio" name="reading" value="1"> I could not use it</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-page">Which page or section did you try? (optional)</label>
-        <input type="text" id="fb-page" name="page" autocomplete="off">
-      </p>
-
-      <p>
-        <label for="fb-comments">What was difficult, or what would you improve? (required)</label>
-        <textarea id="fb-comments" name="comments" rows="6" required></textarea>
-      </p>
-
-      <p><button type="submit" class="btn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Send feedback</span></button></p>
-    </form>
-
-    <div class="box feedback-out" data-feedback-out hidden>
-      <h2>Thank you! One last step</h2>
-      <p>This test version does not yet have a server to receive forms. Please copy the summary and send it to the University Vision Centre.</p>
-      <p><label for="fb-summary">Summary of your feedback</label>
-        <textarea id="fb-summary" rows="8" readonly></textarea></p>
-      <div class="btn-row">
-        <button type="button" class="btn" data-copy data-done="Copied"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Copy the summary</span></button>
-        <a class="btn btn--ghost" data-mail hidden href="https://cuv.upc.edu/en/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Send by email</span></a>
-        <a class="btn btn--ghost" href="https://cuv.upc.edu/en/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>CUV contact form</span></a>
-      </div>
-    </div>
+  <section aria-labelledby="canal" class="box">
+    <h2 id="canal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg> Project WhatsApp channel</h2>
+    <p>Follow the channel for project updates and news about each test version. It is a broadcast channel: nobody can see your phone number.</p>
+    <p class="btn-row"><a class="btn btn--ghost" href="https://whatsapp.com/channel/0029Vb9mzdUEFeXdF77FfK1k"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Follow the WhatsApp channel</span></a></p>
   </section>
 </div>
 
@@ -288,7 +222,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <div class="container">
     <div class="footer-grid">
       <div>
-        <h2>Low Vision Network</h2>
+        <h2 lang="ca">Baixa visió en xarxa</h2>
         <p>An accessible, co-created digital platform that brings together, validates and humanises information on low vision and blindness for patients, families and the wider community, and professionals.</p>
       </div>
       <nav aria-labelledby="f-zones">

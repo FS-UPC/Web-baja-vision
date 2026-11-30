@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Participa en la validación · Baja visión en red</title>
-<meta name="description" content="Formulario accesible para que las personas participantes y cualquier usuario valoren la web antes del lanzamiento: compatibilidad con tecnologías de apoyo, legibilidad y contenidos.">
+<title>Participa en la validación · Baixa visió en xarxa</title>
+<meta name="description" content="Cómo participar en la validación de la web antes del lanzamiento: formulario de valoración y canal de WhatsApp con las novedades del proyecto.">
 <meta name="theme-color" content="#0a3a6b">
-<meta property="og:title" content="Participa en la validación · Baja visión en red">
-<meta property="og:description" content="Formulario accesible para que las personas participantes y cualquier usuario valoren la web antes del lanzamiento: compatibilidad con tecnologías de apoyo, legibilidad y contenidos.">
+<meta property="og:title" content="Participa en la validación · Baixa visió en xarxa">
+<meta property="og:description" content="Cómo participar en la validación de la web antes del lanzamiento: formulario de valoración y canal de WhatsApp con las novedades del proyecto.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <link rel="alternate" hreflang="ca" href="../ca/validacio.html">
@@ -147,7 +147,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <a class="brand" href="index.html">
       <svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M5 32C12 19.5 21.5 13 32 13s20 6.5 27 19c-7 12.5-16.5 19-27 19S12 44.5 5 32z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="10.5" fill="currentColor"/><circle cx="32" cy="32" r="4" fill="none" stroke="var(--bg)" stroke-width="2.5"/><circle cx="5" cy="32" r="4.5" fill="currentColor"/><circle cx="59" cy="32" r="4.5" fill="currentColor"/><circle cx="32" cy="13" r="4.5" fill="currentColor"/><circle cx="32" cy="51" r="4.5" fill="currentColor"/></svg>
       <span>
-        <span class="brand__name">Baja visión en red</span>
+        <span class="brand__name" lang="ca">Baixa visió en xarxa</span>
         <span class="brand__tag">Conocimiento accesible sobre baja visión</span>
       </span>
     </a>
@@ -200,84 +200,18 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
       <li>Si encuentras lo que buscas en uno o dos clics.</li>
       <li>Si los contenidos son claros, útiles y realistas.</li>
     </ul>
-    <p>Todas las preguntas son opcionales excepto las marcadas como obligatorias. No te pedimos el nombre.</p>
   </section>
 
-  <section aria-labelledby="formulari">
-    <h2 id="formulari">Formulario de valoración</h2>
-    <form class="feedback" data-feedback action="" method="post" data-email="" data-subject="Validación web Baja visión en red" novalidate>
-      <div class="callout callout--small" id="fb-errors" data-errors role="alert" tabindex="-1" hidden>
-        <p><strong>Falta completar alguna respuesta obligatoria.</strong> Revisa los campos marcados como obligatorios.</p>
-      </div>
+  <section aria-labelledby="formulari" class="box">
+    <h2 id="formulari"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg> Formulario de valoración</h2>
+    <p>Recogemos las opiniones con un formulario de Google Forms. Se abre en el sitio web de Google y las respuestas llegan directamente al equipo del proyecto.</p>
+    <p class="btn-row"><a class="btn" href="https://forms.gle/WFPgvEh2wkeji5eSA"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Abrir el formulario de valoración</span></a></p>
+  </section>
 
-      <fieldset>
-        <legend>¿Quién eres? (obligatorio)</legend>
-        <label class="choice"><input type="radio" name="perfil" value="paciente" required> Persona con baja visión o ceguera</label>
-        <label class="choice"><input type="radio" name="perfil" value="familiar"> Familiar o persona interesada</label>
-        <label class="choice"><input type="radio" name="perfil" value="profesional"> Profesional</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-code">Código de participante, si te lo hemos dado (opcional)</label>
-        <input type="text" id="fb-code" name="codigo" autocomplete="off" size="10">
-      </p>
-
-      <fieldset>
-        <legend>¿Cómo usas la web? Marca todo lo que corresponda.</legend>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="lector"> Lector de pantalla (VoiceOver, TalkBack, NVDA, JAWS)</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="braille"> Línea braille</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="ampliacion"> Ampliación de pantalla o letra grande</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="contraste-so"> Alto contraste del sistema operativo</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="barra"> La barra de accesibilidad de esta web</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="ninguna"> Ninguna ayuda en especial</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-device">Dispositivo y navegador (opcional)</label>
-        <input type="text" id="fb-device" name="dispositivo" autocomplete="off">
-        <span class="note">Por ejemplo: iPhone con Safari, ordenador con Windows y Chrome.</span>
-      </p>
-
-      <fieldset>
-        <legend>¿Has encontrado lo que buscabas? (obligatorio)</legend>
-        <label class="choice"><input type="radio" name="encontrado" value="si" required> Sí, rápidamente</label>
-        <label class="choice"><input type="radio" name="encontrado" value="en-parte"> En parte, o me ha costado</label>
-        <label class="choice"><input type="radio" name="encontrado" value="no"> No</label>
-      </fieldset>
-
-      <fieldset>
-        <legend>¿Cómo se lee con tu visión o tu lector?</legend>
-        <label class="choice"><input type="radio" name="lectura" value="5"> Muy bien</label>
-        <label class="choice"><input type="radio" name="lectura" value="4"> Bien</label>
-        <label class="choice"><input type="radio" name="lectura" value="3"> Regular</label>
-        <label class="choice"><input type="radio" name="lectura" value="2"> Mal</label>
-        <label class="choice"><input type="radio" name="lectura" value="1"> No la he podido usar</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-page">¿Qué página o apartado has probado? (opcional)</label>
-        <input type="text" id="fb-page" name="pagina" autocomplete="off">
-      </p>
-
-      <p>
-        <label for="fb-comments">¿Qué te ha costado o qué mejorarías? (obligatorio)</label>
-        <textarea id="fb-comments" name="comentarios" rows="6" required></textarea>
-      </p>
-
-      <p><button type="submit" class="btn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Enviar la valoración</span></button></p>
-    </form>
-
-    <div class="box feedback-out" data-feedback-out hidden>
-      <h2>¡Gracias! Un último paso</h2>
-      <p>Esta versión de pruebas todavía no tiene un servidor que reciba los formularios. Copia el resumen y envíalo al Centre Universitari de la Visió.</p>
-      <p><label for="fb-summary">Resumen de tu valoración</label>
-        <textarea id="fb-summary" rows="8" readonly></textarea></p>
-      <div class="btn-row">
-        <button type="button" class="btn" data-copy data-done="Copiado"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Copiar el resumen</span></button>
-        <a class="btn btn--ghost" data-mail hidden href="https://cuv.upc.edu/es/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Enviarlo por correo</span></a>
-        <a class="btn btn--ghost" href="https://cuv.upc.edu/es/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Formulario de contacto del CUV</span></a>
-      </div>
-    </div>
+  <section aria-labelledby="canal" class="box">
+    <h2 id="canal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg> Canal de WhatsApp del proyecto</h2>
+    <p>Sigue el canal para recibir información actualizada del proyecto y las novedades de cada versión de pruebas. Es un canal de difusión: nadie puede ver tu número de teléfono.</p>
+    <p class="btn-row"><a class="btn btn--ghost" href="https://whatsapp.com/channel/0029Vb9mzdUEFeXdF77FfK1k"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Seguir el canal de WhatsApp</span></a></p>
   </section>
 </div>
 
@@ -288,7 +222,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <div class="container">
     <div class="footer-grid">
       <div>
-        <h2>Baja visión en red</h2>
+        <h2 lang="ca">Baixa visió en xarxa</h2>
         <p>Plataforma digital accesible y cocreada que reúne, valida y humaniza la información sobre baja visión y ceguera para pacientes, familiares e interesados, y profesionales.</p>
       </div>
       <nav aria-labelledby="f-zones">

@@ -23,8 +23,6 @@ python3 build.py
 BASE_URL=https://domini-definitiu.cat python3 build.py
 # Entorn de proves per a la validació participativa (REQ-12): avís visible, noindex i robots.txt que bloqueja cercadors
 STAGING=1 BASE_URL=https://proves.domini.cat python3 build.py
-# Opcional: on s'envia el formulari de validació (POST) o correu alternatiu
-FEEDBACK_ENDPOINT=https://... FEEDBACK_EMAIL=adreca@upc.edu python3 build.py
 ```
 
 El script comprova automàticament: enllaços interns i ancoratges, identificadors duplicats, imatges sense `alt`, jerarquia d'encapçalaments dins de `<main>` (un sol h1, sense salts, fins a h3) i que cap `<video>` es publiqui sense subtítols ni transcripció. També genera l'índex de l'assistent de recursos (`dist/assets/js/index-<idioma>.js`).
@@ -97,7 +95,7 @@ Els noms de fitxer en castellà i anglès són a `src/i18n.json`. Els identifica
 | REQ-09 Societat | Pàgina 2.4 (escoles, «Inclusió a la diversitat», bastó blanc). |
 | REQ-10 Derivació | Pàgina 3.1 (mapa per a oftalmologia, CAP, optometria i treball social; comunicació del diagnòstic; urgències). |
 | REQ-11 Caselles | Pàgina 3.2: caselles → PDF accessible unificat (impressió del navegador) + codi QR al paquet del pacient. Sense servidor ni dades personals. |
-| REQ-12 Validació | `STAGING=1`, pàgina «Participa en la validació» amb formulari accessible (opcionalment enviat a `FEEDBACK_ENDPOINT`). |
+| REQ-12 Validació | `STAGING=1`, pàgina «Participa en la validació» amb l'enllaç al formulari de Google Forms del projecte i al canal públic de WhatsApp (`VALIDATION_FORM_URL` i `WHATSAPP_CHANNEL_URL` a `build.py`). |
 
 ## Accessibilitat
 
@@ -115,7 +113,7 @@ Els noms de fitxer en castellà i anglès són a `src/i18n.json`. Els identifica
 4. **Directori validat de professionals** (optometristes, rehabilitadors, psicòlegs): l'informe el demana, però no s'hi ha posat cap nom fins que l'equip el validi.
 5. **Cites anònimes** de la pàgina 1.4: són idees de les sessions resumides amb paraules nostres. Cal confirmar amb l'IP que es poden publicar així.
 6. **COOOC:** s'ha afegit com a entitat col·laboradora amb el seu logotip oficial (l'informe el cita com a «Col·laboració COOOC» i seu de les sessions). Cal confirmar-ho i demanar permís d'ús del logotip.
-7. **Formulari de validació:** sense `FEEDBACK_ENDPOINT` mostra un resum per copiar i enviar al CUV. Cal decidir on es recullen les respostes (servidor de la UPC, formulari institucional…) i, si s'hi desen dades, revisar-ho amb protecció de dades.
+7. **Formulari de validació:** les respostes es recullen amb el Google Forms de l'IP i les novetats es difonen pel canal de WhatsApp del projecte. Cal revisar amb protecció de dades el que demani el formulari.
 8. **Directori d'apps** (pàgina 1.3): orientatiu, revisat al novembre de 2026; cal revisar-lo periòdicament.
 9. **Logotip de la Fundació Punt de Vista:** només hi ha una versió petita (118×90 px) a pdvista.org; cal demanar-los una versió vectorial o d'alta resolució i permís d'ús.
 10. **Fotografies de l'equip, logotips de l'AGAUR/Generalitat, CUV/FOOT i contacte:** continuen pendents com a la versió anterior.

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Participa en la validació · Baixa visió en xarxa</title>
-<meta name="description" content="Formulari accessible perquè les persones participants i qualsevol usuari valorin la web abans del llançament: compatibilitat amb tecnologies de suport, llegibilitat i continguts.">
+<meta name="description" content="Com participar en la validació de la web abans del llançament: formulari de valoració i canal de WhatsApp amb les novetats del projecte.">
 <meta name="theme-color" content="#0a3a6b">
 <meta property="og:title" content="Participa en la validació · Baixa visió en xarxa">
-<meta property="og:description" content="Formulari accessible perquè les persones participants i qualsevol usuari valorin la web abans del llançament: compatibilitat amb tecnologies de suport, llegibilitat i continguts.">
+<meta property="og:description" content="Com participar en la validació de la web abans del llançament: formulari de valoració i canal de WhatsApp amb les novetats del projecte.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
 <link rel="alternate" hreflang="es" href="../es/validacion.html">
@@ -147,7 +147,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <a class="brand" href="index.html">
       <svg class="brand__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M5 32C12 19.5 21.5 13 32 13s20 6.5 27 19c-7 12.5-16.5 19-27 19S12 44.5 5 32z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="10.5" fill="currentColor"/><circle cx="32" cy="32" r="4" fill="none" stroke="var(--bg)" stroke-width="2.5"/><circle cx="5" cy="32" r="4.5" fill="currentColor"/><circle cx="59" cy="32" r="4.5" fill="currentColor"/><circle cx="32" cy="13" r="4.5" fill="currentColor"/><circle cx="32" cy="51" r="4.5" fill="currentColor"/></svg>
       <span>
-        <span class="brand__name">Baixa visió en xarxa</span>
+        <span class="brand__name" lang="ca">Baixa visió en xarxa</span>
         <span class="brand__tag">Coneixement accessible sobre baixa visió</span>
       </span>
     </a>
@@ -200,84 +200,18 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
       <li>Si trobes el que busques en un o dos clics.</li>
       <li>Si els continguts són clars, útils i realistes.</li>
     </ul>
-    <p>Totes les preguntes són opcionals excepte les marcades com a obligatòries. No et demanem el nom.</p>
   </section>
 
-  <section aria-labelledby="formulari">
-    <h2 id="formulari">Formulari de valoració</h2>
-    <form class="feedback" data-feedback action="" method="post" data-email="" data-subject="Validació web Baixa visió en xarxa" novalidate>
-      <div class="callout callout--small" id="fb-errors" data-errors role="alert" tabindex="-1" hidden>
-        <p><strong>Falta completar alguna resposta obligatòria.</strong> Revisa els camps marcats com a obligatoris.</p>
-      </div>
+  <section aria-labelledby="formulari" class="box">
+    <h2 id="formulari"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg> Formulari de valoració</h2>
+    <p>Recollim les opinions amb un formulari de Google Forms. S'obre al lloc web de Google i les respostes arriben directament a l'equip del projecte.</p>
+    <p class="btn-row"><a class="btn" href="https://forms.gle/WFPgvEh2wkeji5eSA"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Obre el formulari de valoració</span></a></p>
+  </section>
 
-      <fieldset>
-        <legend>Qui ets? (obligatori)</legend>
-        <label class="choice"><input type="radio" name="perfil" value="pacient" required> Persona amb baixa visió o ceguesa</label>
-        <label class="choice"><input type="radio" name="perfil" value="familiar"> Familiar o persona interessada</label>
-        <label class="choice"><input type="radio" name="perfil" value="professional"> Professional</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-code">Codi de participant, si te l'hem donat (opcional)</label>
-        <input type="text" id="fb-code" name="codi" autocomplete="off" size="10">
-      </p>
-
-      <fieldset>
-        <legend>Com fas servir la web? Marca tot el que calgui.</legend>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="lector"> Lector de pantalla (VoiceOver, TalkBack, NVDA, JAWS)</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="braille"> Línia braille</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="ampliacio"> Ampliació de pantalla o lletra gran</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="contrast-so"> Contrast alt del sistema operatiu</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="barra"> La barra d'accessibilitat d'aquesta web</label>
-        <label class="choice"><input type="checkbox" name="tecnologia" value="cap"> Cap ajuda en especial</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-device">Dispositiu i navegador (opcional)</label>
-        <input type="text" id="fb-device" name="dispositiu" autocomplete="off">
-        <span class="note">Per exemple: iPhone amb Safari, ordinador amb Windows i Chrome.</span>
-      </p>
-
-      <fieldset>
-        <legend>Has trobat el que buscaves? (obligatori)</legend>
-        <label class="choice"><input type="radio" name="trobat" value="si" required> Sí, ràpidament</label>
-        <label class="choice"><input type="radio" name="trobat" value="en-part"> En part, o m'ha costat</label>
-        <label class="choice"><input type="radio" name="trobat" value="no"> No</label>
-      </fieldset>
-
-      <fieldset>
-        <legend>Com es llegeix amb la teva visió o el teu lector?</legend>
-        <label class="choice"><input type="radio" name="lectura" value="5"> Molt bé</label>
-        <label class="choice"><input type="radio" name="lectura" value="4"> Bé</label>
-        <label class="choice"><input type="radio" name="lectura" value="3"> Regular</label>
-        <label class="choice"><input type="radio" name="lectura" value="2"> Malament</label>
-        <label class="choice"><input type="radio" name="lectura" value="1"> No l'he pogut fer servir</label>
-      </fieldset>
-
-      <p>
-        <label for="fb-page">Quina pàgina o apartat has provat? (opcional)</label>
-        <input type="text" id="fb-page" name="pagina" autocomplete="off">
-      </p>
-
-      <p>
-        <label for="fb-comments">Què t'ha costat o què milloraries? (obligatori)</label>
-        <textarea id="fb-comments" name="comentaris" rows="6" required></textarea>
-      </p>
-
-      <p><button type="submit" class="btn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Envia la valoració</span></button></p>
-    </form>
-
-    <div class="box feedback-out" data-feedback-out hidden>
-      <h2>Gràcies! Un últim pas</h2>
-      <p>Aquesta versió de proves encara no té un servidor que rebi els formularis. Copia el resum i envia'l al Centre Universitari de la Visió.</p>
-      <p><label for="fb-summary">Resum de la teva valoració</label>
-        <textarea id="fb-summary" rows="8" readonly></textarea></p>
-      <div class="btn-row">
-        <button type="button" class="btn" data-copy data-done="Copiat"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12.5 5 5L20 6.5"/></svg><span>Copia el resum</span></button>
-        <a class="btn btn--ghost" data-mail hidden href="https://cuv.upc.edu/ca/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Envia'l per correu</span></a>
-        <a class="btn btn--ghost" href="https://cuv.upc.edu/ca/contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Formulari de contacte del CUV</span></a>
-      </div>
-    </div>
+  <section aria-labelledby="canal" class="box">
+    <h2 id="canal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg> Canal de WhatsApp del projecte</h2>
+    <p>Segueix el canal per rebre informació actualitzada del projecte i les novetats de cada versió de proves. És un canal de difusió: ningú pot veure el teu número de telèfon.</p>
+    <p class="btn-row"><a class="btn btn--ghost" href="https://whatsapp.com/channel/0029Vb9mzdUEFeXdF77FfK1k"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span>Segueix el canal de WhatsApp</span></a></p>
   </section>
 </div>
 
@@ -288,7 +222,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <div class="container">
     <div class="footer-grid">
       <div>
-        <h2>Baixa visió en xarxa</h2>
+        <h2 lang="ca">Baixa visió en xarxa</h2>
         <p>Plataforma digital accessible i cocreada que reuneix, valida i humanitza la informació sobre baixa visió i ceguesa per a pacients, familiars i persones interessades, i professionals.</p>
       </div>
       <nav aria-labelledby="f-zones">

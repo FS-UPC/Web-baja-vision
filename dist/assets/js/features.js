@@ -4,7 +4,6 @@
    - Filtres del repositori de testimonis.
    - Generador de recursos per a la consulta (caselles → PDF accessible + codi QR) i
      pàgina del paquet que obre el QR.
-   - Formulari de validació participativa (REQ-12).
    Tot funciona sense servidor i sense enviar dades a tercers. */
 (function () {
   "use strict";
@@ -160,61 +159,5 @@
     drawPack();
     var pp = document.querySelector("[data-print]");
     if (pp) pp.addEventListener("click", function () { window.print(); });
-  }
-
-  /* ---------- Formulari de validació participativa ---------- */
-  var fb = document.querySelector("[data-feedback]");
-  if (fb) {
-    fb.addEventListener("submit", function (e) {
-      var errors = [];
-      fb.querySelectorAll("[required]").forEach(function (f) {
-        var ok = f.type === "radio" ? !!fb.querySelector('input[name="' + f.name + '"]:checked') : !!f.value.trim();
-        f.setAttribute("aria-invalid", String(!ok));
-        if (!ok && errors.indexOf(f.name) < 0) errors.push(f.name);
-      });
-      var errBox = fb.querySelector("[data-errors]");
-      if (errors.length) {
-        e.preventDefault();
-        var first = fb.querySelector('[name="' + errors[0] + '"]');
-        errBox.hidden = false;
-        errBox.focus();
-        if (first) first.setAttribute("aria-describedby", "fb-errors");
-        return;
-      }
-      errBox.hidden = true;
-      if (fb.getAttribute("action")) return; // s'envia al servidor configurat (FEEDBACK_ENDPOINT)
-      e.preventDefault();
-      var lines = [];
-      fb.querySelectorAll("input, select, textarea").forEach(function (f) {
-        if (!f.name || (f.type === "radio" && !f.checked) || (f.type === "checkbox" && !f.checked)) return;
-        var label = "";
-        var fs = f.closest("fieldset");
-        if (f.type === "radio" || f.type === "checkbox") label = fs ? fs.querySelector("legend").textContent.trim() : f.name;
-        else { var l = fb.querySelector('label[for="' + f.id + '"]'); label = l ? l.textContent.trim() : f.name; }
-        var val = f.type === "radio" || f.type === "checkbox" ? f.closest("label").textContent.trim() : f.value.trim();
-        if (val) lines.push(label + ": " + val);
-      });
-      var text = lines.join("\n");
-      var out = document.querySelector("[data-feedback-out]");
-      var ta = out.querySelector("textarea");
-      ta.value = text;
-      var mail = out.querySelector("[data-mail]");
-      var email = fb.getAttribute("data-email");
-      if (mail && email) {
-        mail.href = "mailto:" + email + "?subject=" + encodeURIComponent(fb.getAttribute("data-subject") || "") + "&body=" + encodeURIComponent(text);
-        mail.hidden = false;
-      }
-      out.hidden = false;
-      var h = out.querySelector("h2");
-      if (h) { h.setAttribute("tabindex", "-1"); h.focus(); }
-    });
-    var copy = document.querySelector("[data-copy]");
-    if (copy) copy.addEventListener("click", function () {
-      var ta = document.querySelector("[data-feedback-out] textarea");
-      ta.select();
-      var done = function () { copy.querySelector("span").textContent = copy.getAttribute("data-done"); };
-      if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(done, function () { document.execCommand("copy"); done(); });
-      else { document.execCommand("copy"); done(); }
-    });
   }
 })();

@@ -9,8 +9,6 @@ Només fa servir la biblioteca estàndard de Python (3.8+), sense dependències.
                                      # i codis QR que apunten al domini definitiu
     STAGING=1 python3 build.py       # entorn de proves (REQ-12): avís visible, noindex,
                                      # robots.txt que bloqueja els cercadors
-    FEEDBACK_ENDPOINT=https://...    # (opcional) adreça que rep el formulari de validació (POST)
-    FEEDBACK_EMAIL=adreca@upc.edu    # (opcional) correu alternatiu per al formulari de validació
 
 Estructura:
     src/templates/layout.html   plantilla comuna (capçalera, panell d'accessibilitat, peu)
@@ -35,7 +33,7 @@ Marcadors que es poden fer servir dins dels fragments:
     {{assistant}}     assistent de recursos (cercador tancat sobre els continguts validats)
     {{simulator}}     simulador de visió   {{testimonials}}  repositori de testimonis
     {{resource_picker}} {{resource_sheets}} {{qr_box}}  generador i paquet de recursos
-    {{feedback_action}} {{feedback_email}}  configuració del formulari de validació
+    {{validation_form_url}} {{whatsapp_channel_url}}  enllaços de la pàgina de validació
 """
 import datetime
 import html
@@ -57,8 +55,9 @@ STAGING = os.environ.get("STAGING", "") not in ("", "0", "false", "no")
 # La fa servir la pàgina 404, que es pot servir des de qualsevol profunditat.
 SITE_PATH = (urllib.parse.urlsplit(BASE_URL).path.rstrip("/") + "/") if BASE_URL else "/"
 DEFAULT_LANG = "es"
-FEEDBACK_ENDPOINT = os.environ.get("FEEDBACK_ENDPOINT", "").strip()
-FEEDBACK_EMAIL = os.environ.get("FEEDBACK_EMAIL", "").strip()
+# Validació participativa (REQ-12): formulari de Google Forms i canal públic de WhatsApp del projecte.
+VALIDATION_FORM_URL = "https://forms.gle/WFPgvEh2wkeji5eSA"
+WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029Vb9mzdUEFeXdF77FfK1k"
 YEAR = str(datetime.date.today().year)
 
 # --------------------------------------------------------------------------
@@ -707,8 +706,8 @@ def build_page(layout, lang, key):
         "local_nav": render_local_nav(lang, key),
         "footer_zones": footer_zones,
         "footer_project": footer_project,
-        "feedback_action": esc(FEEDBACK_ENDPOINT),
-        "feedback_email": esc(FEEDBACK_EMAIL),
+        "validation_form_url": esc(VALIDATION_FORM_URL),
+        "whatsapp_channel_url": esc(WHATSAPP_CHANNEL_URL),
     }
     lazy = {
         "team": lambda: render_team(lang),
