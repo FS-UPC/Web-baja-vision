@@ -397,7 +397,8 @@
             "ca": "Més de vint anys d'experiència en gestió de projectes. Contribueix a la planificació, el seguiment i la coordinació de les línies de treball i al compliment del calendari.",
             "es": "Más de veinte años de experiencia en gestión de proyectos. Contribuye a la planificación, el seguimiento y la coordinación de las líneas de trabajo y al cumplimiento del calendario.",
             "en": "More than twenty years of project management experience. He contributes to planning, monitoring and coordinating the work streams and keeping the project on schedule."
-          }
+          },
+          "photo": "alex-garcia-ortiz.jpg"
         }
       ]
     },
@@ -449,5 +450,5 @@
       ]
     }
   ],
-  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Xavier Maseras — perfil de l'Institut Català de Retina; Montserrat Lucena — perfil de FUTUR (UPC)."
+  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Xavier Maseras — perfil de l'Institut Català de Retina; Montserrat Lucena — perfil de FUTUR (UPC); Álex García Ortiz — facilitada per l'equip del projecte."
 }
