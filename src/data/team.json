@@ -268,7 +268,8 @@
               },
               "url": "https://cuv.upc.edu/es/servicios/profesorado-y-profesionales/profesorado-y-profesionales"
             }
-          ]
+          ],
+          "photo": "montserrat-lucena.jpg"
         },
         {
           "name": {
@@ -448,5 +449,5 @@
       ]
     }
   ],
-  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Xavier Maseras — perfil de l'Institut Català de Retina."
+  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Xavier Maseras — perfil de l'Institut Català de Retina; Montserrat Lucena — perfil de FUTUR (UPC)."
 }
