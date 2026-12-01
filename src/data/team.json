@@ -229,7 +229,8 @@
                 "en": "https://icrcat.com/en/doctor/xavier-maseras/"
               }
             }
-          ]
+          ],
+          "photo": "xavier-maseras.jpg"
         }
       ]
     },
@@ -413,7 +414,7 @@
       },
       "members": [
         {
-          "name": "Francesc Sunyol",
+          "name": "Francesc Suñol",
           "role": {
             "ca": "Desenvolupament web i accessibilitat digital",
             "es": "Desarrollo web y accesibilidad digital",
@@ -447,5 +448,5 @@
       ]
     }
   ],
-  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC."
+  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Xavier Maseras — perfil de l'Institut Català de Retina."
 }

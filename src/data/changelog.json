@@ -35,6 +35,11 @@
           "en": "Team page updated: new photos, new profiles and new technical implementation and focus group sections."
         },
         {
+          "ca": "Els documents de l'equip (glossari, calendari i bibliografia) es poden descarregar en PDF.",
+          "es": "Los documentos del equipo (glosario, calendario y bibliografía) se pueden descargar en PDF.",
+          "en": "The team's documents (glossary, calendar and reading list) can be downloaded as PDF."
+        },
+        {
           "ca": "Nou historial de canvis.",
           "es": "Nuevo historial de cambios.",
           "en": "New change history page."
