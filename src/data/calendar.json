@@ -1,0 +1,706 @@
+{
+  "_nota": "Calendari d'efemèrides (versió V1) facilitat per l'equip del projecte (Bernat Sunyer). rule: [mes, dia] data fixa; [mes, n, dia_setmana] n-èsim dia de la setmana (dilluns=0; n=-1 l'últim); \"last-feb\" últim dia de febrer. Traduccions al castellà i a l'anglès fetes per al web.",
+  "version": "V1",
+  "entries": [
+    {
+      "rule": [
+        1,
+        4
+      ],
+      "name": {
+        "ca": "Dia Mundial del Braille",
+        "es": "Día Mundial del Braille",
+        "en": "World Braille Day"
+      },
+      "org": {
+        "ca": "ONU · internacional",
+        "es": "ONU · internacional",
+        "en": "UN · international"
+      }
+    },
+    {
+      "rule": [
+        2,
+        26
+      ],
+      "name": {
+        "ca": "Dia de la Baixa Visió",
+        "es": "Día de la Baja Visión",
+        "en": "Low Vision Day"
+      },
+      "org": {
+        "ca": "SEEBV i FOOT UPC · iniciativa difosa a Catalunya i Espanya",
+        "es": "SEEBV y FOOT UPC · iniciativa difundida en Cataluña y España",
+        "en": "SEEBV and FOOT UPC · initiative promoted in Catalonia and Spain"
+      }
+    },
+    {
+      "rule": "last-feb",
+      "name": {
+        "ca": "Dia Mundial de les Malalties Minoritàries",
+        "es": "Día Mundial de las Enfermedades Raras",
+        "en": "Rare Disease Day"
+      },
+      "org": {
+        "ca": "FEDER · inclou les malalties oculars rares",
+        "es": "FEDER · incluye las enfermedades oculares raras",
+        "en": "FEDER · includes rare eye diseases"
+      },
+      "when": {
+        "ca": "Últim dia de febrer",
+        "es": "Último día de febrero",
+        "en": "Last day of February"
+      }
+    },
+    {
+      "rule": [
+        3,
+        6
+      ],
+      "name": {
+        "ca": "Dia Internacional de la Malaltia de Stargardt",
+        "es": "Día Internacional de la Enfermedad de Stargardt",
+        "en": "International Stargardt Disease Day"
+      },
+      "org": {
+        "ca": "Acción Visión España · campanya associativa",
+        "es": "Acción Visión España · campaña asociativa",
+        "en": "Acción Visión España · patient association campaign"
+      }
+    },
+    {
+      "rule": [
+        3,
+        12
+      ],
+      "name": {
+        "ca": "Dia Mundial del Glaucoma",
+        "es": "Día Mundial del Glaucoma",
+        "en": "World Glaucoma Day"
+      },
+      "org": {
+        "ca": "AGAF · commemoració a Espanya",
+        "es": "AGAF · conmemoración en España",
+        "en": "AGAF · observed in Spain"
+      }
+    },
+    {
+      "rule": [
+        3,
+        23
+      ],
+      "name": {
+        "ca": "Dia Mundial de l'Optometria",
+        "es": "Día Mundial de la Optometría",
+        "en": "World Optometry Day"
+      },
+      "org": {
+        "ca": "World Council of Optometry · internacional",
+        "es": "World Council of Optometry · internacional",
+        "en": "World Council of Optometry · international"
+      }
+    },
+    {
+      "rule": [
+        4,
+        7
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Salut",
+        "es": "Día Mundial de la Salud",
+        "en": "World Health Day"
+      },
+      "org": {
+        "ca": "OMS · diada general, també present als calendaris de salut visual",
+        "es": "OMS · jornada general, también presente en los calendarios de salud visual",
+        "en": "WHO · general health day, also part of eye health calendars"
+      }
+    },
+    {
+      "rule": [
+        4,
+        -1,
+        2
+      ],
+      "name": {
+        "ca": "Dia Internacional del Gos Guia",
+        "es": "Día Internacional del Perro Guía",
+        "en": "International Guide Dog Day"
+      },
+      "org": {
+        "ca": "Universitat de Burgos · commemoració internacional i a Espanya",
+        "es": "Universidad de Burgos · conmemoración internacional y en España",
+        "en": "University of Burgos · observed internationally and in Spain"
+      },
+      "when": {
+        "ca": "Últim dimecres d'abril",
+        "es": "Último miércoles de abril",
+        "en": "Last Wednesday of April"
+      }
+    },
+    {
+      "rule": [
+        5,
+        3
+      ],
+      "name": {
+        "ca": "Dia Nacional de la Convenció Internacional sobre els Drets de les Persones amb Discapacitat",
+        "es": "Día Nacional de la Convención Internacional sobre los Derechos de las Personas con Discapacidad",
+        "en": "National Day of the Convention on the Rights of Persons with Disabilities"
+      },
+      "org": {
+        "ca": "CERMI · Espanya; inclou la discapacitat visual",
+        "es": "CERMI · España; incluye la discapacidad visual",
+        "en": "CERMI · Spain; includes visual impairment"
+      }
+    },
+    {
+      "rule": [
+        5,
+        16
+      ],
+      "name": {
+        "ca": "Dia Internacional de la Llum",
+        "es": "Día Internacional de la Luz",
+        "en": "International Day of Light"
+      },
+      "org": {
+        "ca": "UNESCO · diada vinculada a l'òptica i les tecnologies de la llum",
+        "es": "UNESCO · jornada vinculada a la óptica y las tecnologías de la luz",
+        "en": "UNESCO · linked to optics and light technologies"
+      }
+    },
+    {
+      "rule": [
+        5,
+        20
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Malaltia de Behçet",
+        "es": "Día Mundial de la Enfermedad de Behçet",
+        "en": "World Behçet's Disease Day"
+      },
+      "org": {
+        "ca": "Societat Espanyola de Reumatologia · patologia amb afectació ocular",
+        "es": "Sociedad Española de Reumatología · patología con afectación ocular",
+        "en": "Spanish Society of Rheumatology · condition that can affect the eyes"
+      }
+    },
+    {
+      "rule": [
+        5,
+        3,
+        3
+      ],
+      "name": {
+        "ca": "Dia Mundial de Conscienciació sobre l'Accessibilitat",
+        "es": "Día Mundial de Concienciación sobre la Accesibilidad",
+        "en": "Global Accessibility Awareness Day"
+      },
+      "org": {
+        "ca": "Global Accessibility Awareness Day",
+        "es": "Global Accessibility Awareness Day",
+        "en": "Global Accessibility Awareness Day"
+      },
+      "when": {
+        "ca": "Tercer dijous de maig",
+        "es": "Tercer jueves de mayo",
+        "en": "Third Thursday of May"
+      }
+    },
+    {
+      "rule": [
+        6,
+        1,
+        0
+      ],
+      "name": {
+        "ca": "Dia Mundial de l'Ortòptica",
+        "es": "Día Mundial de la Ortóptica",
+        "en": "World Orthoptic Day"
+      },
+      "org": {
+        "ca": "International Orthoptic Association · internacional",
+        "es": "International Orthoptic Association · internacional",
+        "en": "International Orthoptic Association · international"
+      },
+      "when": {
+        "ca": "Primer dilluns de juny",
+        "es": "Primer lunes de junio",
+        "en": "First Monday of June"
+      }
+    },
+    {
+      "rule": [
+        6,
+        4
+      ],
+      "name": {
+        "ca": "Dia Mundial de les Tecnologies de Suport",
+        "es": "Día Mundial de las Tecnologías de Apoyo",
+        "en": "World Assistive Technology Day"
+      },
+      "org": {
+        "ca": "ATscale · internacional; inclou les ajudes per a la discapacitat visual",
+        "es": "ATscale · internacional; incluye las ayudas para la discapacidad visual",
+        "en": "ATscale · international; includes aids for visual impairment"
+      }
+    },
+    {
+      "rule": [
+        6,
+        10
+      ],
+      "name": {
+        "ca": "Dia Nacional de la Miopia",
+        "es": "Día Nacional de la Miopía",
+        "en": "National Myopia Day"
+      },
+      "org": {
+        "ca": "Societat Oftalmològica de Madrid · Espanya",
+        "es": "Sociedad Oftalmológica de Madrid · España",
+        "en": "Madrid Ophthalmological Society · Spain"
+      }
+    },
+    {
+      "rule": [
+        6,
+        13
+      ],
+      "name": {
+        "ca": "Dia Internacional de Sensibilització sobre l'Albinisme",
+        "es": "Día Internacional de Sensibilización sobre el Albinismo",
+        "en": "International Albinism Awareness Day"
+      },
+      "org": {
+        "ca": "ONU · internacional",
+        "es": "ONU · internacional",
+        "en": "UN · international"
+      }
+    },
+    {
+      "rule": [
+        6,
+        20
+      ],
+      "name": {
+        "ca": "Dia de Conscienciació sobre el Nistagme",
+        "es": "Día de Concienciación sobre el Nistagmo",
+        "en": "Nystagmus Awareness Day"
+      },
+      "org": {
+        "ca": "Nystagmus Network · campanya internacional d'origen britànic",
+        "es": "Nystagmus Network · campaña internacional de origen británico",
+        "en": "Nystagmus Network · international campaign started in the UK"
+      }
+    },
+    {
+      "rule": [
+        6,
+        21
+      ],
+      "name": {
+        "ca": "Dia Internacional de l'Anirídia",
+        "es": "Día Internacional de la Aniridia",
+        "en": "International Aniridia Day"
+      },
+      "org": {
+        "ca": "Acción Visión España · campanya internacional difosa a Espanya",
+        "es": "Acción Visión España · campaña internacional difundida en España",
+        "en": "Acción Visión España · international campaign promoted in Spain"
+      }
+    },
+    {
+      "rule": [
+        6,
+        27
+      ],
+      "name": {
+        "ca": "Dia Internacional de la Sordceguesa",
+        "es": "Día Internacional de la Sordoceguera",
+        "en": "International Deafblind Day"
+      },
+      "org": {
+        "ca": "ONU · internacional; també conegut com el dia de les persones sordcegues",
+        "es": "ONU · internacional; también conocido como el día de las personas sordociegas",
+        "en": "UN · international; also known as Deafblind Awareness Day"
+      }
+    },
+    {
+      "rule": [
+        7,
+        23
+      ],
+      "name": {
+        "ca": "Dia Mundial de l'Ull Sec",
+        "es": "Día Mundial del Ojo Seco",
+        "en": "World Dry Eye Day"
+      },
+      "org": {
+        "ca": "ICQO · campanya de salut ocular difosa a Espanya",
+        "es": "ICQO · campaña de salud ocular difundida en España",
+        "en": "ICQO · eye health campaign promoted in Spain"
+      }
+    },
+    {
+      "rule": [
+        7,
+        23
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Malaltia de Sjögren",
+        "es": "Día Mundial de la Enfermedad de Sjögren",
+        "en": "World Sjögren's Day"
+      },
+      "org": {
+        "ca": "Associació Espanyola de Sjögren · també anomenat dia de la síndrome de Sjögren",
+        "es": "Asociación Española de Sjögren · también llamado día del síndrome de Sjögren",
+        "en": "Spanish Sjögren's Association · also called Sjögren's Syndrome Day"
+      }
+    },
+    {
+      "rule": [
+        8,
+        17
+      ],
+      "name": {
+        "ca": "Dia Internacional de la Malaltia de Coats",
+        "es": "Día Internacional de la Enfermedad de Coats",
+        "en": "International Coats' Disease Day"
+      },
+      "org": {
+        "ca": "Consejo de Salubridad General · també recollit al calendari del Ministeri de Sanitat espanyol",
+        "es": "Consejo de Salubridad General · también recogido en el calendario del Ministerio de Sanidad",
+        "en": "Consejo de Salubridad General · also in the Spanish Ministry of Health calendar"
+      }
+    },
+    {
+      "rule": [
+        9,
+        6
+      ],
+      "name": {
+        "ca": "Dia Mundial del Daltonisme",
+        "es": "Día Mundial del Daltonismo",
+        "en": "World Colour Blindness Day"
+      },
+      "org": {
+        "ca": "Acción Visión España · campanya de sensibilització",
+        "es": "Acción Visión España · campaña de sensibilización",
+        "en": "Acción Visión España · awareness campaign"
+      }
+    },
+    {
+      "rule": [
+        9,
+        6
+      ],
+      "name": {
+        "ca": "Dia Internacional de l'Acromatòpsia",
+        "es": "Día Internacional de la Acromatopsia",
+        "en": "International Achromatopsia Day"
+      },
+      "org": {
+        "ca": "IMSERSO i Acrómates · commemoració a Espanya",
+        "es": "IMSERSO y Acrómates · conmemoración en España",
+        "en": "IMSERSO and Acrómates · observed in Spain"
+      }
+    },
+    {
+      "rule": [
+        9,
+        19
+      ],
+      "name": {
+        "ca": "Dia Europeu de la Neuropatia Òptica Hereditària de Leber",
+        "es": "Día Europeo de la Neuropatía Óptica Hereditaria de Leber",
+        "en": "European Leber Hereditary Optic Neuropathy Day"
+      },
+      "org": {
+        "ca": "ASANOL · Europa i Espanya",
+        "es": "ASANOL · Europa y España",
+        "en": "ASANOL · Europe and Spain"
+      }
+    },
+    {
+      "rule": [
+        9,
+        3,
+        5
+      ],
+      "name": {
+        "ca": "Dia de Conscienciació sobre la Síndrome d'Usher",
+        "es": "Día de Concienciación sobre el Síndrome de Usher",
+        "en": "Usher Syndrome Awareness Day"
+      },
+      "org": {
+        "ca": "Usher Syndrome Coalition · campanya internacional",
+        "es": "Usher Syndrome Coalition · campaña internacional",
+        "en": "Usher Syndrome Coalition · international campaign"
+      },
+      "when": {
+        "ca": "Tercer dissabte de setembre",
+        "es": "Tercer sábado de septiembre",
+        "en": "Third Saturday of September"
+      }
+    },
+    {
+      "rule": [
+        9,
+        -1,
+        6
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Retina",
+        "es": "Día Mundial de la Retina",
+        "en": "World Retina Day"
+      },
+      "org": {
+        "ca": "Retina International · cal confirmar la data de cada edició",
+        "es": "Retina International · hay que confirmar la fecha de cada edición",
+        "en": "Retina International · the date of each edition needs confirming"
+      },
+      "when": {
+        "ca": "Últim cap de setmana de setembre",
+        "es": "Último fin de semana de septiembre",
+        "en": "Last weekend of September"
+      }
+    },
+    {
+      "rule": [
+        9,
+        -1,
+        6
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Retinosi Pigmentària",
+        "es": "Día Mundial de la Retinosis Pigmentaria",
+        "en": "World Retinitis Pigmentosa Day"
+      },
+      "org": {
+        "ca": "Es Retina · commemoració a Espanya",
+        "es": "Es Retina · conmemoración en España",
+        "en": "Es Retina · observed in Spain"
+      },
+      "when": {
+        "ca": "Últim diumenge de setembre",
+        "es": "Último domingo de septiembre",
+        "en": "Last Sunday of September"
+      }
+    },
+    {
+      "rule": [
+        10,
+        1
+      ],
+      "name": {
+        "ca": "Dia Mundial de Conscienciació sobre la Síndrome de Wolfram",
+        "es": "Día Mundial de Concienciación sobre el Síndrome de Wolfram",
+        "en": "World Wolfram Syndrome Awareness Day"
+      },
+      "org": {
+        "ca": "AFASW · campanya a Espanya; síndrome associada a atròfia òptica",
+        "es": "AFASW · campaña en España; síndrome asociado a atrofia óptica",
+        "en": "AFASW · campaign in Spain; syndrome associated with optic atrophy"
+      }
+    },
+    {
+      "rule": [
+        10,
+        3
+      ],
+      "name": {
+        "ca": "Dia Internacional de Conscienciació sobre la Síndrome de Bardet–Biedl",
+        "es": "Día Internacional de Concienciación sobre el Síndrome de Bardet–Biedl",
+        "en": "International Bardet–Biedl Syndrome Awareness Day"
+      },
+      "org": {
+        "ca": "ONERO · difusió a Espanya; síndrome amb distròfia retiniana",
+        "es": "ONERO · difusión en España; síndrome con distrofia retiniana",
+        "en": "ONERO · promoted in Spain; syndrome with retinal dystrophy"
+      }
+    },
+    {
+      "rule": [
+        10,
+        2,
+        3
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Visió",
+        "es": "Día Mundial de la Visión",
+        "en": "World Sight Day"
+      },
+      "org": {
+        "ca": "OMS i Agència Internacional per a la Prevenció de la Ceguesa (IAPB)",
+        "es": "OMS y Agencia Internacional para la Prevención de la Ceguera (IAPB)",
+        "en": "WHO and the International Agency for the Prevention of Blindness (IAPB)"
+      },
+      "when": {
+        "ca": "Segon dijous d'octubre",
+        "es": "Segundo jueves de octubre",
+        "en": "Second Thursday of October"
+      }
+    },
+    {
+      "rule": [
+        10,
+        15
+      ],
+      "name": {
+        "ca": "Dia Mundial del Bastó Blanc",
+        "es": "Día Mundial del Bastón Blanco",
+        "en": "White Cane Day"
+      },
+      "org": {
+        "ca": "ONCE · autonomia i mobilitat de les persones amb discapacitat visual",
+        "es": "ONCE · autonomía y movilidad de las personas con discapacidad visual",
+        "en": "ONCE · independence and mobility of people with visual impairment"
+      }
+    },
+    {
+      "rule": [
+        10,
+        15
+      ],
+      "name": {
+        "ca": "Dia Mundial de l'Ambliopia",
+        "es": "Día Mundial de la Ambliopía",
+        "en": "World Amblyopia Day"
+      },
+      "org": {
+        "ca": "Acción Visión España · commemoració a Espanya",
+        "es": "Acción Visión España · conmemoración en España",
+        "en": "Acción Visión España · observed in Spain"
+      }
+    },
+    {
+      "rule": [
+        10,
+        22
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Uveïtis",
+        "es": "Día Mundial de la Uveítis",
+        "en": "World Uveitis Day"
+      },
+      "org": {
+        "ca": "AUVEA · data adoptada per la campanya de l'associació",
+        "es": "AUVEA · fecha adoptada por la campaña de la asociación",
+        "en": "AUVEA · date adopted by the association's campaign"
+      }
+    },
+    {
+      "rule": [
+        11,
+        10
+      ],
+      "name": {
+        "ca": "Dia Mundial del Queratocon",
+        "es": "Día Mundial del Queratocono",
+        "en": "World Keratoconus Day"
+      },
+      "org": {
+        "ca": "National Keratoconus Foundation · campanya internacional",
+        "es": "National Keratoconus Foundation · campaña internacional",
+        "en": "National Keratoconus Foundation · international campaign"
+      }
+    },
+    {
+      "rule": [
+        11,
+        14
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Diabetis",
+        "es": "Día Mundial de la Diabetes",
+        "en": "World Diabetes Day"
+      },
+      "org": {
+        "ca": "ONU · diada general amb campanyes sobre les complicacions oculars",
+        "es": "ONU · jornada general con campañas sobre las complicaciones oculares",
+        "en": "UN · general day with campaigns on eye complications"
+      }
+    },
+    {
+      "rule": [
+        11,
+        14
+      ],
+      "name": {
+        "ca": "Dia Mundial de la Retinopatia Diabètica",
+        "es": "Día Mundial de la Retinopatía Diabética",
+        "en": "World Diabetic Retinopathy Day"
+      },
+      "org": {
+        "ca": "Col·legi d'Òptics Optometristes de la Regió de Múrcia · denominació divulgativa a Espanya",
+        "es": "Colegio de Ópticos Optometristas de la Región de Murcia · denominación divulgativa en España",
+        "en": "Association of Optometrists of the Region of Murcia · popular name used in Spain"
+      }
+    },
+    {
+      "rule": [
+        11,
+        16
+      ],
+      "name": {
+        "ca": "Dia de Conscienciació sobre la Síndrome de Charles Bonnet",
+        "es": "Día de Concienciación sobre el Síndrome de Charles Bonnet",
+        "en": "Charles Bonnet Syndrome Awareness Day"
+      },
+      "org": {
+        "ca": "RNIB · campanya britànica d'interès per a la baixa visió",
+        "es": "RNIB · campaña británica de interés para la baja visión",
+        "en": "RNIB · UK campaign relevant to low vision"
+      }
+    },
+    {
+      "rule": [
+        12,
+        3
+      ],
+      "name": {
+        "ca": "Dia Internacional de les Persones amb Discapacitat",
+        "es": "Día Internacional de las Personas con Discapacidad",
+        "en": "International Day of Persons with Disabilities"
+      },
+      "org": {
+        "ca": "ONU · inclou les persones amb discapacitat visual",
+        "es": "ONU · incluye a las personas con discapacidad visual",
+        "en": "UN · includes people with visual impairment"
+      }
+    },
+    {
+      "rule": [
+        12,
+        3
+      ],
+      "name": {
+        "ca": "Dia Europeu de la Síndrome de Marfan",
+        "es": "Día Europeo del Síndrome de Marfan",
+        "en": "European Marfan Syndrome Day"
+      },
+      "org": {
+        "ca": "SIMA · commemoració a Espanya; inclou les afectacions oculars",
+        "es": "SIMA · conmemoración en España; incluye las afectaciones oculares",
+        "en": "SIMA · observed in Spain; includes eye involvement"
+      }
+    },
+    {
+      "rule": [
+        12,
+        13
+      ],
+      "name": {
+        "ca": "Santa Llúcia i aniversari de la fundació de l'ONCE",
+        "es": "Santa Lucía y aniversario de la fundación de la ONCE",
+        "en": "Saint Lucy's Day and anniversary of the founding of ONCE"
+      },
+      "org": {
+        "ca": "ONCE · celebració tradicional vinculada a les persones cegues a Catalunya i Espanya",
+        "es": "ONCE · celebración tradicional vinculada a las personas ciegas en Cataluña y España",
+        "en": "ONCE · traditional celebration linked to blind people in Catalonia and Spain"
+      }
+    }
+  ]
+}

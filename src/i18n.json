@@ -66,6 +66,30 @@
       "parent": "patients",
       "icon": "heart"
     },
+    "pat_associations": {
+      "ca": "pacients-associacions",
+      "es": "pacientes-asociaciones",
+      "en": "patients-associations",
+      "zone": "pat",
+      "parent": "patients",
+      "icon": "users"
+    },
+    "pat_calendar": {
+      "ca": "pacients-calendari",
+      "es": "pacientes-calendario",
+      "en": "patients-calendar",
+      "zone": "pat",
+      "parent": "patients",
+      "icon": "calendar"
+    },
+    "glossary": {
+      "ca": "glossari",
+      "es": "glosario",
+      "en": "glossary",
+      "zone": "pat",
+      "parent": "patients",
+      "icon": "book"
+    },
     "families": {
       "ca": "familiars",
       "es": "familiares",
@@ -136,6 +160,14 @@
       "parent": "professionals",
       "icon": "school"
     },
+    "pro_specialists": {
+      "ca": "professionals-especialistes",
+      "es": "profesionales-especialistas",
+      "en": "professionals-specialists",
+      "zone": "pro",
+      "parent": "professionals",
+      "icon": "search"
+    },
     "pack": {
       "ca": "paquet-recursos",
       "es": "paquete-recursos",
@@ -163,10 +195,11 @@
       "en": "team",
       "parent": "about"
     },
-    "glossary": {
-      "ca": "glossari",
-      "es": "glosario",
-      "en": "glossary"
+    "changelog": {
+      "ca": "historial",
+      "es": "historial",
+      "en": "changelog",
+      "parent": "about"
     },
     "accessibility": {
       "ca": "accessibilitat",
@@ -197,6 +230,8 @@
       "pat_aids": "Ajudes òptiques, tecnologia i apps",
       "pat_stories": "Experiències reals i ajuda mútua",
       "pat_support": "On anar i suport psicològic",
+      "pat_associations": "Associacions",
+      "pat_calendar": "Calendari de dies mundials",
       "fam_understand": "Comprendre la baixa visió",
       "fam_guide": "Com acompanyar i guiar amb seguretat",
       "fam_home": "Adaptar la casa i la il·luminació",
@@ -204,11 +239,13 @@
       "pro_referral": "Mapa de derivació clínica i social",
       "pro_generator": "Generador de recursos per a la consulta",
       "pro_training": "Formació i especialització",
+      "pro_specialists": "Especialistes en baixa visió",
       "pack": "El teu paquet de recursos",
       "assistant": "Assistent de recursos",
       "about": "Qui som",
       "project": "El projecte",
       "team": "Equip",
+      "changelog": "Historial de canvis",
       "glossary": "Glossari",
       "accessibility": "Accessibilitat",
       "validation": "Participa en la validació"
@@ -223,6 +260,8 @@
       "pat_aids": "Ayudas ópticas, tecnología y apps",
       "pat_stories": "Experiencias reales y ayuda mutua",
       "pat_support": "Dónde acudir y apoyo psicológico",
+      "pat_associations": "Asociaciones",
+      "pat_calendar": "Calendario de días mundiales",
       "fam_understand": "Comprender la baja visión",
       "fam_guide": "Cómo acompañar y guiar con seguridad",
       "fam_home": "Adaptar la casa y la iluminación",
@@ -230,11 +269,13 @@
       "pro_referral": "Mapa de derivación clínica y social",
       "pro_generator": "Generador de recursos para la consulta",
       "pro_training": "Formación y especialización",
+      "pro_specialists": "Especialistas en baja visión",
       "pack": "Tu paquete de recursos",
       "assistant": "Asistente de recursos",
       "about": "Quiénes somos",
       "project": "El proyecto",
       "team": "Equipo",
+      "changelog": "Historial de cambios",
       "glossary": "Glosario",
       "accessibility": "Accesibilidad",
       "validation": "Participa en la validación"
@@ -249,6 +290,8 @@
       "pat_aids": "Optical aids, technology and apps",
       "pat_stories": "Real experiences and peer support",
       "pat_support": "Where to go and psychological support",
+      "pat_associations": "Associations",
+      "pat_calendar": "Awareness days calendar",
       "fam_understand": "Understanding low vision",
       "fam_guide": "Supporting and guiding safely",
       "fam_home": "Adapting the home and lighting",
@@ -256,11 +299,13 @@
       "pro_referral": "Clinical and social referral map",
       "pro_generator": "Resource pack generator for consultations",
       "pro_training": "Training and specialisation",
+      "pro_specialists": "Low vision specialists",
       "pack": "Your resource pack",
       "assistant": "Resource assistant",
       "about": "About us",
       "project": "The project",
       "team": "Team",
+      "changelog": "Change history",
       "glossary": "Glossary",
       "accessibility": "Accessibility",
       "validation": "Take part in user testing"

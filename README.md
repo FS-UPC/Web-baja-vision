@@ -33,10 +33,13 @@ El script comprova automàticament: enllaços interns i ancoratges, identificado
 | --- | --- |
 | `src/pages/ca/*.html` | Contingut de cada pàgina en català (llengua font). Igual per a `es/` i `en/`. |
 | `src/data/team.json` | Fitxes de l'equip (noms, rols, biografies i enllaços en els tres idiomes). |
-| `src/data/glossary.json` | Termes del glossari en els tres idiomes (s'ordenen sols). |
+| `src/data/glossary.json` | Glossari trilingüe (llistat V6 de l'equip + termes inicials). Les definicions noves són un esborrany fet amb IA, pendent de validació. |
 | `src/data/resources.json` | Fitxes del generador de recursos per a la consulta (PDF + QR). L'`id` curt viatja a l'URL del QR. |
 | `src/data/assistant.json` | Regles de l'assistent: perfils, necessitats, paraules clau, sinònims, rutes per defecte i totes les frases de resposta. |
 | `src/data/simulator.json` | Modes del simulador de visió i la seva descripció escrita a mà (text alternatiu). |
+| `src/data/calendar.json` | Calendari de dies mundials (V1) en els tres idiomes. Les dates mòbils (p. ex. «segon dijous d'octubre») es calculen en compilar. |
+| `src/data/changelog.json` | Historial de canvis que es mostra a la pàgina «Historial de canvis». **Afegiu-hi una entrada a cada publicació.** |
+| `src/assets/docs/` | Documents descarregables de l'equip (calendari V1, bibliografia v2.3 i llistat de paraules V6, aquest últim regenerat sense els comentaris interns de revisió). |
 | `src/data/testimonials.json` | Repositori de testimonis en vídeo (buit fins que hi hagi vídeos amb consentiment). |
 | `src/i18n.json` | Textos de la interfície (menú, panell d'accessibilitat, peu) i noms de fitxer per idioma. |
 | `src/templates/layout.html` | Plantilla comuna: capçalera, panell d'accessibilitat, menú i peu. |
@@ -110,10 +113,10 @@ Els noms de fitxer en castellà i anglès són a `src/i18n.json`. Els identifica
 1. **Validació dels continguts** nous (àrees, fitxes del generador, mapa de derivació, glossari) per l'equip clínic i el Servei de Llengües i Terminologia. Les pàgines ho indiquen amb una nota.
 2. **Assistent amb IA (REQ-04):** la versió actual és un motor de recuperació tancat i determinista (sense model generatiu, per tant sense al·lucinacions) que ja segueix l'arbre de decisions. Per afegir-hi un model de llenguatge (RAG) caldrà un servidor; el corpus validat ja es genera a `dist/assets/js/index-<idioma>.js`, i totes les respostes actuals són a `src/data/assistant.json`.
 3. **Testimonis i vídeos de simulació:** cal enregistrar-los amb consentiment informat, amb subtítols (WebVTT), audiodescripció i transcripció, i afegir-los a `src/data/testimonials.json` (fitxers a `src/assets/media/`).
-4. **Directori validat de professionals** (optometristes, rehabilitadors, psicòlegs): l'informe el demana, però no s'hi ha posat cap nom fins que l'equip el validi.
+4. **Directori validat de professionals:** de moment, la pàgina «Especialistes en baixa visió» enllaça els directoris del COOOC i de la SEEBV. L'equip decidirà si en fa un de propi.
 5. **Cites anònimes** de la pàgina 1.4: són idees de les sessions resumides amb paraules nostres. Cal confirmar amb l'IP que es poden publicar així.
 6. **COOOC:** s'ha afegit com a entitat col·laboradora amb el seu logotip oficial (l'informe el cita com a «Col·laboració COOOC» i seu de les sessions). Cal confirmar-ho i demanar permís d'ús del logotip.
 7. **Formulari de validació:** les respostes es recullen amb el Google Forms de l'IP i les novetats es difonen pel canal de WhatsApp del projecte. Cal revisar amb protecció de dades el que demani el formulari.
 8. **Directori d'apps** (pàgina 1.3): orientatiu, revisat al novembre de 2026; cal revisar-lo periòdicament.
-9. **Logotip de la Fundació Punt de Vista:** només hi ha una versió petita (118×90 px) a pdvista.org; cal demanar-los una versió vectorial o d'alta resolució i permís d'ús.
+9. **Glossari:** les definicions noves (165) s'han redactat amb IA i cal que les validi l'equip clínic. El document V6 original té comentaris oberts sobre terminologia (telescopi/ullera, dispositiu visual de cap, estereòpsia…).
 10. **Fotografies de l'equip, logotips de l'AGAUR/Generalitat, CUV/FOOT i contacte:** continuen pendents com a la versió anterior.

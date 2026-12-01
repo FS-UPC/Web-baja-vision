@@ -163,7 +163,7 @@ svg.icon { width: 1.5em; height: 1.5em; flex: none; vertical-align: middle; }
 h1, h2, h3, h4 { line-height: 1.25; margin: 1.6em 0 0.6em; color: var(--text); }
 h1 { font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.75rem); margin-top: 0.4em; }
 h2 { font-size: clamp(1.45rem, 1.2rem + 1.2vw, 1.9rem); }
-h3 { font-size: 1.25rem; }
+h3, .h3 { font-size: 1.25rem; }
 h4 { font-size: 1.1rem; }
 p, ul, ol, dl, table, details, blockquote { margin: 0 0 var(--para-gap); }
 li + li { margin-top: 0.4em; }
@@ -464,6 +464,10 @@ caption { text-align: left; font-weight: 700; padding: 0.75rem 1rem; caption-sid
 th, td { text-align: left; vertical-align: top; padding: 0.7rem 1rem; border-top: 1px solid var(--border-soft); }
 thead th { background: var(--surface-2); border-top: 0; }
 tbody th { font-weight: 700; }
+.calendar { table-layout: fixed; }
+.calendar th:first-child, .calendar td:first-child { width: 28%; }
+.calendar th:last-child, .calendar td:last-child { width: 36%; }
+.calendar__next { font-weight: 700; }
 
 /* Xifres */
 .stats { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); list-style: none; padding: 0; margin: 1.5rem 0; }
@@ -493,6 +497,14 @@ tbody th { font-weight: 700; }
 .team-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); list-style: none; padding: 0; margin: 1rem 0 0; }
 .team-grid > li + li { margin-top: 0; }
 .team-grid > li:only-child { grid-column: 1 / -1; max-width: 46rem; }
+.thanks-list { display: grid; gap: 0.5rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); list-style: none; padding: 0; margin: 1rem 0 0; font-size: 1.1rem; }
+.changelog { list-style: none; padding: 0; max-width: var(--measure); }
+.changelog > li + li { margin-top: 0; }
+.changelog h2 { font-size: 1.35rem; border-bottom: 2px solid var(--border-soft); padding-bottom: 0.25rem; }
+.link-list { list-style: none; padding: 0; display: grid; gap: 0.6rem; margin: 1rem 0 0; }
+.link-list > li + li { margin-top: 0; }
+.link-list a { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; }
+.thanks-list > li { margin: 0; padding: 0.6rem 0.9rem; border: 2px solid var(--border-soft); border-radius: var(--radius); background: var(--bg); }
 .person { display: flex; flex-direction: column; gap: 0.5rem; height: 100%; background: var(--bg); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow); }
 .person__head { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
 .person__head > div { min-width: 0; flex: 1 1 8rem; }
@@ -517,8 +529,6 @@ tbody th { font-weight: 700; }
 }
 .logo-tile img { display: block; height: 100%; width: auto; max-width: 100%; object-fit: contain; }
 .logo-tile img.logo--generalitat { height: 78%; }
-/* El logotip de Punt de Vista només existeix a 118×90 px: no l'ampliem més enllà de la mida original */
-.logo-tile img.logo--puntdevista { max-height: 90px; }
 a.logo-tile:hover { border-color: var(--border); }
 a.logo-tile:focus-visible { background: #ffffff; outline: 3px solid var(--focus-text); outline-offset: 2px; box-shadow: 0 0 0 7px var(--focus-bg); }
 .logo-tile--text { font-size: 1rem; }
@@ -542,6 +552,8 @@ a.logo-tile:focus-visible { background: #ffffff; outline: 3px solid var(--focus-
 .alpha-index a:hover { border-color: var(--border); text-decoration: underline; }
 .glossary dt { font-weight: 700; font-size: 1.15rem; margin-top: 1.25rem; }
 .glossary dd { margin: 0.25rem 0 0; max-width: var(--measure); }
+.glossary dd > p { margin: 0.25rem 0 0; }
+.glossary__tr { font-size: 0.95em; color: var(--muted); }
 .glossary .letter { font-size: 1.6rem; border-bottom: 2px solid var(--border-soft); padding-bottom: 0.25rem; }
 
 /* Socis i entitats */

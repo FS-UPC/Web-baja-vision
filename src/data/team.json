@@ -52,47 +52,17 @@
                 "en": "CUV staff"
               },
               "url": "https://cuv.upc.edu/es/servicios/profesorado-y-profesionales/profesorado-y-profesionales"
+            },
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/luisperezmanyabajavision"
+            },
+            {
+              "label": "Instagram",
+              "url": "https://www.instagram.com/lluisperezbajavision/"
             }
           ],
           "photo": "lluis-perez-mana.jpg"
-        }
-      ]
-    },
-    {
-      "id": "tecnic",
-      "title": {
-        "ca": "Equip tècnic i d'accessibilitat digital",
-        "es": "Equipo técnico y de accesibilidad digital",
-        "en": "Technical and digital accessibility team"
-      },
-      "members": [
-        {
-          "name": "Antonio Moisés Funes Martín",
-          "role": {
-            "ca": "Expert en accessibilitat digital i tiflotecnologia",
-            "es": "Experto en accesibilidad digital y tiflotecnología",
-            "en": "Digital accessibility and assistive technology expert"
-          },
-          "org": {
-            "ca": "Associació Discapacitat Visual Catalunya: B1+B2+B3",
-            "es": "Associació Discapacitat Visual Catalunya: B1+B2+B3",
-            "en": "Associació Discapacitat Visual Catalunya: B1+B2+B3"
-          },
-          "bio": {
-            "ca": "Coneix a fons els estàndards WCAG i les bones pràctiques de creació de continguts accessibles. És orientador laboral, especialista en tiflotecnologia i responsable de l'atenció a les demandes d'accessibilitat de l'associació. La seva aportació és clau per garantir la usabilitat real de la plataforma.",
-            "es": "Conoce a fondo los estándares WCAG y las buenas prácticas de creación de contenidos accesibles. Es orientador laboral, especialista en tiflotecnología y responsable de la atención a las demandas de accesibilidad de la asociación. Su aportación es clave para garantizar la usabilidad real de la plataforma.",
-            "en": "He has in-depth knowledge of the WCAG standards and of good practice in accessible content. He works as an employment counsellor and assistive technology specialist, and handles accessibility requests at the association. His input is key to making the platform genuinely usable."
-          },
-          "links": [
-            {
-              "label": {
-                "ca": "Web de l'associació B1+B2+B3",
-                "es": "Web de la asociación B1+B2+B3",
-                "en": "B1+B2+B3 association website"
-              },
-              "url": "https://b1b2b3.org/"
-            }
-          ]
         }
       ]
     },
@@ -139,35 +109,8 @@
                 "en": "https://www.ugr.es/en/staff/carolina-ortiz-herrera"
               }
             }
-          ]
-        },
-        {
-          "name": "Adrián Pérez Baladrón",
-          "role": {
-            "ca": "Especialista en baixa visió i rehabilitació visual",
-            "es": "Especialista en baja visión y rehabilitación visual",
-            "en": "Low vision and visual rehabilitation specialist"
-          },
-          "org": {
-            "ca": "Òptic optometrista · Universidade de Santiago de Compostela",
-            "es": "Óptico optometrista · Universidade de Santiago de Compostela",
-            "en": "Optometrist · University of Santiago de Compostela"
-          },
-          "bio": {
-            "ca": "Professor associat de la Universidade de Santiago de Compostela, especialista en baixa visió i rehabilitació visual.",
-            "es": "Profesor asociado de la Universidade de Santiago de Compostela, especialista en baja visión y rehabilitación visual.",
-            "en": "Associate lecturer at the University of Santiago de Compostela, specialising in low vision and visual rehabilitation."
-          },
-          "links": [
-            {
-              "label": "Universidade de Santiago de Compostela",
-              "url": {
-                "ca": "https://www.usc.gal/es",
-                "es": "https://www.usc.gal/es",
-                "en": "https://www.usc.gal/en"
-              }
-            }
-          ]
+          ],
+          "photo": "carolina-ortiz-herrera.jpg"
         },
         {
           "name": "Bernat Sunyer Grau",
@@ -195,7 +138,8 @@
               },
               "url": "https://futur.upc.edu/BernatSunyerGrau"
             }
-          ]
+          ],
+          "photo": "bernat-sunyer-grau.jpg"
         },
         {
           "name": "Núria Tomàs Corominas",
@@ -256,21 +200,21 @@
           "photo": "marc-argiles-sans.jpg"
         },
         {
-          "name": "Dr. Ignasi Jürgens",
+          "name": "Dr. Xavier Maseras",
           "role": {
-            "ca": "Oftalmòleg especialista en retina",
-            "es": "Oftalmólogo especialista en retina",
-            "en": "Ophthalmologist, retina specialist"
+            "ca": "Oftalmòleg · Retina i vitri, cataracta",
+            "es": "Oftalmólogo · Retina y vítreo, catarata",
+            "en": "Ophthalmologist · Retina and vitreous, cataract"
           },
           "org": {
-            "ca": "Director mèdic · Institut Català de Retina (ICR)",
-            "es": "Director médico · Institut Català de Retina (ICR)",
-            "en": "Medical director · Institut Català de Retina (ICR)"
+            "ca": "Institut Català de Retina (ICR)",
+            "es": "Institut Català de Retina (ICR)",
+            "en": "Institut Català de Retina (ICR)"
           },
           "bio": {
-            "ca": "Oftalmòleg especialista en retina i en patologia de vitri i retina, director mèdic de l'Institut Català de Retina.",
-            "es": "Oftalmólogo especialista en retina y en patología de vítreo y retina, director médico del Institut Català de Retina.",
-            "en": "Ophthalmologist specialising in the retina and vitreoretinal disease, medical director of the Institut Català de Retina."
+            "ca": "Oftalmòleg del departament de Retina i Vitri de l'Institut Català de Retina. Doctor per la Universitat Autònoma de Barcelona, amb formació específica (fellowship) en retina per la Universitat de Barcelona.",
+            "es": "Oftalmólogo del departamento de Retina y Vítreo del Institut Català de Retina. Doctor por la Universitat Autònoma de Barcelona, con formación específica (fellowship) en retina por la Universitat de Barcelona.",
+            "en": "Ophthalmologist in the Retina and Vitreous department of the Institut Català de Retina. He holds a PhD from the Autonomous University of Barcelona and completed a retina fellowship at the University of Barcelona."
           },
           "links": [
             {
@@ -280,36 +224,12 @@
                 "en": "ICR profile"
               },
               "url": {
-                "ca": "https://icrcat.com/doctor/dr-ignasi-jurgens-mestre",
-                "es": "https://icrcat.com/doctor/dr-ignasi-jurgens-mestre",
-                "en": "https://icrcat.com/en/doctor/dr-ignasi-jurgens-mestre"
+                "ca": "https://icrcat.com/ca/doctor/xavier-maseras/",
+                "es": "https://icrcat.com/doctor/xavier-maseras/",
+                "en": "https://icrcat.com/en/doctor/xavier-maseras/"
               }
             }
-          ],
-          "photo": "ignasi-jurgens.jpg"
-        }
-      ]
-    },
-    {
-      "id": "educacio",
-      "title": {
-        "ca": "Educació, rehabilitació i adaptació de continguts",
-        "es": "Educación, rehabilitación y adaptación de contenidos",
-        "en": "Education, rehabilitation and content adaptation"
-      },
-      "members": [
-        {
-          "name": "Leonela González Vides",
-          "role": {
-            "ca": "Rehabilitadora visual",
-            "es": "Rehabilitadora visual",
-            "en": "Vision rehabilitation specialist"
-          },
-          "bio": {
-            "ca": "Especialitzada en l'educació d'infants amb discapacitat visual. Contribueix a adaptar els materials a diferents nivells de comprensió i necessitats formatives.",
-            "es": "Especializada en la educación de niños y niñas con discapacidad visual. Contribuye a adaptar los materiales a distintos niveles de comprensión y necesidades formativas.",
-            "en": "Specialises in the education of children with visual impairment. She helps adapt materials to different levels of understanding and learning needs."
-          }
+          ]
         }
       ]
     },
@@ -446,7 +366,8 @@
               },
               "url": "https://futur.upc.edu/EnriqueGonzalezLopez"
             }
-          ]
+          ],
+          "photo": "enric-gonzalez-lopez.jpg"
         }
       ]
     },
@@ -477,7 +398,54 @@
           }
         }
       ]
+    },
+    {
+      "id": "prototip",
+      "title": {
+        "ca": "Implantació tecnològica i creació del prototip",
+        "es": "Implantación tecnológica y creación del prototipo",
+        "en": "Technical implementation and prototype development"
+      },
+      "intro": {
+        "ca": "Disseny, programació i publicació de la plataforma web a partir dels requisits recollits a les sessions de cocreació.",
+        "es": "Diseño, programación y publicación de la plataforma web a partir de los requisitos recogidos en las sesiones de cocreación.",
+        "en": "Design, development and publication of the web platform, based on the requirements gathered in the co-creation sessions."
+      },
+      "members": [
+        {
+          "name": "Francesc Sunyol",
+          "role": {
+            "ca": "Desenvolupament web i accessibilitat digital",
+            "es": "Desarrollo web y accesibilidad digital",
+            "en": "Web development and digital accessibility"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grup-focal",
+      "title": {
+        "ca": "Grup focal",
+        "es": "Grupo focal",
+        "en": "Focus group"
+      },
+      "intro": {
+        "ca": "Agraïm a les persones participants del grup focal el temps, l'experiència i les idees que han compartit per construir aquesta web.",
+        "es": "Agradecemos a las personas participantes del grupo focal el tiempo, la experiencia y las ideas que han compartido para construir esta web.",
+        "en": "We thank the focus group participants for the time, experience and ideas they shared to build this website."
+      },
+      "names": [
+        "Felipe Yagüe",
+        "Gemma Lorente",
+        "Paquita García",
+        "Andrea Gheno",
+        "Lourdes Guadalupe",
+        "Pilar Gines",
+        "Roger Theodore",
+        "Roser Sarda",
+        "Eva Maria del Alamo"
+      ]
     }
   ],
-  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: Lluís Pérez Mañá — notícia del CUV-UPC; Marc Argilés i Núria Vila — pàgina de l'equip directiu de la FOOT-UPC; Núria Tomàs — màster de Fotònica UPC; Ignasi Jürgens — Institut Català de Retina. Cal confirmar el consentiment de cada persona abans de publicar."
+  "_fotos": "Fotografies a src/assets/img/team/ (320×320, sense metadades). Fonts: document «Fotos equip de treball» facilitat per l'IP (desembre de 2026) per a Lluís Pérez Mañá, Carolina Ortiz, Bernat Sunyer, Núria Tomàs, Marc Argilés i Enric González; Núria Vila — pàgina de l'equip directiu de la FOOT-UPC."
 }

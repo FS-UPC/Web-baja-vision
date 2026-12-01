@@ -1,5 +1,5 @@
 {
-  "_nota": "Glossari inicial de termes clau (indicador I15 de la memòria). Pendent de validació per l'equip clínic i pel Servei de Llengües i Terminologia de la UPC.",
+  "_nota": "Glossari trilingüe. Els termes marcats amb \"list\": \"V6\" provenen del llistat «Paraules Baixa Visió CA ES EN» (versió V6) facilitat per l'IP; les seves traduccions són les del llistat. Les definicions noves són un esborrany redactat amb IA (desembre de 2026). La resta de termes ja eren al glossari inicial. Tot pendent de validació per l'equip clínic i pel Servei de Llengües i Terminologia de la UPC.",
   "index_label": {
     "ca": "Índex alfabètic",
     "es": "Índice alfabético",
@@ -8,39 +8,458 @@
   "terms": [
     {
       "term": {
-        "ca": "Agudesa visual",
-        "es": "Agudeza visual",
-        "en": "Visual acuity"
+        "ca": "Accessibilitat",
+        "es": "Accesibilidad",
+        "en": "Accessibility"
+      },
+      "def": {
+        "ca": "Condició que han de complir els entorns, productes, serveis i continguts digitals perquè tothom els pugui fer servir, també les persones amb discapacitat visual.",
+        "es": "Condición que deben cumplir los entornos, productos, servicios y contenidos digitales para que todo el mundo pueda usarlos, también las personas con discapacidad visual.",
+        "en": "The quality that environments, products, services and digital content need so that everyone can use them, including people with visual impairment."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Acromatòpsia",
+        "es": "Acromatopsia",
+        "en": "Achromatopsia"
+      },
+      "def": {
+        "ca": "Malaltia hereditària de la retina en què els cons no funcionen: no es distingeixen els colors, l'agudesa visual és baixa i la llum molesta molt.",
+        "es": "Enfermedad hereditaria de la retina en la que los conos no funcionan: no se distinguen los colores, la agudeza visual es baja y la luz molesta mucho.",
+        "en": "An inherited retinal condition in which the cone cells do not work: colours cannot be told apart, visual acuity is low and light is very uncomfortable."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Activitats de la vida diària",
+        "es": "Actividades de la vida diaria",
+        "en": "Activities of daily living"
+      },
+      "def": {
+        "ca": "Tasques bàsiques de cada dia, com vestir-se, menjar, rentar-se o moure's per casa. Són una referència per valorar l'autonomia.",
+        "es": "Tareas básicas de cada día, como vestirse, comer, asearse o moverse por casa. Son una referencia para valorar la autonomía.",
+        "en": "Basic everyday tasks such as dressing, eating, washing or moving around the home. They are used as a reference to assess independence."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Activitats instrumentals de la vida diària",
+        "es": "Actividades instrumentales de la vida diaria",
+        "en": "Instrumental activities of daily living"
+      },
+      "def": {
+        "ca": "Tasques més complexes que permeten viure de manera independent: comprar, cuinar, gestionar diners, prendre la medicació o fer servir el telèfon.",
+        "es": "Tareas más complejas que permiten vivir de forma independiente: comprar, cocinar, gestionar el dinero, tomar la medicación o usar el teléfono.",
+        "en": "More complex tasks needed to live independently: shopping, cooking, managing money, taking medication or using the phone."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Adaptació a la foscor",
+        "es": "Adaptación a la oscuridad",
+        "en": "Dark adaptation"
+      },
+      "def": {
+        "ca": "Capacitat de l'ull per tornar a veure-hi quan es passa d'un lloc il·luminat a un de fosc. En algunes malalties de la retina és molt lenta.",
+        "es": "Capacidad del ojo para volver a ver cuando se pasa de un lugar iluminado a uno oscuro. En algunas enfermedades de la retina es muy lenta.",
+        "en": "The eye's ability to recover sight when moving from a bright place to a dark one. In some retinal conditions it is very slow."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Adaptació a la llum",
+        "es": "Adaptación a la luz",
+        "en": "Light adaptation"
+      },
+      "def": {
+        "ca": "Capacitat de l'ull per ajustar-se quan es passa de la foscor a un lloc amb molta llum, sense quedar enlluernat.",
+        "es": "Capacidad del ojo para ajustarse cuando se pasa de la oscuridad a un lugar con mucha luz, sin quedar deslumbrado.",
+        "en": "The eye's ability to adjust when moving from darkness into a bright place without being dazzled."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Adaptació de l'entorn",
+        "es": "Adaptación del entorno",
+        "en": "Environmental adaptation"
+      },
+      "def": {
+        "ca": "Canvis a casa, a la feina o a l'escola per aprofitar millor la visió: més llum, més contrast, menys reflexos, ordre i marques fàcils de trobar.",
+        "es": "Cambios en casa, en el trabajo o en la escuela para aprovechar mejor la visión: más luz, más contraste, menos reflejos, orden y marcas fáciles de encontrar.",
+        "en": "Changes at home, at work or at school to make better use of sight: more light, more contrast, less glare, tidiness and easy-to-find markers."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Adaptació psicosocial",
+        "es": "Adaptación psicosocial",
+        "en": "Psychosocial adjustment"
+      },
+      "def": {
+        "ca": "Procés emocional i social d'acceptar la pèrdua de visió i reorganitzar la vida, les relacions i els projectes. Sovint ajuda el suport psicològic.",
+        "es": "Proceso emocional y social de aceptar la pérdida de visión y reorganizar la vida, las relaciones y los proyectos. A menudo ayuda el apoyo psicológico.",
+        "en": "The emotional and social process of coming to terms with sight loss and reorganising one's life, relationships and plans. Psychological support often helps."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Agudesa visual (AV)",
+        "es": "Agudeza visual (AV)",
+        "en": "Visual acuity (VA)"
       },
       "def": {
         "ca": "Capacitat de l'ull per distingir detalls petits. Es mesura amb optotips (lletres o símbols de mida decreixent) i s'expressa, per exemple, en escala decimal (1,0 és la referència habitual) o en logMAR.",
         "es": "Capacidad del ojo para distinguir detalles pequeños. Se mide con optotipos (letras o símbolos de tamaño decreciente) y se expresa, por ejemplo, en escala decimal (1,0 es la referencia habitual) o en logMAR.",
         "en": "The eye's ability to see fine detail. It is measured with charts of letters or symbols of decreasing size and recorded, for example, as a decimal value (1.0 is the usual reference), a Snellen fraction or logMAR."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Agudesa visual amb la millor correcció",
+        "es": "Agudeza visual con la mejor corrección",
+        "en": "Best-corrected visual acuity (BCVA)"
+      },
+      "def": {
+        "ca": "Agudesa visual mesurada amb les ulleres o lents de contacte que donen el millor resultat. És la que es fa servir per definir la baixa visió.",
+        "es": "Agudeza visual medida con las gafas o lentes de contacto que dan el mejor resultado. Es la que se usa para definir la baja visión.",
+        "en": "Visual acuity measured with the glasses or contact lenses that give the best result. It is the value used to define low vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Agudesa visual de lluny",
+        "es": "Agudeza visual de lejos",
+        "en": "Distance visual acuity"
+      },
+      "def": {
+        "ca": "Agudesa visual mesurada mirant optotips a distància, normalment entre 3 i 6 metres.",
+        "es": "Agudeza visual medida mirando optotipos a distancia, normalmente entre 3 y 6 metros.",
+        "en": "Visual acuity measured by looking at a chart at a distance, usually between 3 and 6 metres."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Agudesa visual de prop",
+        "es": "Agudeza visual de cerca",
+        "en": "Near visual acuity"
+      },
+      "def": {
+        "ca": "Agudesa visual mesurada a distància de lectura, amb textos o símbols de mida decreixent.",
+        "es": "Agudeza visual medida a distancia de lectura, con textos o símbolos de tamaño decreciente.",
+        "en": "Visual acuity measured at reading distance, using text or symbols of decreasing size."
+      },
+      "list": "V6"
     },
     {
       "term": {
         "ca": "Ajuda òptica",
         "es": "Ayuda óptica",
-        "en": "Optical low vision aid"
+        "en": "Optical aid"
       },
       "def": {
         "ca": "Dispositiu amb lents que augmenta la mida de la imatge: lupes de mà o amb peu, lupes amb llum, ulleres d'alta addició o telescopis. Cal triar-la i aprendre a fer-la servir amb un professional.",
         "es": "Dispositivo con lentes que aumenta el tamaño de la imagen: lupas de mano o con pie, lupas con luz, gafas de alta adición o telescopios. Hay que elegirla y aprender a usarla con un profesional.",
         "en": "A device with lenses that makes the image larger: hand-held or stand magnifiers, illuminated magnifiers, high-addition spectacles or telescopes. It should be chosen, and its use learned, with a professional."
-      }
+      },
+      "list": "V6"
     },
     {
       "term": {
-        "ca": "Baixa visió",
-        "es": "Baja visión",
-        "en": "Low vision"
+        "ca": "Albinisme ocular",
+        "es": "Albinismo ocular",
+        "en": "Ocular albinism"
+      },
+      "def": {
+        "ca": "Alteració hereditària en què falta pigment a l'ull. Sol causar baixa agudesa visual, nistagme i molèstia amb la llum.",
+        "es": "Alteración hereditaria en la que falta pigmento en el ojo. Suele causar baja agudeza visual, nistagmo y molestia con la luz.",
+        "en": "An inherited condition in which the eye lacks pigment. It usually causes low visual acuity, nystagmus and sensitivity to light."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Albinisme oculocutani",
+        "es": "Albinismo oculocutáneo",
+        "en": "Oculocutaneous albinism"
+      },
+      "def": {
+        "ca": "Alteració hereditària en què falta pigment als ulls, la pell i els cabells. Afecta la visió de manera semblant a l'albinisme ocular.",
+        "es": "Alteración hereditaria en la que falta pigmento en los ojos, la piel y el pelo. Afecta a la visión de forma parecida al albinismo ocular.",
+        "en": "An inherited condition in which pigment is missing from the eyes, skin and hair. It affects sight in a similar way to ocular albinism."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ampliador de pantalla",
+        "es": "Ampliador de pantalla",
+        "en": "Screen magnifier"
+      },
+      "def": {
+        "ca": "Programa que amplia una part de la pantalla de l'ordinador o del mòbil. Els sistemes operatius n'inclouen un (Lupa de Windows, Zoom d'Apple, Ampliació d'Android) i també n'hi ha d'específics, com ZoomText.",
+        "es": "Programa que amplía una parte de la pantalla del ordenador o del móvil. Los sistemas operativos incluyen uno (Lupa de Windows, Zoom de Apple, Ampliación de Android) y también los hay específicos, como ZoomText.",
+        "en": "Software that enlarges part of a computer or phone screen. Operating systems include one (Windows Magnifier, Apple Zoom, Android Magnification) and there are dedicated products such as ZoomText."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Angle mínim de resolució",
+        "es": "Ángulo mínimo de resolución",
+        "en": "Minimum angle of resolution (MAR)"
+      },
+      "def": {
+        "ca": "El detall més petit, expressat com un angle, que l'ull pot distingir. És la base de l'escala logMAR.",
+        "es": "El detalle más pequeño, expresado como un ángulo, que el ojo puede distinguir. Es la base de la escala logMAR.",
+        "en": "The smallest detail, expressed as an angle, that the eye can resolve. It is the basis of the logMAR scale."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Anirídia",
+        "es": "Aniridia",
+        "en": "Aniridia"
+      },
+      "def": {
+        "ca": "Malaltia congènita en què falta l'iris totalment o parcialment. Sol anar acompanyada de baixa visió, fotofòbia i nistagme.",
+        "es": "Enfermedad congénita en la que falta el iris total o parcialmente. Suele acompañarse de baja visión, fotofobia y nistagmo.",
+        "en": "A congenital condition in which the iris is wholly or partly missing. It is usually accompanied by low vision, light sensitivity and nystagmus."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Astenopia",
+        "es": "Astenopía",
+        "en": "Asthenopia / Eye strain"
+      },
+      "def": {
+        "ca": "Cansament visual: molèsties als ulls, mal de cap o visió borrosa després de fer feina de prop durant molta estona.",
+        "es": "Cansancio visual: molestias en los ojos, dolor de cabeza o visión borrosa después de trabajar de cerca durante mucho rato.",
+        "en": "Eye strain: discomfort, headache or blurred vision after long periods of close work."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Atenció centrada en la persona",
+        "es": "Atención centrada en la persona",
+        "en": "Person-centred care"
+      },
+      "def": {
+        "ca": "Manera d'atendre que parteix dels objectius, les preferències i la vida quotidiana de cada persona, i no només del diagnòstic.",
+        "es": "Forma de atender que parte de los objetivos, las preferencias y la vida cotidiana de cada persona, y no solo del diagnóstico.",
+        "en": "An approach to care built around each person's goals, preferences and daily life rather than the diagnosis alone."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Atròfia òptica",
+        "es": "Atrofia óptica",
+        "en": "Optic atrophy"
+      },
+      "def": {
+        "ca": "Dany del nervi òptic que fa que no transmeti bé la informació visual al cervell. Pot reduir l'agudesa, el camp visual i la visió dels colors.",
+        "es": "Daño del nervio óptico que hace que no transmita bien la información visual al cerebro. Puede reducir la agudeza, el campo visual y la visión de los colores.",
+        "en": "Damage to the optic nerve so that it no longer carries visual information to the brain properly. It can reduce acuity, visual field and colour vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Audiollibre",
+        "es": "Audiolibro",
+        "en": "Audiobook"
+      },
+      "def": {
+        "ca": "Llibre llegit en veu alta i enregistrat, que es pot escoltar al mòbil, a l'ordinador o en reproductors especials.",
+        "es": "Libro leído en voz alta y grabado, que se puede escuchar en el móvil, el ordenador o reproductores especiales.",
+        "en": "A book read aloud and recorded, which can be played on a phone, a computer or a dedicated player."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Augment (X)",
+        "es": "Aumento (X)",
+        "en": "Magnification (X)"
+      },
+      "def": {
+        "ca": "Quantes vegades més gran es veu una imatge amb una ajuda òptica o electrònica. S'escriu amb una X: 2X vol dir el doble de gran.",
+        "es": "Cuántas veces más grande se ve una imagen con una ayuda óptica o electrónica. Se escribe con una X: 2X significa el doble de grande.",
+        "en": "How many times larger an image looks through an optical or electronic aid. It is written with an X: 2X means twice as large."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Augment angular",
+        "es": "Aumento angular",
+        "en": "Angular magnification"
+      },
+      "def": {
+        "ca": "Augment que aconsegueix un telescopi o una ullera: l'objecte no canvia de mida ni de distància, però es veu sota un angle més gran.",
+        "es": "Aumento que consigue un telescopio: el objeto no cambia de tamaño ni de distancia, pero se ve bajo un ángulo mayor.",
+        "en": "Magnification produced by a telescope: the object does not change in size or distance, but it is seen at a larger angle."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Augment per distància relativa",
+        "es": "Aumento por distancia relativa",
+        "en": "Relative distance magnification"
+      },
+      "def": {
+        "ca": "Augment que s'obté apropant l'objecte als ulls: com més a prop, més gran es veu.",
+        "es": "Aumento que se obtiene acercando el objeto a los ojos: cuanto más cerca, más grande se ve.",
+        "en": "Magnification obtained by bringing an object closer to the eyes: the closer it is, the larger it looks."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Augment per mida relativa",
+        "es": "Aumento por tamaño relativo",
+        "en": "Relative size magnification"
+      },
+      "def": {
+        "ca": "Augment que s'obté fent l'objecte més gran, per exemple amb lletra ampliada, rellotges grans o telèfons amb tecles grans.",
+        "es": "Aumento que se obtiene haciendo el objeto más grande, por ejemplo con letra ampliada, relojes grandes o teléfonos con teclas grandes.",
+        "en": "Magnification obtained by making the object itself larger, for example large print, big-faced clocks or phones with large keys."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Augment per projecció",
+        "es": "Aumento por proyección",
+        "en": "Projection magnification"
+      },
+      "def": {
+        "ca": "Augment que s'obté projectant la imatge ampliada en una pantalla, com fan les lupes electròniques o els projectors.",
+        "es": "Aumento que se obtiene proyectando la imagen ampliada en una pantalla, como hacen las lupas electrónicas o los proyectores.",
+        "en": "Magnification obtained by projecting an enlarged image onto a screen, as video magnifiers or projectors do."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Autonomia personal",
+        "es": "Autonomía personal",
+        "en": "Personal autonomy"
+      },
+      "def": {
+        "ca": "Capacitat de prendre decisions i fer les activitats del dia a dia pel propi compte, amb les ajudes o adaptacions necessàries.",
+        "es": "Capacidad de tomar decisiones y hacer las actividades del día a día por cuenta propia, con las ayudas o adaptaciones necesarias.",
+        "en": "The ability to make one's own decisions and carry out everyday activities, with whatever aids or adaptations are needed."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Avaluació de la baixa visió",
+        "es": "Evaluación de la baja visión",
+        "en": "Low vision assessment"
+      },
+      "def": {
+        "ca": "Exploració completa que fa un professional de baixa visió: mesura com hi veu la persona, què necessita fer i quines ajudes i estratègies li poden servir.",
+        "es": "Exploración completa que realiza un profesional de baja visión: mide cómo ve la persona, qué necesita hacer y qué ayudas y estrategias le pueden servir.",
+        "en": "A full examination by a low vision professional: it measures how the person sees, what they need to do and which aids and strategies can help."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Baixa visió (BV)",
+        "es": "Baja visión (BV)",
+        "en": "Low vision (LV)"
       },
       "def": {
         "ca": "Pèrdua de visió que no es pot corregir del tot amb ulleres, lents de contacte, medicació o cirurgia i que dificulta activitats quotidianes, però en què es conserva una resta visual aprofitable.",
         "es": "Pérdida de visión que no se puede corregir del todo con gafas, lentes de contacto, medicación o cirugía y que dificulta actividades cotidianas, pero en la que se conserva un resto visual aprovechable.",
         "en": "Vision loss that cannot be fully corrected with glasses, contact lenses, medication or surgery and that makes everyday tasks difficult, but where some useful residual vision remains."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Bastó blanc",
+        "es": "Bastón blanco",
+        "en": "White cane"
+      },
+      "def": {
+        "ca": "Bastó que fan servir les persones amb discapacitat visual per detectar obstacles i perquè els altres sàpiguen que hi veuen poc. Moltes persones amb baixa visió el fan servir només en alguns moments, per exemple de nit.",
+        "es": "Bastón que usan las personas con discapacidad visual para detectar obstáculos y para que los demás sepan que ven poco. Muchas personas con baja visión lo usan solo en algunos momentos, por ejemplo de noche.",
+        "en": "A cane used by people with visual impairment to detect obstacles and to let others know they see poorly. Many people with low vision use it only at certain times, for example at night."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Bastó d’identificació",
+        "es": "Bastón de identificación",
+        "en": "Identification cane"
+      },
+      "def": {
+        "ca": "Bastó blanc lleuger i curt que serveix per indicar als altres que la persona té discapacitat visual, més que no pas per explorar el terra.",
+        "es": "Bastón blanco ligero y corto que sirve para indicar a los demás que la persona tiene discapacidad visual, más que para explorar el suelo.",
+        "en": "A short, light white cane used mainly to show others that the person has a visual impairment rather than to explore the ground."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Bastó electrònic",
+        "es": "Bastón electrónico",
+        "en": "Smart cane"
+      },
+      "def": {
+        "ca": "Bastó amb sensors que detecten obstacles, també a l'altura del cap, i avisen amb vibracions o sons.",
+        "es": "Bastón con sensores que detectan obstáculos, también a la altura de la cabeza, y avisan con vibraciones o sonidos.",
+        "en": "A cane with sensors that detect obstacles, including at head height, and give warnings through vibration or sound."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Bioretroacció visual",
+        "es": "Biorretroalimentación visual",
+        "en": "Visual biofeedback"
+      },
+      "def": {
+        "ca": "Tècnica d'entrenament que dona a la persona informació en temps real (per exemple, un so) per ajudar-la a fixar la mirada en una zona útil de la retina.",
+        "es": "Técnica de entrenamiento que da a la persona información en tiempo real (por ejemplo, un sonido) para ayudarla a fijar la mirada en una zona útil de la retina.",
+        "en": "A training technique that gives real-time feedback (for example, a sound) to help the person fix their gaze on a useful area of the retina."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Brillantor",
+        "es": "Brillo",
+        "en": "Brightness"
+      },
+      "def": {
+        "ca": "Quantitat de llum que emet o reflecteix una superfície o una pantalla. Ajustar-la bé fa més còmoda la lectura.",
+        "es": "Cantidad de luz que emite o refleja una superficie o una pantalla. Ajustarlo bien hace más cómoda la lectura.",
+        "en": "The amount of light a surface or screen gives off or reflects. Setting it well makes reading more comfortable."
+      },
+      "list": "V6"
     },
     {
       "term": {
@@ -52,31 +471,385 @@
         "ca": "Tota l'àrea que es veu quan l'ull mira fixament un punt, incloent-hi la visió perifèrica (la que hi ha als costats, a dalt i a baix).",
         "es": "Toda el área que se ve cuando el ojo mira fijamente un punto, incluida la visión periférica (la que hay a los lados, arriba y abajo).",
         "en": "The whole area you can see while looking straight at one point, including peripheral (side) vision."
-      }
+      },
+      "list": "V6"
     },
     {
       "term": {
-        "ca": "Cocreació",
-        "es": "Cocreación",
-        "en": "Co-creation"
+        "ca": "Camp visual funcional",
+        "es": "Campo visual funcional",
+        "en": "Functional visual field"
       },
       "def": {
-        "ca": "Manera de dissenyar un recurs o un servei amb la participació activa de les persones que l'utilitzaran. En aquest projecte hi participen persones amb baixa visió, professionals i entitats.",
-        "es": "Forma de diseñar un recurso o un servicio con la participación activa de las personas que lo usarán. En este proyecto participan personas con baja visión, profesionales y entidades.",
-        "en": "Designing a resource or service together with the people who will use it. In this project, people with low vision, professionals and organisations take part."
-      }
+        "ca": "Part del camp visual que la persona fa servir realment en les activitats del dia a dia, com caminar, llegir o conduir.",
+        "es": "Parte del campo visual que la persona usa realmente en las actividades del día a día, como caminar, leer o conducir.",
+        "en": "The part of the visual field a person actually uses in everyday activities such as walking, reading or driving."
+      },
+      "list": "V6"
     },
     {
       "term": {
-        "ca": "DMAE (degeneració macular associada a l'edat)",
-        "es": "DMAE (degeneración macular asociada a la edad)",
-        "en": "AMD (age-related macular degeneration)"
+        "ca": "Campimetria",
+        "es": "Campimetría",
+        "en": "Perimetry"
+      },
+      "def": {
+        "ca": "Prova que mesura el camp visual: la persona mira un punt fix i indica quan veu llums que apareixen en diferents posicions.",
+        "es": "Prueba que mide el campo visual: la persona mira un punto fijo e indica cuándo ve luces que aparecen en distintas posiciones.",
+        "en": "A test that measures the visual field: the person looks at a fixed point and signals when they see lights appearing in different positions."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Carta d’optotips",
+        "es": "Tabla de optotipos",
+        "en": "Visual acuity chart"
+      },
+      "def": {
+        "ca": "Taula amb lletres, números o símbols de mida decreixent que serveix per mesurar l'agudesa visual.",
+        "es": "Tabla con letras, números o símbolos de tamaño decreciente que sirve para medir la agudeza visual.",
+        "en": "A chart of letters, numbers or symbols of decreasing size used to measure visual acuity."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Carta ETDRS",
+        "es": "Carta ETDRS",
+        "en": "ETDRS chart"
+      },
+      "def": {
+        "ca": "Carta d'optotips estandarditzada, amb el mateix nombre de lletres per línia i passos logMAR regulars. És molt útil en baixa visió i en recerca.",
+        "es": "Carta de optotipos estandarizada, con el mismo número de letras por línea y pasos logMAR regulares. Es muy útil en baja visión y en investigación.",
+        "en": "A standardised acuity chart with the same number of letters on each line and regular logMAR steps. It is widely used in low vision and research."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Cataracta",
+        "es": "Catarata",
+        "en": "Cataract"
+      },
+      "def": {
+        "ca": "Opacitat del cristal·lí, la lent de dins l'ull, que fa veure borrós i enlluerna. Es tracta amb cirurgia.",
+        "es": "Opacidad del cristalino, la lente del interior del ojo, que hace ver borroso y deslumbra. Se trata con cirugía.",
+        "en": "Clouding of the lens inside the eye, causing blurred vision and glare. It is treated with surgery."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ceguesa",
+        "es": "Ceguera",
+        "en": "Blindness"
+      },
+      "def": {
+        "ca": "Pèrdua total o gairebé total de la visió. Moltes persones considerades cegues conserven alguna percepció de llum o de formes.",
+        "es": "Pérdida total o casi total de la visión. Muchas personas consideradas ciegas conservan alguna percepción de luz o de formas.",
+        "en": "Total or near-total loss of sight. Many people considered blind still perceive some light or shapes."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ceguesa legal",
+        "es": "Ceguera legal",
+        "en": "Legal blindness"
+      },
+      "def": {
+        "ca": "Situació en què la visió està per sota d'uns límits fixats per la llei o per una entitat (a l'ONCE, agudesa visual igual o inferior a 0,1 o camp visual igual o inferior a 10 graus en el millor ull i amb correcció). Moltes persones amb ceguesa legal conserven una mica de visió.",
+        "es": "Situación en la que la visión está por debajo de unos límites fijados por la ley o por una entidad (en la ONCE, agudeza visual igual o inferior a 0,1 o campo visual igual o inferior a 10 grados en el mejor ojo y con corrección). Muchas personas con ceguera legal conservan algo de visión.",
+        "en": "When vision is below limits set by law or by an organisation (for ONCE membership in Spain, visual acuity of 0.1 or less, or a visual field of 10 degrees or less, in the better eye with correction). Many legally blind people still have some sight."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ceguesa nocturna o nictalopia",
+        "es": "Ceguera nocturna o nictalopía",
+        "en": "Night blindness or nyctalopia"
+      },
+      "def": {
+        "ca": "Dificultat per veure-hi amb poca llum o de nit. És un símptoma freqüent de la retinosi pigmentària.",
+        "es": "Dificultad para ver con poca luz o de noche. Es un síntoma frecuente de la retinosis pigmentaria.",
+        "en": "Difficulty seeing in dim light or at night. It is a common symptom of retinitis pigmentosa."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Circuit tancat de televisió (CCTV)",
+        "es": "Circuito cerrado de televisión (CCTV)",
+        "en": "Closed-circuit television (CCTV)"
+      },
+      "def": {
+        "ca": "Nom tradicional de la lupa electrònica de sobretaula: una càmera que amplia el text o els objectes i els mostra en una pantalla.",
+        "es": "Nombre tradicional de la lupa electrónica de sobremesa: una cámara que amplía el texto o los objetos y los muestra en una pantalla.",
+        "en": "The traditional name for a desktop video magnifier: a camera that enlarges text or objects and shows them on a screen."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Coloboma",
+        "es": "Coloboma",
+        "en": "Coloboma"
+      },
+      "def": {
+        "ca": "Malformació congènita en què falta una part d'alguna estructura de l'ull, com l'iris, la retina o el nervi òptic.",
+        "es": "Malformación congénita en la que falta una parte de alguna estructura del ojo, como el iris, la retina o el nervio óptico.",
+        "en": "A congenital malformation in which part of a structure of the eye, such as the iris, retina or optic nerve, is missing."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Constricció del camp visual",
+        "es": "Constricción del campo visual",
+        "en": "Visual field constriction"
+      },
+      "def": {
+        "ca": "Reducció del camp visual des de la perifèria cap al centre, de manera que es veu cada cop menys pels costats.",
+        "es": "Reducción del campo visual desde la periferia hacia el centro, de modo que se ve cada vez menos por los lados.",
+        "en": "Narrowing of the visual field from the edges inwards, so that less and less can be seen to the sides."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Conversió de text a veu",
+        "es": "Conversión de texto a voz",
+        "en": "Text-to-speech conversion"
+      },
+      "def": {
+        "ca": "Tecnologia que llegeix en veu alta un text escrit, per exemple al mòbil, a l'ordinador o amb aplicacions que fotografien documents.",
+        "es": "Tecnología que lee en voz alta un texto escrito, por ejemplo en el móvil, el ordenador o con aplicaciones que fotografían documentos.",
+        "en": "Technology that reads written text aloud, for example on a phone, a computer or with apps that photograph documents."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Deficiència visual",
+        "es": "Deficiencia visual",
+        "en": "Visual impairment"
+      },
+      "def": {
+        "ca": "Reducció de la funció visual (agudesa, camp visual, contrast…) mesurada clínicament, sigui quina sigui la causa.",
+        "es": "Reducción de la función visual (agudeza, campo visual, contraste…) medida clínicamente, sea cual sea la causa.",
+        "en": "A clinically measured reduction in visual function (acuity, visual field, contrast and so on), whatever the cause."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Degeneració macular associada a l'edat",
+        "es": "Degeneración macular asociada a la edad",
+        "en": "Age-related macular degeneration"
       },
       "def": {
         "ca": "Malaltia de la màcula, la zona central de la retina, relacionada amb l'edat. Afecta la visió central (llegir, reconèixer cares), mentre que la visió perifèrica sol mantenir-se.",
         "es": "Enfermedad de la mácula, la zona central de la retina, relacionada con la edad. Afecta a la visión central (leer, reconocer caras), mientras que la visión periférica suele mantenerse.",
         "en": "An age-related disease of the macula, the central part of the retina. It affects central vision (reading, recognising faces), while peripheral vision is usually preserved."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Despreniment de retina",
+        "es": "Desprendimiento de retina",
+        "en": "Retinal detachment"
+      },
+      "def": {
+        "ca": "Separació de la retina de la paret de l'ull. És una urgència: si apareixen llums, moltes taques o una cortina a la visió, cal anar a urgències.",
+        "es": "Separación de la retina de la pared del ojo. Es una urgencia: si aparecen luces, muchas manchas o una cortina en la visión, hay que ir a urgencias.",
+        "en": "The retina coming away from the wall of the eye. It is an emergency: flashes, a shower of floaters or a curtain over the vision need urgent care."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Diòptria (D)",
+        "es": "Dioptría (D)",
+        "en": "Dioptre (D)"
+      },
+      "def": {
+        "ca": "Unitat que mesura la potència d'una lent: com més diòptries, més desvia la llum. També s'usa per expressar la graduació de les ulleres.",
+        "es": "Unidad que mide la potencia de una lente: cuantas más dioptrías, más desvía la luz. También se usa para expresar la graduación de las gafas.",
+        "en": "The unit of lens power: the more dioptres, the more the lens bends light. It is also used for spectacle prescriptions."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Dioptria prismàtica (DP o Δ)",
+        "es": "Dioptría prismática (DP o Δ)",
+        "en": "Prism dioptre (PD or Δ)"
+      },
+      "def": {
+        "ca": "Unitat que mesura quant desvia la llum un prisma. Es fa servir per prescriure prismes en ulleres.",
+        "es": "Unidad que mide cuánto desvía la luz un prisma. Se usa para prescribir prismas en gafas.",
+        "en": "The unit that measures how much a prism deviates light. It is used when prescribing prisms in glasses."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Diplopia",
+        "es": "Diplopía",
+        "en": "Diplopia / Double vision"
+      },
+      "def": {
+        "ca": "Visió doble: es veuen dues imatges d'un mateix objecte. Cal consultar-ho, sobretot si apareix de cop.",
+        "es": "Visión doble: se ven dos imágenes de un mismo objeto. Hay que consultarlo, sobre todo si aparece de golpe.",
+        "en": "Double vision: seeing two images of a single object. It needs checking, especially if it comes on suddenly."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Discapacitat visual",
+        "es": "Discapacidad visual",
+        "en": "Visual disability"
+      },
+      "def": {
+        "ca": "Limitació en les activitats i la participació social que resulta d'una deficiència visual i de les barreres de l'entorn.",
+        "es": "Limitación en las actividades y la participación social que resulta de una deficiencia visual y de las barreras del entorno.",
+        "en": "Limitation in activities and social participation that results from visual impairment combined with barriers in the environment."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Discapacitat visual cerebral",
+        "es": "Discapacidad visual cerebral",
+        "en": "Cerebral visual impairment"
+      },
+      "def": {
+        "ca": "Dificultat visual causada per una alteració de les zones del cervell que processen la visió, encara que els ulls estiguin sans. És freqüent en infants.",
+        "es": "Dificultad visual causada por una alteración de las zonas del cerebro que procesan la visión, aunque los ojos estén sanos. Es frecuente en la infancia.",
+        "en": "Visual difficulty caused by damage to the parts of the brain that process vision, even when the eyes are healthy. It is common in children."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Discriminació cromàtica",
+        "es": "Discriminación cromática",
+        "en": "Colour discrimination"
+      },
+      "def": {
+        "ca": "Capacitat de distingir colors i matisos entre si.",
+        "es": "Capacidad de distinguir colores y matices entre sí.",
+        "en": "The ability to tell colours and shades apart."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Dispositiu visual de cap",
+        "es": "Dispositivo de visión de cabeza",
+        "en": "Head-mounted vision device"
+      },
+      "def": {
+        "ca": "Ulleres o visor electrònic que es porta al cap i que amplia la imatge, millora el contrast o reorganitza el camp visual.",
+        "es": "Gafas o visor electrónico que se lleva en la cabeza y que amplía la imagen, mejora el contraste o reorganiza el campo visual.",
+        "en": "Electronic glasses or a headset that enlarges the image, improves contrast or remaps the visual field."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Distància de lectura",
+        "es": "Distancia de lectura",
+        "en": "Reading distance"
+      },
+      "def": {
+        "ca": "Distància entre els ulls i el text. Amb ajudes de baixa visió sovint és més curta del normal, i cal aprendre-la.",
+        "es": "Distancia entre los ojos y el texto. Con ayudas de baja visión a menudo es más corta de lo normal, y hay que aprenderla.",
+        "en": "The distance between the eyes and the text. With low vision aids it is often shorter than usual and has to be learned."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Distància de treball",
+        "es": "Distancia de trabajo",
+        "en": "Working distance"
+      },
+      "def": {
+        "ca": "Distància a la qual cal posar l'objecte o el text perquè una ajuda òptica doni una imatge nítida.",
+        "es": "Distancia a la que hay que poner el objeto o el texto para que una ayuda óptica dé una imagen nítida.",
+        "en": "The distance at which an object or text must be held for an optical aid to give a sharp image."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Distància focal",
+        "es": "Distancia focal",
+        "en": "Focal length"
+      },
+      "def": {
+        "ca": "Distància a la qual una lent enfoca la llum. En una lupa indica a quina distància s'ha de posar del text.",
+        "es": "Distancia a la que una lente enfoca la luz. En una lupa indica a qué distancia hay que ponerla del texto.",
+        "en": "The distance at which a lens brings light to a focus. For a magnifier it shows how far from the text it must be held."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Distròfia de cons i bastons",
+        "es": "Distrofia de conos y bastones",
+        "en": "Cone-rod dystrophy"
+      },
+      "def": {
+        "ca": "Malaltia hereditària de la retina que afecta primer els cons (visió central i colors) i després els bastons (visió perifèrica i nocturna).",
+        "es": "Enfermedad hereditaria de la retina que afecta primero a los conos (visión central y colores) y después a los bastones (visión periférica y nocturna).",
+        "en": "An inherited retinal condition that first affects the cones (central and colour vision) and then the rods (side and night vision)."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Distròfia hereditària de la retina",
+        "es": "Distrofia hereditaria de la retina",
+        "en": "Inherited retinal dystrophy"
+      },
+      "def": {
+        "ca": "Grup de malalties genètiques que fan que la retina es vagi deteriorant, com la retinosi pigmentària o la malaltia de Stargardt.",
+        "es": "Grupo de enfermedades genéticas que hacen que la retina se vaya deteriorando, como la retinosis pigmentaria o la enfermedad de Stargardt.",
+        "en": "A group of genetic conditions in which the retina gradually deteriorates, such as retinitis pigmentosa or Stargardt disease."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Doblet",
+        "es": "Doblete",
+        "en": "Doublet"
+      },
+      "def": {
+        "ca": "Lupa formada per dues lents juntes, que dona una imatge més nítida i amb menys distorsió que una sola lent.",
+        "es": "Lupa formada por dos lentes juntas, que da una imagen más nítida y con menos distorsión que una sola lente.",
+        "en": "A magnifier made of two lenses together, giving a sharper image with less distortion than a single lens."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Edema macular diabètic",
+        "es": "Edema macular diabético",
+        "en": "Diabetic macular oedema"
+      },
+      "def": {
+        "ca": "Acumulació de líquid a la màcula a causa de la diabetis. Fa veure borrós al centre i té tractament si es detecta aviat.",
+        "es": "Acumulación de líquido en la mácula a causa de la diabetes. Hace ver borroso en el centro y tiene tratamiento si se detecta pronto.",
+        "en": "Fluid build-up in the macula caused by diabetes. It blurs central vision and can be treated if found early."
+      },
+      "list": "V6"
     },
     {
       "term": {
@@ -88,7 +861,73 @@
         "ca": "Molèstia o pèrdua de visió causada per un excés de llum o per reflexos. És molt freqüent en persones amb baixa visió i es pot reduir amb filtres, visera i una bona il·luminació.",
         "es": "Molestia o pérdida de visión causada por un exceso de luz o por reflejos. Es muy frecuente en personas con baja visión y se puede reducir con filtros, visera y una buena iluminación.",
         "en": "Discomfort or loss of vision caused by too much light or by reflections. It is very common in low vision and can be reduced with filters, a visor or cap, and good lighting."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Entrenament de la lectura",
+        "es": "Entrenamiento de la lectura",
+        "en": "Reading training"
+      },
+      "def": {
+        "ca": "Exercicis guiats per llegir millor amb baixa visió: fer servir la visió excèntrica, moure bé els ulls o la lupa, i guanyar velocitat.",
+        "es": "Ejercicios guiados para leer mejor con baja visión: usar la visión excéntrica, mover bien los ojos o la lupa, y ganar velocidad.",
+        "en": "Guided exercises to read better with low vision: using eccentric viewing, moving the eyes or the magnifier well, and building speed."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Entrenament en l'ús d'ajudes visuals",
+        "es": "Entrenamiento en el uso de ayudas visuales",
+        "en": "Training in the use of visual aids"
+      },
+      "def": {
+        "ca": "Aprenentatge, amb un professional, per fer servir bé una ajuda: a quina distància, amb quina llum i en quines tasques.",
+        "es": "Aprendizaje, con un profesional, para usar bien una ayuda: a qué distancia, con qué luz y en qué tareas.",
+        "en": "Learning, with a professional, how to use an aid properly: at what distance, with what lighting and for which tasks."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Entrenament perceptiu",
+        "es": "Entrenamiento perceptivo",
+        "en": "Perceptual training"
+      },
+      "def": {
+        "ca": "Exercicis repetits que ajuden el cervell a aprofitar millor la visió que queda, per exemple per reconèixer formes o contrastos.",
+        "es": "Ejercicios repetidos que ayudan al cerebro a aprovechar mejor la visión que queda, por ejemplo para reconocer formas o contrastes.",
+        "en": "Repeated exercises that help the brain make better use of remaining sight, for example to recognise shapes or contrasts."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Equip multidisciplinari",
+        "es": "Equipo multidisciplinar",
+        "en": "Multidisciplinary team"
+      },
+      "def": {
+        "ca": "Professionals de diferents àmbits (oftalmologia, optometria, rehabilitació, psicologia, treball social…) que treballen coordinats amb la persona.",
+        "es": "Profesionales de distintos ámbitos (oftalmología, optometría, rehabilitación, psicología, trabajo social…) que trabajan coordinados con la persona.",
+        "en": "Professionals from different fields (ophthalmology, optometry, rehabilitation, psychology, social work and others) working together with the person."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Escala LogMAR",
+        "es": "Escala LogMAR",
+        "en": "LogMAR scale"
+      },
+      "def": {
+        "ca": "Manera d'expressar l'agudesa visual amb el logaritme de l'angle mínim de resolució. 0,0 equival a una visió normal i els valors més alts indiquen menys visió.",
+        "es": "Forma de expresar la agudeza visual con el logaritmo del ángulo mínimo de resolución. 0,0 equivale a una visión normal y los valores más altos indican menos visión.",
+        "en": "A way of recording visual acuity as the logarithm of the minimum angle of resolution. 0.0 is normal vision and higher values mean poorer sight."
+      },
+      "list": "V6"
     },
     {
       "term": {
@@ -100,19 +939,255 @@
         "ca": "Zona del camp visual on no es veu o es veu malament, envoltada de zones on la visió es conserva. Pot ser central (per exemple, en la DMAE) o perifèric.",
         "es": "Zona del campo visual en la que no se ve o se ve mal, rodeada de zonas donde la visión se conserva. Puede ser central (por ejemplo, en la DMAE) o periférico.",
         "en": "An area of the visual field where vision is missing or reduced, surrounded by areas of preserved vision. It can be central (for example in AMD) or peripheral."
-      }
+      },
+      "list": "V6"
     },
     {
       "term": {
-        "ca": "Filtre selectiu",
-        "es": "Filtro selectivo",
-        "en": "Filter lenses"
+        "ca": "Escotoma arciforme",
+        "es": "Escotoma arciforme",
+        "en": "Arcuate scotoma"
+      },
+      "def": {
+        "ca": "Zona sense visió en forma d'arc, típica del glaucoma.",
+        "es": "Zona sin visión en forma de arco, típica del glaucoma.",
+        "en": "An arc-shaped area of missing vision, typical of glaucoma."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Escotoma central",
+        "es": "Escotoma central",
+        "en": "Central scotoma"
+      },
+      "def": {
+        "ca": "Taca o zona sense visió al centre del camp visual, just on es mira. És típic de la DMAE i d'altres malalties de la màcula.",
+        "es": "Mancha o zona sin visión en el centro del campo visual, justo donde se mira. Es típico de la DMAE y de otras enfermedades de la mácula.",
+        "en": "A blind spot in the centre of the visual field, exactly where one looks. It is typical of AMD and other macular conditions."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Escotoma paracentral",
+        "es": "Escotoma paracentral",
+        "en": "Paracentral scotoma"
+      },
+      "def": {
+        "ca": "Zona sense visió a prop del centre del camp visual, però no just al punt de fixació.",
+        "es": "Zona sin visión cerca del centro del campo visual, pero no justo en el punto de fijación.",
+        "en": "An area of missing vision near the centre of the visual field, but not at the point of fixation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Especialista en orientació i mobilitat",
+        "es": "Especialista en orientación y movilidad",
+        "en": "Orientation and mobility specialist"
+      },
+      "def": {
+        "ca": "Professional que ensenya a desplaçar-se amb seguretat i autonomia: ús del bastó, rutes, transport públic i tècniques de guia.",
+        "es": "Profesional que enseña a desplazarse con seguridad y autonomía: uso del bastón, rutas, transporte público y técnicas de guía.",
+        "en": "A professional who teaches safe, independent travel: using a cane, learning routes, public transport and sighted guide techniques."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Especialista en rehabilitació visual",
+        "es": "Especialista en rehabilitación visual",
+        "en": "Vision rehabilitation therapist"
+      },
+      "def": {
+        "ca": "Professional que ajuda a aprofitar la visió que queda amb entrenament, ajudes i estratègies per a les tasques de cada dia.",
+        "es": "Profesional que ayuda a aprovechar la visión que queda con entrenamiento, ayudas y estrategias para las tareas de cada día.",
+        "en": "A professional who helps people make the most of their remaining sight through training, aids and strategies for daily tasks."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Estabilitat de fixació",
+        "es": "Estabilidad de fijación",
+        "en": "Fixation stability"
+      },
+      "def": {
+        "ca": "Capacitat de mantenir la mirada quieta en un punt. Quan la màcula està malmesa sol ser més inestable i dificulta la lectura.",
+        "es": "Capacidad de mantener la mirada quieta en un punto. Cuando la mácula está dañada suele ser más inestable y dificulta la lectura.",
+        "en": "The ability to hold the gaze steady on one point. When the macula is damaged it tends to be less stable, which makes reading harder."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Estereòpsia",
+        "es": "Estereopsis",
+        "en": "Stereopsis"
+      },
+      "def": {
+        "ca": "Percepció del relleu i de la profunditat que s'aconsegueix combinant les imatges dels dos ulls.",
+        "es": "Percepción del relieve y la profundidad que se consigue combinando las imágenes de los dos ojos.",
+        "en": "Perception of depth and three dimensions obtained by combining the images from both eyes."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Estimulació visual",
+        "es": "Estimulación visual",
+        "en": "Visual stimulation"
+      },
+      "def": {
+        "ca": "Activitats que ofereixen estímuls visuals adaptats (llums, contrastos, colors) per afavorir el desenvolupament i l'ús de la visió, sobretot en infants.",
+        "es": "Actividades que ofrecen estímulos visuales adaptados (luces, contrastes, colores) para favorecer el desarrollo y el uso de la visión, sobre todo en la infancia.",
+        "en": "Activities that provide adapted visual stimuli (lights, contrasts, colours) to encourage the development and use of sight, especially in children."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Faristol de lectura",
+        "es": "Atril de lectura",
+        "en": "Reading stand"
+      },
+      "def": {
+        "ca": "Suport inclinat que aguanta el llibre o el document a la distància i l'angle adequats, i evita adoptar postures forçades.",
+        "es": "Soporte inclinado que sostiene el libro o el documento a la distancia y el ángulo adecuados, y evita posturas forzadas.",
+        "en": "A sloping stand that holds a book or document at the right distance and angle and avoids awkward postures."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Fatiga visual",
+        "es": "Fatiga visual",
+        "en": "Visual fatigue"
+      },
+      "def": {
+        "ca": "Cansament dels ulls i de la vista després d'un esforç visual prolongat. Fer pauses i millorar la llum hi ajuda.",
+        "es": "Cansancio de los ojos y de la vista tras un esfuerzo visual prolongado. Hacer pausas y mejorar la luz ayuda.",
+        "en": "Tiredness of the eyes after prolonged visual effort. Taking breaks and improving lighting help."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Filtre de densitat neutra",
+        "es": "Filtro de densidad neutra",
+        "en": "Neutral density filter (ND filter)"
+      },
+      "def": {
+        "ca": "Filtre gris que redueix la quantitat de llum sense canviar els colors, com unes ulleres de sol fosques.",
+        "es": "Filtro gris que reduce la cantidad de luz sin cambiar los colores, como unas gafas de sol oscuras.",
+        "en": "A grey filter that reduces the amount of light without changing colours, like dark sunglasses."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Filtre de tall selectiu",
+        "es": "Filtro de corte selectivo",
+        "en": "Cut-off filter"
       },
       "def": {
         "ca": "Lent tintada que bloqueja una part de la llum (sovint la de longitud d'ona curta) per reduir l'enlluernament i millorar la sensació de contrast.",
         "es": "Lente tintada que bloquea una parte de la luz (a menudo la de longitud de onda corta) para reducir el deslumbramiento y mejorar la sensación de contraste.",
         "en": "A tinted lens that blocks part of the light (often short-wavelength light) to reduce glare and improve perceived contrast."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Filtre fotocromàtic",
+        "es": "Filtro fotocromático",
+        "en": "Photochromic filter"
+      },
+      "def": {
+        "ca": "Lent que s'enfosqueix sola amb la llum del sol i s'aclareix a l'interior.",
+        "es": "Lente que se oscurece sola con la luz del sol y se aclara en interiores.",
+        "en": "A lens that darkens by itself in sunlight and clears indoors."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Filtre polaritzant",
+        "es": "Filtro polarizante",
+        "en": "Polarising filter"
+      },
+      "def": {
+        "ca": "Filtre que elimina els reflexos de superfícies com l'aigua, l'asfalt mullat o els vidres.",
+        "es": "Filtro que elimina los reflejos de superficies como el agua, el asfalto mojado o los cristales.",
+        "en": "A filter that removes reflections from surfaces such as water, wet roads or glass."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Filtre terapèutic",
+        "es": "Filtro terapéutico",
+        "en": "Low vision filter"
+      },
+      "def": {
+        "ca": "Filtre de color recomanat per un professional per reduir l'enlluernament i millorar el contrast en persones amb baixa visió.",
+        "es": "Filtro de color recomendado por un profesional para reducir el deslumbramiento y mejorar el contraste en personas con baja visión.",
+        "en": "A tinted filter recommended by a professional to reduce glare and improve contrast for people with low vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Fixació excèntrica",
+        "es": "Fijación excéntrica",
+        "en": "Eccentric fixation"
+      },
+      "def": {
+        "ca": "Hàbit de mirar amb una zona de la retina fora del centre quan la màcula no funciona. Pot aparèixer sol o entrenar-se.",
+        "es": "Hábito de mirar con una zona de la retina fuera del centro cuando la mácula no funciona. Puede aparecer solo o entrenarse.",
+        "en": "Habitually looking with an area of the retina away from the centre when the macula does not work. It may develop by itself or be trained."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Fotofòbia",
+        "es": "Fotofobia",
+        "en": "Photophobia"
+      },
+      "def": {
+        "ca": "Molèstia o dolor davant la llum, que fa difícil veure-hi amb llum intensa. Els filtres selectius, les viseres i el mode fosc de les pantalles poden ajudar.",
+        "es": "Molestia o dolor ante la luz, que dificulta ver con luz intensa. Los filtros selectivos, las viseras y el modo oscuro de las pantallas pueden ayudar.",
+        "en": "Discomfort or pain caused by light, making it hard to see in bright conditions. Selective filters, peaked caps and dark mode on screens can help."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Fotòpsies",
+        "es": "Fotopsias",
+        "en": "Photopsias"
+      },
+      "def": {
+        "ca": "Llampecs o llums que es veuen sense que hi siguin. Si apareixen de cop, cal consultar-ho de seguida per descartar un problema de retina.",
+        "es": "Destellos o luces que se ven sin que estén. Si aparecen de golpe, hay que consultarlo enseguida para descartar un problema de retina.",
+        "en": "Flashes of light seen when none are there. If they start suddenly, they should be checked straight away to rule out a retinal problem."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Funció de sensibilitat al contrast (FSC)",
+        "es": "Función de sensibilidad al contraste",
+        "en": "Contrast sensitivity function (CSF)"
+      },
+      "def": {
+        "ca": "Corba que mostra quin contrast mínim cal per veure detalls de diferents mides. Dona més informació que l'agudesa visual sola.",
+        "es": "Curva que muestra qué contraste mínimo hace falta para ver detalles de distintos tamaños. Da más información que la agudeza visual sola.",
+        "en": "A curve showing the minimum contrast needed to see details of different sizes. It tells more than visual acuity alone."
+      },
+      "list": "V6"
     },
     {
       "term": {
@@ -124,7 +1199,99 @@
         "ca": "Grup de malalties que danyen el nervi òptic, sovint associades a una pressió intraocular elevada. Sol afectar primer la visió perifèrica i, al principi, no fa símptomes; per això són importants les revisions.",
         "es": "Grupo de enfermedades que dañan el nervio óptico, a menudo asociadas a una presión intraocular elevada. Suele afectar primero a la visión periférica y, al principio, no da síntomas; por eso son importantes las revisiones.",
         "en": "A group of diseases that damage the optic nerve, often associated with raised eye pressure. It usually affects peripheral vision first and has no symptoms at the start, which is why regular check-ups matter."
-      }
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Glaucoma congènit",
+        "es": "Glaucoma congénito",
+        "en": "Congenital glaucoma"
+      },
+      "def": {
+        "ca": "Glaucoma present des del naixement o els primers anys de vida. Pot fer que l'ull sigui més gran i que la llum molesti; requereix tractament ràpid.",
+        "es": "Glaucoma presente desde el nacimiento o los primeros años de vida. Puede hacer que el ojo sea más grande y que la luz moleste; requiere tratamiento rápido.",
+        "en": "Glaucoma present at birth or in early childhood. The eye may be enlarged and light uncomfortable; it needs prompt treatment."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Gos guia o gos pigall",
+        "es": "Perro guía",
+        "en": "Guide dog"
+      },
+      "def": {
+        "ca": "Gos ensinistrat per guiar una persona cega o amb baixa visió, evitant obstacles i ajudant-la a desplaçar-se amb seguretat.",
+        "es": "Perro adiestrado para guiar a una persona ciega o con baja visión, evitando obstáculos y ayudándola a desplazarse con seguridad.",
+        "en": "A dog trained to guide a blind or partially sighted person, avoiding obstacles and helping them travel safely."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Guia de lectura",
+        "es": "Guía de lectura",
+        "en": "Reading guide"
+      },
+      "def": {
+        "ca": "Regle, làmina fosca o eina digital que marca la línia que s'està llegint i ajuda a no perdre-la.",
+        "es": "Regla, lámina oscura o herramienta digital que marca la línea que se está leyendo y ayuda a no perderla.",
+        "en": "A ruler, dark strip or digital tool that marks the line being read and helps keep the place."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Guia de signatura",
+        "es": "Guía de firma",
+        "en": "Signature guide"
+      },
+      "def": {
+        "ca": "Plantilla amb una finestra que indica on s'ha de signar un document.",
+        "es": "Plantilla con una ventana que indica dónde hay que firmar un documento.",
+        "en": "A template with a window that shows where to sign a document."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Hemianòpsia heterònima",
+        "es": "Hemianopsia heterónima",
+        "en": "Heteronymous hemianopia"
+      },
+      "def": {
+        "ca": "Pèrdua de la meitat del camp visual en costats oposats de cada ull (per exemple, les dues meitats externes). Sol deure's a lesions a prop del quiasma òptic.",
+        "es": "Pérdida de la mitad del campo visual en lados opuestos de cada ojo (por ejemplo, las dos mitades externas). Suele deberse a lesiones cerca del quiasma óptico.",
+        "en": "Loss of half the visual field on opposite sides in each eye (for example, both outer halves). It is usually caused by damage near the optic chiasm."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Hemianòpsia homònima",
+        "es": "Hemianopsia homónima",
+        "en": "Homonymous hemianopia"
+      },
+      "def": {
+        "ca": "Pèrdua de la mateixa meitat del camp visual (dreta o esquerra) en tots dos ulls. Sol aparèixer després d'un ictus o d'una lesió cerebral.",
+        "es": "Pérdida de la misma mitad del campo visual (derecha o izquierda) en ambos ojos. Suele aparecer tras un ictus o una lesión cerebral.",
+        "en": "Loss of the same half (right or left) of the visual field in both eyes. It often follows a stroke or brain injury."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Inversió del contrast",
+        "es": "Inversión de contraste",
+        "en": "Contrast reversal"
+      },
+      "def": {
+        "ca": "Mostrar el text clar sobre fons fosc en lloc de fosc sobre clar. A moltes persones amb baixa visió els enlluerna menys.",
+        "es": "Mostrar el texto claro sobre fondo oscuro en lugar de oscuro sobre claro. A muchas personas con baja visión les deslumbra menos.",
+        "en": "Showing light text on a dark background instead of dark on light. Many people with low vision find it causes less glare."
+      },
+      "list": "V6"
     },
     {
       "term": {
@@ -136,6 +1303,1202 @@
         "ca": "Programa que llegeix en veu alta (o mostra en braille) el contingut de la pantalla. Alguns exemples són NVDA, JAWS, VoiceOver o TalkBack.",
         "es": "Programa que lee en voz alta (o muestra en braille) el contenido de la pantalla. Algunos ejemplos son NVDA, JAWS, VoiceOver o TalkBack.",
         "en": "Software that reads the screen content aloud (or shows it in braille). Examples include NVDA, JAWS, VoiceOver and TalkBack."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lent d’aproximació",
+        "es": "Lente de aproximación o capuchón",
+        "en": "Reading cap"
+      },
+      "def": {
+        "ca": "Lent positiva que es col·loca davant de les ulleres per poder veure de prop amb més augment.",
+        "es": "Lente positiva que se coloca delante de las gafas para poder ver de cerca con más aumento.",
+        "en": "A plus lens placed in front of glasses to see close up with more magnification."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lent hiperocular",
+        "es": "Lente hiperocular",
+        "en": "Hyperocular lens"
+      },
+      "def": {
+        "ca": "Lent d'alta potència muntada en ulleres que permet llegir amb augment, apropant molt el text als ulls.",
+        "es": "Lente de alta potencia montada en gafas que permite leer con aumento, acercando mucho el texto a los ojos.",
+        "en": "A high-power lens mounted in glasses that allows magnified reading by holding the text very close to the eyes."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lent prismàtica",
+        "es": "Lente prismática",
+        "en": "Prismatic lens"
+      },
+      "def": {
+        "ca": "Lent que incorpora un prisma per desviar la imatge, per exemple per ajudar a llegir amb altes addicions o desplaçar-la cap a una zona útil.",
+        "es": "Lente que incorpora un prisma para desviar la imagen, por ejemplo para ayudar a leer con altas adiciones o desplazarla hacia una zona útil.",
+        "en": "A lens containing a prism that shifts the image, for example to help with reading at high additions or to move it to a more useful area."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lesió cerebral adquirida",
+        "es": "Lesión cerebral adquirida",
+        "en": "Acquired brain injury"
+      },
+      "def": {
+        "ca": "Dany al cervell que apareix després del naixement, per exemple per un ictus, un traumatisme o un tumor. Pot afectar la visió encara que els ulls estiguin sans.",
+        "es": "Daño en el cerebro que aparece después del nacimiento, por ejemplo por un ictus, un traumatismo o un tumor. Puede afectar a la visión aunque los ojos estén sanos.",
+        "en": "Brain damage that occurs after birth, for example from a stroke, head injury or tumour. It can affect sight even when the eyes are healthy."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Línia braille",
+        "es": "Línea braille",
+        "en": "Refreshable braille display"
+      },
+      "def": {
+        "ca": "Aparell que es connecta a l'ordinador o al mòbil i mostra el text de la pantalla en braille, amb punts que pugen i baixen. El fan servir sobretot persones amb ceguesa o molt poca visió.",
+        "es": "Aparato que se conecta al ordenador o al móvil y muestra el texto de la pantalla en braille, con puntos que suben y bajan. Lo usan sobre todo personas con ceguera o muy poca visión.",
+        "en": "A device connected to a computer or phone that shows on-screen text in braille, using pins that move up and down. Used mainly by people who are blind or have very little sight."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Locus retinal preferent",
+        "es": "Locus retiniano preferente",
+        "en": "Preferred retinal locus"
+      },
+      "def": {
+        "ca": "Zona de la retina fora de la màcula que la persona fa servir per mirar quan el centre no funciona. Es pot entrenar per llegir millor.",
+        "es": "Zona de la retina fuera de la mácula que la persona usa para mirar cuando el centro no funciona. Se puede entrenar para leer mejor.",
+        "en": "An area of the retina outside the macula that the person uses to look with when the centre does not work. It can be trained to improve reading."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa amb il·luminació",
+        "es": "Lupa con iluminación",
+        "en": "Illuminated magnifier"
+      },
+      "def": {
+        "ca": "Lupa amb llum incorporada, que millora el contrast i permet llegir en llocs amb poca llum.",
+        "es": "Lupa con luz incorporada, que mejora el contraste y permite leer en lugares con poca luz.",
+        "en": "A magnifier with a built-in light, which improves contrast and makes reading possible in dim places."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa de lectura",
+        "es": "Lupa de lectura",
+        "en": "Reading magnifier"
+      },
+      "def": {
+        "ca": "Lupa pensada per llegir textos, sovint de forma rectangular o de barra, que es passa per sobre de la línia.",
+        "es": "Lupa pensada para leer textos, a menudo de forma rectangular o de barra, que se pasa por encima de la línea.",
+        "en": "A magnifier designed for reading, often rectangular or bar-shaped, that is moved along the line of text."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa de mà",
+        "es": "Lupa de mano",
+        "en": "Handheld magnifier"
+      },
+      "def": {
+        "ca": "Lupa que s'aguanta amb la mà a la distància adequada del text o de l'objecte. És pràctica per a lectures curtes, com preus o etiquetes.",
+        "es": "Lupa que se sostiene con la mano a la distancia adecuada del texto o del objeto. Es práctica para lecturas cortas, como precios o etiquetas.",
+        "en": "A magnifier held in the hand at the right distance from the text or object. It is handy for short tasks such as prices or labels."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa de suport",
+        "es": "Lupa de apoyo o soporte",
+        "en": "Stand magnifier"
+      },
+      "def": {
+        "ca": "Lupa amb peu que es recolza sobre el paper i manté la distància correcta sola. És útil per a persones amb tremolors o per llegir estona.",
+        "es": "Lupa con pie que se apoya sobre el papel y mantiene sola la distancia correcta. Es útil para personas con temblor o para leer rato.",
+        "en": "A magnifier on a stand that rests on the page and keeps the right distance by itself. It suits people with a tremor or longer reading."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa electrònica",
+        "es": "Lupa electrónica",
+        "en": "Video magnifier"
+      },
+      "def": {
+        "ca": "Dispositiu amb càmera i pantalla que amplia textos i objectes i permet canviar colors i contrast. N'hi ha de portàtils i de sobretaula (telelupes).",
+        "es": "Dispositivo con cámara y pantalla que amplía textos y objetos y permite cambiar colores y contraste. Los hay portátiles y de sobremesa (telelupas).",
+        "en": "A device with a camera and screen that enlarges text and objects and lets you change colours and contrast. There are portable and desktop models (video magnifiers or CCTVs)."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa electrònica portàtil",
+        "es": "Lupa electrónica portátil",
+        "en": "Portable video magnifier"
+      },
+      "def": {
+        "ca": "Petita pantalla amb càmera que amplia textos i objectes i es pot portar a sobre. Permet canviar l'augment i els colors.",
+        "es": "Pequeña pantalla con cámara que amplía textos y objetos y se puede llevar encima. Permite cambiar el aumento y los colores.",
+        "en": "A small screen with a camera that enlarges text and objects and can be carried around. Magnification and colours can be changed."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Maculopatia miòpica",
+        "es": "Maculopatía miópica",
+        "en": "Myopic maculopathy"
+      },
+      "def": {
+        "ca": "Lesions a la màcula causades per una miopia molt alta. Poden reduir la visió central.",
+        "es": "Lesiones en la mácula causadas por una miopía muy alta. Pueden reducir la visión central.",
+        "en": "Damage to the macula caused by very high myopia. It can reduce central vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Malaltia de Stargardt",
+        "es": "Enfermedad de Stargardt",
+        "en": "Stargardt disease"
+      },
+      "def": {
+        "ca": "Distròfia hereditària de la màcula que sol començar a la infància o la joventut i fa perdre la visió central.",
+        "es": "Distrofia hereditaria de la mácula que suele empezar en la infancia o la juventud y hace perder la visión central.",
+        "en": "An inherited macular dystrophy that usually begins in childhood or youth and causes loss of central vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Marcadors tàctils",
+        "es": "Marcadores táctiles",
+        "en": "Tactile markers"
+      },
+      "def": {
+        "ca": "Punts o adhesius en relleu que es posen en electrodomèstics, comandaments o objectes per trobar-los i fer-los servir pel tacte.",
+        "es": "Puntos o adhesivos en relieve que se ponen en electrodomésticos, mandos u objetos para encontrarlos y usarlos por el tacto.",
+        "en": "Raised dots or stickers placed on appliances, remote controls or objects so they can be found and used by touch."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Metamorfòpsia",
+        "es": "Metamorfopsia",
+        "en": "Metamorphopsia"
+      },
+      "def": {
+        "ca": "Visió deformada: les línies rectes es veuen tortes o ondulades. Pot ser un senyal de malaltia de la màcula i cal consultar-ho.",
+        "es": "Visión deformada: las líneas rectas se ven torcidas u onduladas. Puede ser una señal de enfermedad de la mácula y hay que consultarlo.",
+        "en": "Distorted vision: straight lines look bent or wavy. It can be a sign of macular disease and should be checked."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Microperimetria",
+        "es": "Microperimetría",
+        "en": "Microperimetry"
+      },
+      "def": {
+        "ca": "Prova que mesura la sensibilitat de punts concrets de la màcula i on fixa la mirada la persona. Ajuda a planificar la rehabilitació.",
+        "es": "Prueba que mide la sensibilidad de puntos concretos de la mácula y dónde fija la mirada la persona. Ayuda a planificar la rehabilitación.",
+        "en": "A test that measures the sensitivity of specific points of the macula and where the person fixates. It helps plan rehabilitation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Microscopi o alta adició",
+        "es": "Microscopio o alta adición",
+        "en": "Low vision microscope"
+      },
+      "def": {
+        "ca": "Ulleres amb lents d'alta potència per veure de prop amb augment. Deixen les mans lliures, però cal apropar molt el text.",
+        "es": "Gafas con lentes de alta potencia para ver de cerca con aumento. Dejan las manos libres, pero hay que acercar mucho el texto.",
+        "en": "High-power reading glasses for magnified near vision. They leave the hands free, but the text must be held very close."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Miopia magna",
+        "es": "Miopía magna",
+        "en": "High myopia"
+      },
+      "def": {
+        "ca": "Miopia molt alta (normalment de més de 6 diòptries) que pot anar acompanyada de lesions a la retina i a la màcula, despreniment de retina o glaucoma.",
+        "es": "Miopía muy alta (normalmente de más de 6 dioptrías) que puede ir acompañada de lesiones en la retina y la mácula, desprendimiento de retina o glaucoma.",
+        "en": "Very high short-sightedness (usually over 6 dioptres) that may be accompanied by damage to the retina and macula, retinal detachment or glaucoma."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Moviments oculars de regressió",
+        "es": "Movimientos oculares de regresión",
+        "en": "Regressive eye movements / Regressions"
+      },
+      "def": {
+        "ca": "Salts enrere que fan els ulls durant la lectura per tornar a llegir una part del text. En baixa visió solen ser més freqüents.",
+        "es": "Saltos hacia atrás que hacen los ojos durante la lectura para volver a leer una parte del texto. En baja visión suelen ser más frecuentes.",
+        "en": "Backward jumps the eyes make while reading to go over part of the text again. They tend to be more frequent with low vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Moviments oculars de retorn",
+        "es": "Movimientos oculares de retorno",
+        "en": "Return sweeps / Return eye movements"
+      },
+      "def": {
+        "ca": "Salt que fan els ulls al final d'una línia per anar al començament de la següent. Amb baixa visió és fàcil perdre-s'hi.",
+        "es": "Salto que hacen los ojos al final de una línea para ir al principio de la siguiente. Con baja visión es fácil perderse.",
+        "en": "The jump the eyes make at the end of a line to the start of the next. With low vision it is easy to lose one's place."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Moviments oculars de seguiment",
+        "es": "Movimientos oculares de seguimiento",
+        "en": "Smooth pursuit eye movements"
+      },
+      "def": {
+        "ca": "Moviments suaus dels ulls per seguir un objecte que es mou.",
+        "es": "Movimientos suaves de los ojos para seguir un objeto que se mueve.",
+        "en": "Smooth eye movements used to follow a moving object."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Moviments sacàdics",
+        "es": "Movimientos sacádicos",
+        "en": "Saccadic eye movements"
+      },
+      "def": {
+        "ca": "Salts ràpids dels ulls d'un punt a un altre, com els que es fan en llegir o en buscar alguna cosa.",
+        "es": "Saltos rápidos de los ojos de un punto a otro, como los que se hacen al leer o al buscar algo.",
+        "en": "Quick jumps of the eyes from one point to another, as when reading or searching for something."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Neuropatia òptica hereditària de Leber",
+        "es": "Neuropatía óptica hereditaria de Leber",
+        "en": "Leber hereditary optic neuropathy"
+      },
+      "def": {
+        "ca": "Malaltia hereditària minoritària que danya el nervi òptic i provoca una pèrdua ràpida de la visió central, sovint en persones joves. La visió perifèrica sol conservar-se en part.",
+        "es": "Enfermedad hereditaria minoritaria que daña el nervio óptico y provoca una pérdida rápida de la visión central, a menudo en personas jóvenes. La visión periférica suele conservarse en parte.",
+        "en": "A rare inherited disease that damages the optic nerve and causes rapid loss of central vision, often in young people. Side vision is usually partly preserved."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Neuropatia òptica isquèmica",
+        "es": "Neuropatía óptica isquémica",
+        "en": "Ischaemic optic neuropathy"
+      },
+      "def": {
+        "ca": "Dany del nervi òptic per falta de reg sanguini. Sol causar una pèrdua de visió sobtada en un ull i requereix atenció urgent.",
+        "es": "Daño del nervio óptico por falta de riego sanguíneo. Suele causar una pérdida de visión súbita en un ojo y requiere atención urgente.",
+        "en": "Damage to the optic nerve from a lack of blood supply. It usually causes sudden sight loss in one eye and needs urgent care."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Nistagme",
+        "es": "Nistagmo",
+        "en": "Nystagmus"
+      },
+      "def": {
+        "ca": "Moviment involuntari i repetit dels ulls. Pot reduir l'agudesa visual; sovint hi ha una posició del cap en què els ulls es mouen menys.",
+        "es": "Movimiento involuntario y repetido de los ojos. Puede reducir la agudeza visual; a menudo hay una posición de la cabeza en la que los ojos se mueven menos.",
+        "en": "Involuntary, repetitive movement of the eyes. It can reduce visual acuity; there is often a head position in which the eyes move less."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Notació decimal",
+        "es": "Notación decimal",
+        "en": "Decimal notation"
+      },
+      "def": {
+        "ca": "Manera d'expressar l'agudesa visual amb un nombre decimal, on 1,0 és la referència habitual de visió normal.",
+        "es": "Forma de expresar la agudeza visual con un número decimal, donde 1,0 es la referencia habitual de visión normal.",
+        "en": "A way of recording visual acuity as a decimal number, where 1.0 is the usual reference for normal vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Notació M",
+        "es": "Notación M",
+        "en": "M-notation"
+      },
+      "def": {
+        "ca": "Sistema per indicar la mida d'un text: 1M és la mida que una persona amb visió normal llegeix a 1 metre, semblant a la lletra de diari.",
+        "es": "Sistema para indicar el tamaño de un texto: 1M es el tamaño que una persona con visión normal lee a 1 metro, parecido a la letra de periódico.",
+        "en": "A system for print size: 1M is the size a person with normal sight can read at 1 metre, similar to newspaper print."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Notació N",
+        "es": "Notación N",
+        "en": "N-notation"
+      },
+      "def": {
+        "ca": "Sistema per indicar la mida d'un text en punts tipogràfics: N8 equival a lletra petita i N12 a una lletra còmoda de llegir.",
+        "es": "Sistema para indicar el tamaño de un texto en puntos tipográficos: N8 equivale a letra pequeña y N12 a una letra cómoda de leer.",
+        "en": "A system for print size in typographic points: N8 is small print and N12 is comfortable reading size."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Oclusió arterial de la retina",
+        "es": "Oclusión arterial de la retina",
+        "en": "Retinal artery occlusion"
+      },
+      "def": {
+        "ca": "Bloqueig d'una artèria de la retina que causa una pèrdua de visió sobtada i sense dolor. És una urgència.",
+        "es": "Bloqueo de una arteria de la retina que causa una pérdida de visión súbita y sin dolor. Es una urgencia.",
+        "en": "Blockage of an artery in the retina causing sudden, painless loss of vision. It is an emergency."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Oclusió venosa de la retina",
+        "es": "Oclusión venosa de la retina",
+        "en": "Retinal vein occlusion"
+      },
+      "def": {
+        "ca": "Bloqueig d'una vena de la retina que pot causar hemorràgies i edema a la màcula. Té tractament.",
+        "es": "Bloqueo de una vena de la retina que puede causar hemorragias y edema en la mácula. Tiene tratamiento.",
+        "en": "Blockage of a vein in the retina that can cause bleeding and swelling of the macula. It can be treated."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Oftalmòleg / oftalmòloga",
+        "es": "Oftalmólogo / oftalmóloga",
+        "en": "Ophthalmologist"
+      },
+      "def": {
+        "ca": "Metge o metgessa especialista en malalties dels ulls. Fa el diagnòstic, prescriu tractaments i opera.",
+        "es": "Médico o médica especialista en enfermedades de los ojos. Hace el diagnóstico, prescribe tratamientos y opera.",
+        "en": "A medical doctor specialising in eye diseases, who diagnoses, prescribes treatment and performs surgery."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Opacitat corneal",
+        "es": "Opacidad corneal",
+        "en": "Corneal opacity"
+      },
+      "def": {
+        "ca": "Zona de la còrnia que ha perdut la transparència, per cicatrius, infeccions o malalties, i que fa veure borrós.",
+        "es": "Zona de la córnea que ha perdido la transparencia, por cicatrices, infecciones o enfermedades, y que hace ver borroso.",
+        "en": "An area of the cornea that has lost its clarity through scarring, infection or disease, causing blurred vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Òptic Optometrista",
+        "es": "Óptico Optometrista",
+        "en": "Optometrist"
+      },
+      "def": {
+        "ca": "Professional sanitari que avalua la visió, adapta ulleres, lents de contacte i ajudes de baixa visió, i fa rehabilitació visual.",
+        "es": "Profesional sanitario que evalúa la visión, adapta gafas, lentes de contacto y ayudas de baja visión, y realiza rehabilitación visual.",
+        "en": "A health professional who assesses vision, fits glasses, contact lenses and low vision aids, and provides vision rehabilitation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Optotip",
+        "es": "Optotipo",
+        "en": "Optotype"
+      },
+      "def": {
+        "ca": "Lletra, número o símbol de mida coneguda que es fa servir per mesurar l'agudesa visual.",
+        "es": "Letra, número o símbolo de tamaño conocido que se usa para medir la agudeza visual.",
+        "en": "A letter, number or symbol of known size used to measure visual acuity."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Optotip de Feinbloom",
+        "es": "Optotipo de Feinbloom",
+        "en": "Feinbloom chart"
+      },
+      "def": {
+        "ca": "Carta d'agudesa visual amb números grans, pensada per mesurar la visió a curta distància en persones amb baixa visió.",
+        "es": "Carta de agudeza visual con números grandes, pensada para medir la visión a corta distancia en personas con baja visión.",
+        "en": "An acuity chart with large numbers, designed to measure vision at short distances in people with low vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Orientació i mobilitat",
+        "es": "Orientación y movilidad",
+        "en": "Orientation and mobility"
+      },
+      "def": {
+        "ca": "Conjunt de tècniques per saber on s'és i desplaçar-se amb seguretat: bastó, gos guia, guia vident, rutes i transport.",
+        "es": "Conjunto de técnicas para saber dónde se está y desplazarse con seguridad: bastón, perro guía, guía vidente, rutas y transporte.",
+        "en": "Techniques for knowing where you are and travelling safely: cane, guide dog, sighted guide, routes and transport."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Paraules per minut (ppm)",
+        "es": "Palabras por minuto (ppm)",
+        "en": "Words per minute (wpm)"
+      },
+      "def": {
+        "ca": "Unitat per mesurar la velocitat de lectura.",
+        "es": "Unidad para medir la velocidad de lectura.",
+        "en": "The unit used to measure reading speed."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Percepció de profunditat",
+        "es": "Percepción de profundidad",
+        "en": "Depth perception"
+      },
+      "def": {
+        "ca": "Capacitat de calcular distàncies i relleus, per exemple en baixar escales o servir aigua en un got.",
+        "es": "Capacidad de calcular distancias y relieves, por ejemplo al bajar escaleras o servir agua en un vaso.",
+        "en": "The ability to judge distance and depth, for example when going down stairs or pouring water into a glass."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Pèrdua visual",
+        "es": "Pérdida visual",
+        "en": "Vision loss"
+      },
+      "def": {
+        "ca": "Disminució de la visió, sobtada o progressiva. Si és sobtada, cal anar a urgències.",
+        "es": "Disminución de la visión, súbita o progresiva. Si es súbita, hay que ir a urgencias.",
+        "en": "A decrease in sight, sudden or gradual. Sudden loss needs emergency care."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Polaritat invertida",
+        "es": "Polaridad invertida",
+        "en": "Inverted polarity / Reverse polarity"
+      },
+      "def": {
+        "ca": "Opció de les lupes electròniques i les pantalles per mostrar lletres clares sobre fons fosc.",
+        "es": "Opción de las lupas electrónicas y las pantallas para mostrar letras claras sobre fondo oscuro.",
+        "en": "A setting on video magnifiers and screens that shows light letters on a dark background."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Potència equivalent",
+        "es": "Potencia equivalente",
+        "en": "Equivalent power"
+      },
+      "def": {
+        "ca": "Potència total, en diòptries, d'un sistema de lents o d'una ajuda. Serveix per comparar ajudes diferents.",
+        "es": "Potencia total, en dioptrías, de un sistema de lentes o de una ayuda. Sirve para comparar ayudas distintas.",
+        "en": "The total power, in dioptres, of a lens system or aid. It allows different aids to be compared."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Potència òptica",
+        "es": "Potencia óptica",
+        "en": "Optical power"
+      },
+      "def": {
+        "ca": "Capacitat d'una lent per desviar la llum. Es mesura en diòptries.",
+        "es": "Capacidad de una lente para desviar la luz. Se mide en dioptrías.",
+        "en": "A lens's ability to bend light, measured in dioptres."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Prevenció de caigudes",
+        "es": "Prevención de caídas",
+        "en": "Falls prevention"
+      },
+      "def": {
+        "ca": "Mesures per evitar caigudes: bona il·luminació, retirar obstacles, marcar els graons, agafadors i entrenament en mobilitat.",
+        "es": "Medidas para evitar caídas: buena iluminación, retirar obstáculos, marcar los escalones, asideros y entrenamiento en movilidad.",
+        "en": "Measures to avoid falls: good lighting, clearing obstacles, marking steps, grab rails and mobility training."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Prisma de Fresnel",
+        "es": "Prisma de Fresnel",
+        "en": "Fresnel prism"
+      },
+      "def": {
+        "ca": "Làmina prismàtica fina i adhesiva que s'enganxa a les ulleres. S'utilitza, per exemple, en alguns casos de pèrdua de camp visual o de visió doble.",
+        "es": "Lámina prismática fina y adhesiva que se pega a las gafas. Se usa, por ejemplo, en algunos casos de pérdida de campo visual o de visión doble.",
+        "en": "A thin stick-on prism sheet applied to glasses. It is used, for example, in some cases of visual field loss or double vision."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Prismes de Peli",
+        "es": "Prismas de Peli",
+        "en": "Peli prisms"
+      },
+      "def": {
+        "ca": "Prismes col·locats a la part superior i inferior d'una lent per ampliar la consciència del costat cec en persones amb hemianòpsia.",
+        "es": "Prismas colocados en la parte superior e inferior de una lente para ampliar la conciencia del lado ciego en personas con hemianopsia.",
+        "en": "Prisms placed in the upper and lower parts of a spectacle lens to expand awareness of the blind side in people with hemianopia."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Psicòleg / Psicòloga",
+        "es": "Psicólogo/a",
+        "en": "Psychologist"
+      },
+      "def": {
+        "ca": "Professional que acompanya els aspectes emocionals de la pèrdua de visió: dol, ansietat, autoestima i adaptació a la nova situació.",
+        "es": "Profesional que acompaña los aspectos emocionales de la pérdida de visión: duelo, ansiedad, autoestima y adaptación a la nueva situación.",
+        "en": "A professional who supports the emotional side of sight loss: grief, anxiety, self-esteem and adjusting to the new situation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Psiquiatre / Psiquiatra",
+        "es": "Psiquiatra",
+        "en": "Psychiatrist"
+      },
+      "def": {
+        "ca": "Metge o metgessa especialista en salut mental, que pot diagnosticar i tractar, també amb medicació, trastorns com la depressió.",
+        "es": "Médico o médica especialista en salud mental, que puede diagnosticar y tratar, también con medicación, trastornos como la depresión.",
+        "en": "A medical doctor specialising in mental health who can diagnose and treat conditions such as depression, including with medication."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Qualitat de vida relacionada amb la visió",
+        "es": "Calidad de vida relacionada con la visión",
+        "en": "Vision-related quality of life"
+      },
+      "def": {
+        "ca": "Com afecta la visió el benestar i les activitats de la persona. Es mesura amb qüestionaris i ajuda a valorar els resultats de la rehabilitació.",
+        "es": "Cómo afecta la visión al bienestar y las actividades de la persona. Se mide con cuestionarios y ayuda a valorar los resultados de la rehabilitación.",
+        "en": "How sight affects a person's wellbeing and activities. It is measured with questionnaires and helps assess the results of rehabilitation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Rastreig visual",
+        "es": "Rastreo visual",
+        "en": "Visual scanning"
+      },
+      "def": {
+        "ca": "Tècnica de moure els ulls i el cap de manera ordenada per explorar l'entorn i trobar objectes, molt útil quan falta camp visual.",
+        "es": "Técnica de mover los ojos y la cabeza de forma ordenada para explorar el entorno y encontrar objetos, muy útil cuando falta campo visual.",
+        "en": "A technique of moving the eyes and head systematically to explore the surroundings and find objects, very useful when visual field is lost."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Reconeixement òptic de caràcters",
+        "es": "Reconocimiento óptico de caracteres",
+        "en": "Optical character recognition"
+      },
+      "def": {
+        "ca": "Tecnologia (OCR) que converteix el text d'una foto o d'un document escanejat en text digital que es pot ampliar o escoltar.",
+        "es": "Tecnología (OCR) que convierte el texto de una foto o de un documento escaneado en texto digital que se puede ampliar o escuchar.",
+        "en": "Technology (OCR) that turns text in a photo or scanned document into digital text that can be enlarged or read aloud."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Refracció",
+        "es": "Refracción",
+        "en": "Refraction"
+      },
+      "def": {
+        "ca": "Prova que determina la graduació de les ulleres o lents de contacte. En baixa visió una bona refracció és el primer pas.",
+        "es": "Prueba que determina la graduación de las gafas o lentes de contacto. En baja visión una buena refracción es el primer paso.",
+        "en": "The test that determines the prescription for glasses or contact lenses. In low vision, a careful refraction is the first step."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Rehabilitació visual",
+        "es": "Rehabilitación visual",
+        "en": "Vision rehabilitation"
+      },
+      "def": {
+        "ca": "Procés d'entrenament, guiat per professionals, per aprendre a aprofitar millor la resta visual: tècniques de lectura, visió excèntrica, ús d'ajudes i estratègies per a la vida diària.",
+        "es": "Proceso de entrenamiento, guiado por profesionales, para aprender a aprovechar mejor el resto visual: técnicas de lectura, visión excéntrica, uso de ayudas y estrategias para la vida diaria.",
+        "en": "Training, guided by professionals, to make the best use of residual vision: reading techniques, eccentric viewing, using aids and strategies for daily life."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Reixeta d'Amsler",
+        "es": "Rejilla de Amsler",
+        "en": "Amsler grid"
+      },
+      "def": {
+        "ca": "Quadrícula amb un punt al centre que serveix per detectar a casa línies tortes o taques, signes de problemes a la màcula.",
+        "es": "Cuadrícula con un punto en el centro que sirve para detectar en casa líneas torcidas o manchas, signos de problemas en la mácula.",
+        "en": "A grid with a central dot used at home to spot wavy lines or blank areas, which are signs of macular problems."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Reserva d'agudesa",
+        "es": "Reserva de agudeza",
+        "en": "Acuity reserve"
+      },
+      "def": {
+        "ca": "Marge entre la lletra més petita que es pot llegir i la mida del text que es vol llegir. Amb prou reserva, la lectura és més còmoda i fluida.",
+        "es": "Margen entre la letra más pequeña que se puede leer y el tamaño del texto que se quiere leer. Con suficiente reserva, la lectura es más cómoda y fluida.",
+        "en": "The margin between the smallest print a person can read and the print size they want to read. With enough reserve, reading is more comfortable and fluent."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Reserva de contrast",
+        "es": "Reserva de contraste",
+        "en": "Contrast reserve"
+      },
+      "def": {
+        "ca": "Marge entre el contrast mínim que la persona percep i el contrast del text. Com més reserva, més fàcil és llegir.",
+        "es": "Margen entre el contraste mínimo que la persona percibe y el contraste del texto. Cuanta más reserva, más fácil es leer.",
+        "en": "The margin between the lowest contrast a person can see and the contrast of the text. The more reserve, the easier reading is."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Retinopatia del prematur",
+        "es": "Retinopatía del prematuro",
+        "en": "Retinopathy of prematurity"
+      },
+      "def": {
+        "ca": "Alteració dels vasos de la retina que pot afectar nadons nascuts molt prematurs. Es revisa sistemàticament i té tractament.",
+        "es": "Alteración de los vasos de la retina que puede afectar a bebés nacidos muy prematuros. Se revisa sistemáticamente y tiene tratamiento.",
+        "en": "Abnormal growth of retinal blood vessels that can affect babies born very prematurely. It is routinely screened for and can be treated."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Retinopatia diabètica",
+        "es": "Retinopatía diabética",
+        "en": "Diabetic retinopathy"
+      },
+      "def": {
+        "ca": "Lesió dels vasos sanguinis de la retina causada per la diabetis. Les revisions oculars periòdiques i un bon control de la diabetis ajuden a prevenir-ne la progressió.",
+        "es": "Lesión de los vasos sanguíneos de la retina causada por la diabetes. Las revisiones oculares periódicas y un buen control de la diabetes ayudan a prevenir su progresión.",
+        "en": "Damage to the blood vessels of the retina caused by diabetes. Regular eye examinations and good diabetes control help prevent it from progressing."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Retinosi pigmentària",
+        "es": "Retinosis pigmentaria",
+        "en": "Retinitis pigmentosa"
+      },
+      "def": {
+        "ca": "Grup de malalties hereditàries de la retina. Sovint comença amb dificultat per veure-hi de nit i una reducció progressiva del camp visual perifèric.",
+        "es": "Grupo de enfermedades hereditarias de la retina. A menudo empieza con dificultad para ver de noche y una reducción progresiva del campo visual periférico.",
+        "en": "A group of inherited retinal diseases. It often starts with difficulty seeing at night and a gradual narrowing of the peripheral visual field."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Rivalitat retiniana",
+        "es": "Rivalidad retiniana",
+        "en": "Retinal rivalry"
+      },
+      "def": {
+        "ca": "Situació en què el cervell alterna entre les imatges diferents de cada ull en lloc de combinar-les.",
+        "es": "Situación en la que el cerebro alterna entre las imágenes distintas de cada ojo en lugar de combinarlas.",
+        "en": "When the brain alternates between the different images from each eye instead of combining them."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Sensibilitat a l’enlluernament",
+        "es": "Sensibilidad al deslumbramiento",
+        "en": "Glare sensitivity"
+      },
+      "def": {
+        "ca": "Facilitat per quedar enlluernat amb la llum intensa o els reflexos. Els filtres, les visseres i una bona il·luminació hi ajuden.",
+        "es": "Facilidad para quedar deslumbrado con la luz intensa o los reflejos. Los filtros, las viseras y una buena iluminación ayudan.",
+        "en": "How easily a person is dazzled by bright light or reflections. Filters, visors and good lighting help."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Sensibilitat al contrast",
+        "es": "Sensibilidad al contraste",
+        "en": "Contrast sensitivity"
+      },
+      "def": {
+        "ca": "Capacitat de distingir un objecte del seu fons quan la diferència de lluminositat és petita. És clau per a la vida diària: veure esglaons, rostres o text en paper gris.",
+        "es": "Capacidad de distinguir un objeto de su fondo cuando la diferencia de luminosidad es pequeña. Es clave en la vida diaria: ver escalones, caras o texto en papel gris.",
+        "en": "The ability to tell an object from its background when the difference in brightness is small. It matters a great deal in daily life: seeing steps, faces or text on grey paper."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Substitució sensorial",
+        "es": "Sustitución sensorial",
+        "en": "Sensory substitution"
+      },
+      "def": {
+        "ca": "Fer servir altres sentits, com l'oïda o el tacte, per obtenir informació que normalment arriba per la vista: braille, veu sintètica, senyals sonors.",
+        "es": "Usar otros sentidos, como el oído o el tacto, para obtener información que normalmente llega por la vista: braille, voz sintética, señales sonoras.",
+        "en": "Using other senses, such as hearing or touch, to get information that would normally come through sight: braille, synthetic speech, sound signals."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Suport psicològic",
+        "es": "Apoyo psicológico",
+        "en": "Psychological support"
+      },
+      "def": {
+        "ca": "Acompanyament professional per afrontar l'impacte emocional de la pèrdua de visió, individual o en grup.",
+        "es": "Acompañamiento profesional para afrontar el impacto emocional de la pérdida de visión, individual o en grupo.",
+        "en": "Professional support, individually or in groups, to cope with the emotional impact of sight loss."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Lupa electrònica de sobretaula",
+        "es": "Lupa electrónica de sobremesa",
+        "en": "Desktop video magnifier"
+      },
+      "def": {
+        "ca": "Lupa electrònica amb càmera i pantalla gran fixes sobre una taula, per llegir, escriure o fer manualitats durant estona.",
+        "es": "Lupa electrónica con cámara y pantalla grande fijas sobre una mesa, para leer, escribir o hacer manualidades durante rato.",
+        "en": "A video magnifier with a fixed camera and large screen on a desk, for longer reading, writing or hobbies."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Telemicroscopi o Telelupa",
+        "es": "Telemicroscopio o Telelupa",
+        "en": "Telemicroscope or Near vision telescope"
+      },
+      "def": {
+        "ca": "Telescopi adaptat per veure amb augment a distàncies intermèdies o de prop, per exemple per llegir una partitura o treballar a l'ordinador.",
+        "es": "Telescopio adaptado para ver con aumento a distancias intermedias o cercanas, por ejemplo para leer una partitura o trabajar con el ordenador.",
+        "en": "A telescope adapted for magnified viewing at intermediate or near distances, for example reading music or working at a computer."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Telerehabilitació",
+        "es": "Telerehabilitación",
+        "en": "Telerehabilitation"
+      },
+      "def": {
+        "ca": "Rehabilitació visual feta a distància, per videotrucada o amb aplicacions, amb el seguiment d'un professional.",
+        "es": "Rehabilitación visual realizada a distancia, por videollamada o con aplicaciones, con el seguimiento de un profesional.",
+        "en": "Vision rehabilitation delivered remotely, by video call or with apps, with follow-up from a professional."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Telescopi invertit",
+        "es": "Telescopio invertido",
+        "en": "Reversed telescope / Inverted telescope"
+      },
+      "def": {
+        "ca": "Telescopi fet servir al revés: fa les imatges més petites per encabir més espai al camp visual. S'ha provat en camps visuals molt reduïts.",
+        "es": "Telescopio usado al revés: hace las imágenes más pequeñas para que quepa más espacio en el campo visual. Se ha probado en campos visuales muy reducidos.",
+        "en": "A telescope used the other way round: it makes images smaller so more of the scene fits into the visual field. It has been tried for very narrow fields."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Telescopi manual",
+        "es": "Telescopio manual",
+        "en": "Handheld telescope"
+      },
+      "def": {
+        "ca": "Petit telescopi que s'aguanta amb la mà per veure de lluny, per exemple rètols, números d'autobús o la pissarra.",
+        "es": "Pequeño telescopio que se sostiene con la mano para ver de lejos, por ejemplo letreros, números de autobús o la pizarra.",
+        "en": "A small hand-held telescope for seeing at a distance, for example signs, bus numbers or the board at school."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Sistema biòptic",
+        "es": "Telescopio bióptico",
+        "en": "Bioptic telescope"
+      },
+      "def": {
+        "ca": "Petit telescopi muntat a la part de dalt d'unes ulleres. Es mira per sota per veure-hi normalment i, quan cal, s'abaixa el cap per mirar pel telescopi.",
+        "es": "Pequeño telescopio montado en la parte superior de unas gafas. Se mira por debajo para ver con normalidad y, cuando hace falta, se baja la cabeza para mirar por el telescopio.",
+        "en": "A small telescope mounted at the top of a spectacle lens. The wearer looks under it normally and dips the head to look through it when needed."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ullera acoblada a les lents",
+        "es": "Telescopio montado en gafas",
+        "en": "Spectacle-mounted telescope"
+      },
+      "def": {
+        "ca": "Telescopi fixat a les ulleres que deixa les mans lliures, per exemple per mirar la televisió o una pantalla.",
+        "es": "Telescopio fijado a las gafas que deja las manos libres, por ejemplo para ver la televisión o una pantalla.",
+        "en": "A telescope fixed to glasses that leaves the hands free, for example to watch television or a screen."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ullera de Galileu",
+        "es": "Telescopio de Galileo",
+        "en": "Galilean telescope"
+      },
+      "def": {
+        "ca": "Tipus de telescopi senzill i lleuger, amb imatge dreta. Sol oferir pocs augments i un camp de visió petit.",
+        "es": "Tipo de telescopio sencillo y ligero, con imagen derecha. Suele ofrecer pocos aumentos y un campo de visión pequeño.",
+        "en": "A simple, lightweight type of telescope with an upright image. It usually offers low magnification and a small field of view."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ullera",
+        "es": "Telescopio",
+        "en": "Telescope"
+      },
+      "def": {
+        "ca": "Telescopi: ajuda òptica que amplia les imatges llunyanes.",
+        "es": "Telescopio: ayuda óptica que amplía las imágenes lejanas.",
+        "en": "Telescope: an optical aid that enlarges distant images."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Terapeuta ocupacional",
+        "es": "Terapeuta ocupacional",
+        "en": "Occupational therapist"
+      },
+      "def": {
+        "ca": "Professional que ajuda a fer les activitats del dia a dia amb autonomia, adaptant tècniques, objectes i l'entorn.",
+        "es": "Profesional que ayuda a realizar las actividades del día a día con autonomía, adaptando técnicas, objetos y el entorno.",
+        "en": "A professional who helps people carry out everyday activities independently by adapting techniques, objects and the environment."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Test de Pelli-Robson",
+        "es": "Test de Pelli-Robson",
+        "en": "Pelli-Robson contrast chart"
+      },
+      "def": {
+        "ca": "Carta amb lletres de la mateixa mida que perden contrast a poc a poc. Mesura la sensibilitat al contrast.",
+        "es": "Carta con letras del mismo tamaño que van perdiendo contraste poco a poco. Mide la sensibilidad al contraste.",
+        "en": "A chart of same-size letters that gradually lose contrast. It measures contrast sensitivity."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Test de sensibilitat al contrast",
+        "es": "Test de sensibilidad al contraste",
+        "en": "Contrast sensitivity test"
+      },
+      "def": {
+        "ca": "Prova que mesura el contrast mínim que una persona pot veure. Ajuda a entendre dificultats que l'agudesa visual no mostra.",
+        "es": "Prueba que mide el contraste mínimo que una persona puede ver. Ayuda a entender dificultades que la agudeza visual no muestra.",
+        "en": "A test of the lowest contrast a person can see. It helps explain difficulties that visual acuity does not show."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Test de símbols de Lea",
+        "es": "Test de símbolos de Lea",
+        "en": "Lea Symbols test"
+      },
+      "def": {
+        "ca": "Test d'agudesa visual amb quatre símbols senzills (poma, casa, cercle i quadrat), pensat per a infants petits.",
+        "es": "Test de agudeza visual con cuatro símbolos sencillos (manzana, casa, círculo y cuadrado), pensado para niños pequeños.",
+        "en": "A visual acuity test with four simple symbols (apple, house, circle and square), designed for young children."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Test de visió rudimentària de Berkeley (BRVT)",
+        "es": "Test de visión rudimentaria de Berkeley",
+        "en": "Berkeley Rudimentary Vision Test (BRVT)"
+      },
+      "def": {
+        "ca": "Test per mesurar visions molt baixes, quan no es poden llegir les cartes habituals: detecta formes, contrast i llum.",
+        "es": "Test para medir visiones muy bajas, cuando no se pueden leer las cartas habituales: detecta formas, contraste y luz.",
+        "en": "A test for very low vision, when standard charts cannot be read: it checks for shapes, contrast and light."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Tiflotecnologia",
+        "es": "Tiflotecnología",
+        "en": "Assistive technology for visual impairment / Typhlotechnology"
+      },
+      "def": {
+        "ca": "Conjunt de tècniques, dispositius i programes adaptats perquè les persones amb discapacitat visual puguin fer servir la tecnologia: lectors i magnificadors de pantalla, línies braille, lupes electròniques, etc.",
+        "es": "Conjunto de técnicas, dispositivos y programas adaptados para que las personas con discapacidad visual puedan usar la tecnología: lectores y magnificadores de pantalla, líneas braille, lupas electrónicas, etc.",
+        "en": "Techniques, devices and software that make technology usable for people with sight loss: screen readers and magnifiers, braille displays, electronic magnifiers and so on (known in Spanish and Catalan as 'tiflotecnología')."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Tiposcopi",
+        "es": "Tiposcopio",
+        "en": "Typoscope"
+      },
+      "def": {
+        "ca": "Làmina fosca amb una finestra que deixa veure només una línia de text o un espai per escriure. Redueix els reflexos i ajuda a no perdre's.",
+        "es": "Lámina oscura con una ventana que deja ver solo una línea de texto o un espacio para escribir. Reduce los reflejos y ayuda a no perderse.",
+        "en": "A dark card with a slot that shows just one line of text or a space for writing. It reduces glare and helps keep the place."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ullera de Kepler",
+        "es": "Telescopio de Kepler",
+        "en": "Keplerian telescope"
+      },
+      "def": {
+        "ca": "Tipus de telescopi amb prismes que dona més augment i més camp que el de Galileu, tot i que és més pesant.",
+        "es": "Tipo de telescopio con prismas que da más aumento y más campo que el de Galileo, aunque es más pesado.",
+        "en": "A type of telescope with prisms that gives more magnification and a wider field than a Galilean one, though it is heavier."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Ullera monocular",
+        "es": "Telescopio monocular",
+        "en": "Monocular telescope"
+      },
+      "def": {
+        "ca": "Telescopi per a un sol ull, normalment de mà, per veure detalls de lluny.",
+        "es": "Telescopio para un solo ojo, normalmente de mano, para ver detalles de lejos.",
+        "en": "A telescope for one eye, usually hand-held, for seeing distant details."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Velocitat de lectura",
+        "es": "Velocidad de lectura",
+        "en": "Reading speed"
+      },
+      "def": {
+        "ca": "Quantes paraules es llegeixen per minut. És una mesura útil per valorar si una ajuda o un entrenament funcionen.",
+        "es": "Cuántas palabras se leen por minuto. Es una medida útil para valorar si una ayuda o un entrenamiento funcionan.",
+        "en": "How many words are read per minute. It is a useful measure of whether an aid or training is working."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió borrosa",
+        "es": "Visión borrosa",
+        "en": "Blurred vision"
+      },
+      "def": {
+        "ca": "Visió poc nítida, amb els contorns desdibuixats. Pot tenir moltes causes; si apareix de cop, cal consultar-ho.",
+        "es": "Visión poco nítida, con los contornos difuminados. Puede tener muchas causas; si aparece de golpe, hay que consultarlo.",
+        "en": "Vision that is not sharp, with fuzzy edges. It has many possible causes; if it comes on suddenly, it should be checked."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió central",
+        "es": "Visión central",
+        "en": "Central vision"
+      },
+      "def": {
+        "ca": "Visió del centre del camp visual, la que fem servir per llegir, reconèixer cares i veure detalls. Depèn de la màcula.",
+        "es": "Visión del centro del campo visual, la que usamos para leer, reconocer caras y ver detalles. Depende de la mácula.",
+        "en": "Sight in the centre of the visual field, used for reading, recognising faces and seeing detail. It depends on the macula."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió en túnel",
+        "es": "Visión en túnel",
+        "en": "Tunnel vision"
+      },
+      "def": {
+        "ca": "Visió reduïda a una petita zona central, com si es mirés a través d'un tub. És típica del glaucoma avançat i de la retinosi pigmentària.",
+        "es": "Visión reducida a una pequeña zona central, como si se mirara a través de un tubo. Es típica del glaucoma avanzado y de la retinosis pigmentaria.",
+        "en": "Sight reduced to a small central area, as if looking through a tube. It is typical of advanced glaucoma and retinitis pigmentosa."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió excèntrica",
+        "es": "Visión excéntrica",
+        "en": "Eccentric viewing"
+      },
+      "def": {
+        "ca": "Tècnica que consisteix a mirar lleugerament de costat per fer servir una zona sana de la retina, fora de la part central danyada. S'aprèn en rehabilitació visual.",
+        "es": "Técnica que consiste en mirar ligeramente de lado para usar una zona sana de la retina, fuera de la parte central dañada. Se aprende en rehabilitación visual.",
+        "en": "A technique of looking slightly to one side so that a healthy area of the retina, outside the damaged centre, is used. It is learned in visual rehabilitation."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió funcional",
+        "es": "Visión funcional",
+        "en": "Functional vision"
+      },
+      "def": {
+        "ca": "Com fa servir la persona la seva visió a la vida real, més enllà dels resultats de les proves.",
+        "es": "Cómo usa la persona su visión en la vida real, más allá de los resultados de las pruebas.",
+        "en": "How a person uses their sight in real life, beyond the results of clinical tests."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió perifèrica",
+        "es": "Visión periférica",
+        "en": "Peripheral vision"
+      },
+      "def": {
+        "ca": "La part de la visió que veu els costats, a dalt i a baix mentre mirem al davant. És clau per moure's sense ensopegar. Es perd, per exemple, en el glaucoma avançat i la retinosi pigmentària.",
+        "es": "La parte de la visión que ve los lados, arriba y abajo mientras miramos al frente. Es clave para moverse sin tropezar. Se pierde, por ejemplo, en el glaucoma avanzado y la retinosis pigmentaria.",
+        "en": "The part of vision that sees to the sides, above and below while looking straight ahead. It is key to moving around without tripping. It is lost, for example, in advanced glaucoma and retinitis pigmentosa."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Visió residual o resta visual",
+        "es": "Visión residual o resto visual",
+        "en": "Residual vision"
+      },
+      "def": {
+        "ca": "La visió que es conserva. Amb ajudes, bona il·luminació i entrenament es pot aprofitar molt millor.",
+        "es": "La visión que se conserva. Con ayudas, buena iluminación y entrenamiento se puede aprovechar mucho mejor.",
+        "en": "The vision a person still has. With aids, good lighting and training it can be used much more effectively."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Zoom",
+        "es": "Zoom",
+        "en": "Zoom"
+      },
+      "def": {
+        "ca": "Funció per ampliar la imatge en pantalles, mòbils i lupes electròniques.",
+        "es": "Función para ampliar la imagen en pantallas, móviles y lupas electrónicas.",
+        "en": "A feature that enlarges the image on screens, phones and video magnifiers."
+      },
+      "list": "V6"
+    },
+    {
+      "term": {
+        "ca": "Cocreació",
+        "es": "Cocreación",
+        "en": "Co-creation"
+      },
+      "def": {
+        "ca": "Manera de dissenyar un recurs o un servei amb la participació activa de les persones que l'utilitzaran. En aquest projecte hi participen persones amb baixa visió, professionals i entitats.",
+        "es": "Forma de diseñar un recurso o un servicio con la participación activa de las personas que lo usarán. En este proyecto participan personas con baja visión, profesionales y entidades.",
+        "en": "Designing a resource or service together with the people who will use it. In this project, people with low vision, professionals and organisations take part."
       }
     },
     {
@@ -152,30 +2515,6 @@
     },
     {
       "term": {
-        "ca": "Lupa electrònica",
-        "es": "Lupa electrónica",
-        "en": "Electronic magnifier"
-      },
-      "def": {
-        "ca": "Dispositiu amb càmera i pantalla que amplia textos i objectes i permet canviar colors i contrast. N'hi ha de portàtils i de sobretaula (telelupes).",
-        "es": "Dispositivo con cámara y pantalla que amplía textos y objetos y permite cambiar colores y contraste. Los hay portátiles y de sobremesa (telelupas).",
-        "en": "A device with a camera and screen that enlarges text and objects and lets you change colours and contrast. There are portable and desktop models (video magnifiers or CCTVs)."
-      }
-    },
-    {
-      "term": {
-        "ca": "Magnificador de pantalla",
-        "es": "Magnificador de pantalla",
-        "en": "Screen magnifier"
-      },
-      "def": {
-        "ca": "Programa que amplia una part de la pantalla de l'ordinador o del mòbil. Els sistemes operatius n'inclouen un (Lupa de Windows, Zoom d'Apple, Ampliació d'Android) i també n'hi ha d'específics, com ZoomText.",
-        "es": "Programa que amplía una parte de la pantalla del ordenador o del móvil. Los sistemas operativos incluyen uno (Lupa de Windows, Zoom de Apple, Ampliación de Android) y también los hay específicos, como ZoomText.",
-        "en": "Software that enlarges part of a computer or phone screen. Operating systems include one (Windows Magnifier, Apple Zoom, Android Magnification) and there are dedicated products such as ZoomText."
-      }
-    },
-    {
-      "term": {
         "ca": "Màcula",
         "es": "Mácula",
         "en": "Macula"
@@ -184,66 +2523,6 @@
         "ca": "Zona central de la retina, responsable de la visió detallada i de bona part de la visió dels colors.",
         "es": "Zona central de la retina, responsable de la visión detallada y de buena parte de la visión de los colores.",
         "en": "The central part of the retina, responsible for detailed vision and much of our colour vision."
-      }
-    },
-    {
-      "term": {
-        "ca": "Rehabilitació visual",
-        "es": "Rehabilitación visual",
-        "en": "Visual rehabilitation"
-      },
-      "def": {
-        "ca": "Procés d'entrenament, guiat per professionals, per aprendre a aprofitar millor la resta visual: tècniques de lectura, visió excèntrica, ús d'ajudes i estratègies per a la vida diària.",
-        "es": "Proceso de entrenamiento, guiado por profesionales, para aprender a aprovechar mejor el resto visual: técnicas de lectura, visión excéntrica, uso de ayudas y estrategias para la vida diaria.",
-        "en": "Training, guided by professionals, to make the best use of residual vision: reading techniques, eccentric viewing, using aids and strategies for daily life."
-      }
-    },
-    {
-      "term": {
-        "ca": "Resta visual",
-        "es": "Resto visual",
-        "en": "Residual vision"
-      },
-      "def": {
-        "ca": "La visió que es conserva. Amb ajudes, bona il·luminació i entrenament es pot aprofitar molt millor.",
-        "es": "La visión que se conserva. Con ayudas, buena iluminación y entrenamiento se puede aprovechar mucho mejor.",
-        "en": "The vision a person still has. With aids, good lighting and training it can be used much more effectively."
-      }
-    },
-    {
-      "term": {
-        "ca": "Retinopatia diabètica",
-        "es": "Retinopatía diabética",
-        "en": "Diabetic retinopathy"
-      },
-      "def": {
-        "ca": "Lesió dels vasos sanguinis de la retina causada per la diabetis. Les revisions oculars periòdiques i un bon control de la diabetis ajuden a prevenir-ne la progressió.",
-        "es": "Lesión de los vasos sanguíneos de la retina causada por la diabetes. Las revisiones oculares periódicas y un buen control de la diabetes ayudan a prevenir su progresión.",
-        "en": "Damage to the blood vessels of the retina caused by diabetes. Regular eye examinations and good diabetes control help prevent it from progressing."
-      }
-    },
-    {
-      "term": {
-        "ca": "Retinosi pigmentària",
-        "es": "Retinosis pigmentaria",
-        "en": "Retinitis pigmentosa"
-      },
-      "def": {
-        "ca": "Grup de malalties hereditàries de la retina. Sovint comença amb dificultat per veure-hi de nit i una reducció progressiva del camp visual perifèric.",
-        "es": "Grupo de enfermedades hereditarias de la retina. A menudo empieza con dificultad para ver de noche y una reducción progresiva del campo visual periférico.",
-        "en": "A group of inherited retinal diseases. It often starts with difficulty seeing at night and a gradual narrowing of the peripheral visual field."
-      }
-    },
-    {
-      "term": {
-        "ca": "Sensibilitat al contrast",
-        "es": "Sensibilidad al contraste",
-        "en": "Contrast sensitivity"
-      },
-      "def": {
-        "ca": "Capacitat de distingir un objecte del seu fons quan la diferència de lluminositat és petita. És clau per a la vida diària: veure esglaons, rostres o text en paper gris.",
-        "es": "Capacidad de distinguir un objeto de su fondo cuando la diferencia de luminosidad es pequeña. Es clave en la vida diaria: ver escalones, caras o texto en papel gris.",
-        "en": "The ability to tell an object from its background when the difference in brightness is small. It matters a great deal in daily life: seeing steps, faces or text on grey paper."
       }
     },
     {
@@ -272,30 +2551,6 @@
     },
     {
       "term": {
-        "ca": "Tiflotecnologia",
-        "es": "Tiflotecnología",
-        "en": "Assistive technology for sight loss"
-      },
-      "def": {
-        "ca": "Conjunt de tècniques, dispositius i programes adaptats perquè les persones amb discapacitat visual puguin fer servir la tecnologia: lectors i magnificadors de pantalla, línies braille, lupes electròniques, etc.",
-        "es": "Conjunto de técnicas, dispositivos y programas adaptados para que las personas con discapacidad visual puedan usar la tecnología: lectores y magnificadores de pantalla, líneas braille, lupas electrónicas, etc.",
-        "en": "Techniques, devices and software that make technology usable for people with sight loss: screen readers and magnifiers, braille displays, electronic magnifiers and so on (known in Spanish and Catalan as 'tiflotecnología')."
-      }
-    },
-    {
-      "term": {
-        "ca": "Visió excèntrica",
-        "es": "Visión excéntrica",
-        "en": "Eccentric viewing"
-      },
-      "def": {
-        "ca": "Tècnica que consisteix a mirar lleugerament de costat per fer servir una zona sana de la retina, fora de la part central danyada. S'aprèn en rehabilitació visual.",
-        "es": "Técnica que consiste en mirar ligeramente de lado para usar una zona sana de la retina, fuera de la parte central dañada. Se aprende en rehabilitación visual.",
-        "en": "A technique of looking slightly to one side so that a healthy area of the retina, outside the damaged centre, is used. It is learned in visual rehabilitation."
-      }
-    },
-    {
-      "term": {
         "ca": "WCAG",
         "es": "WCAG",
         "en": "WCAG"
@@ -304,54 +2559,6 @@
         "ca": "Pautes d'accessibilitat per al contingut web del W3C. Defineixen com fer webs que puguin utilitzar totes les persones, incloses les que tenen discapacitat visual o auditiva.",
         "es": "Pautas de accesibilidad para el contenido web del W3C. Definen cómo hacer webs que puedan usar todas las personas, incluidas las que tienen discapacidad visual o auditiva.",
         "en": "The W3C Web Content Accessibility Guidelines. They define how to make websites usable by everyone, including people with visual or hearing impairments."
-      }
-    },
-    {
-      "term": {
-        "ca": "Ceguesa legal",
-        "es": "Ceguera legal",
-        "en": "Legal blindness"
-      },
-      "def": {
-        "ca": "Situació en què la visió està per sota d'uns límits fixats per la llei o per una entitat (a l'ONCE, agudesa visual igual o inferior a 0,1 o camp visual igual o inferior a 10 graus en el millor ull i amb correcció). Moltes persones amb ceguesa legal conserven una mica de visió.",
-        "es": "Situación en la que la visión está por debajo de unos límites fijados por la ley o por una entidad (en la ONCE, agudeza visual igual o inferior a 0,1 o campo visual igual o inferior a 10 grados en el mejor ojo y con corrección). Muchas personas con ceguera legal conservan algo de visión.",
-        "en": "When vision is below limits set by law or by an organisation (for ONCE membership in Spain, visual acuity of 0.1 or less, or a visual field of 10 degrees or less, in the better eye with correction). Many legally blind people still have some sight."
-      }
-    },
-    {
-      "term": {
-        "ca": "Línia braille",
-        "es": "Línea braille",
-        "en": "Braille display"
-      },
-      "def": {
-        "ca": "Aparell que es connecta a l'ordinador o al mòbil i mostra el text de la pantalla en braille, amb punts que pugen i baixen. El fan servir sobretot persones amb ceguesa o molt poca visió.",
-        "es": "Aparato que se conecta al ordenador o al móvil y muestra el texto de la pantalla en braille, con puntos que suben y bajan. Lo usan sobre todo personas con ceguera o muy poca visión.",
-        "en": "A device connected to a computer or phone that shows on-screen text in braille, using pins that move up and down. Used mainly by people who are blind or have very little sight."
-      }
-    },
-    {
-      "term": {
-        "ca": "Fotofòbia",
-        "es": "Fotofobia",
-        "en": "Photophobia (light sensitivity)"
-      },
-      "def": {
-        "ca": "Molèstia o dolor davant la llum, que fa difícil veure-hi amb llum intensa. Els filtres selectius, les viseres i el mode fosc de les pantalles poden ajudar.",
-        "es": "Molestia o dolor ante la luz, que dificulta ver con luz intensa. Los filtros selectivos, las viseras y el modo oscuro de las pantallas pueden ayudar.",
-        "en": "Discomfort or pain caused by light, making it hard to see in bright conditions. Selective filters, peaked caps and dark mode on screens can help."
-      }
-    },
-    {
-      "term": {
-        "ca": "Bastó blanc",
-        "es": "Bastón blanco",
-        "en": "White cane"
-      },
-      "def": {
-        "ca": "Bastó que fan servir les persones amb discapacitat visual per detectar obstacles i perquè els altres sàpiguen que hi veuen poc. Moltes persones amb baixa visió el fan servir només en alguns moments, per exemple de nit.",
-        "es": "Bastón que usan las personas con discapacidad visual para detectar obstáculos y para que los demás sepan que ven poco. Muchas personas con baja visión lo usan solo en algunos momentos, por ejemplo de noche.",
-        "en": "A cane used by people with visual impairment to detect obstacles and to let others know they see poorly. Many people with low vision use it only at certain times, for example at night."
       }
     },
     {
@@ -368,30 +2575,6 @@
     },
     {
       "term": {
-        "ca": "Neuropatia òptica hereditària de Leber",
-        "es": "Neuropatía óptica hereditaria de Leber",
-        "en": "Leber hereditary optic neuropathy (LHON)"
-      },
-      "def": {
-        "ca": "Malaltia hereditària minoritària que danya el nervi òptic i provoca una pèrdua ràpida de la visió central, sovint en persones joves. La visió perifèrica sol conservar-se en part.",
-        "es": "Enfermedad hereditaria minoritaria que daña el nervio óptico y provoca una pérdida rápida de la visión central, a menudo en personas jóvenes. La visión periférica suele conservarse en parte.",
-        "en": "A rare inherited disease that damages the optic nerve and causes rapid loss of central vision, often in young people. Side vision is usually partly preserved."
-      }
-    },
-    {
-      "term": {
-        "ca": "Miopia magna",
-        "es": "Miopía magna",
-        "en": "High (pathological) myopia"
-      },
-      "def": {
-        "ca": "Miopia molt alta (normalment de més de 6 diòptries) que pot anar acompanyada de lesions a la retina i a la màcula, despreniment de retina o glaucoma.",
-        "es": "Miopía muy alta (normalmente de más de 6 dioptrías) que puede ir acompañada de lesiones en la retina y la mácula, desprendimiento de retina o glaucoma.",
-        "en": "Very high short-sightedness (usually over 6 dioptres) that may be accompanied by damage to the retina and macula, retinal detachment or glaucoma."
-      }
-    },
-    {
-      "term": {
         "ca": "Lent intraocular",
         "es": "Lente intraocular",
         "en": "Intraocular lens"
@@ -401,18 +2584,7 @@
         "es": "Lente artificial que se coloca dentro del ojo, normalmente en la operación de catarata, para sustituir el cristalino.",
         "en": "An artificial lens placed inside the eye, usually during cataract surgery, to replace the natural lens."
       }
-    },
-    {
-      "term": {
-        "ca": "Visió perifèrica",
-        "es": "Visión periférica",
-        "en": "Peripheral vision"
-      },
-      "def": {
-        "ca": "La part de la visió que veu els costats, a dalt i a baix mentre mirem al davant. És clau per moure's sense ensopegar. Es perd, per exemple, en el glaucoma avançat i la retinosi pigmentària.",
-        "es": "La parte de la visión que ve los lados, arriba y abajo mientras miramos al frente. Es clave para moverse sin tropezar. Se pierde, por ejemplo, en el glaucoma avanzado y la retinosis pigmentaria.",
-        "en": "The part of vision that sees to the sides, above and below while looking straight ahead. It is key to moving around without tripping. It is lost, for example, in advanced glaucoma and retinitis pigmentosa."
-      }
     }
-  ]
+  ],
+  "list_version": "V6"
 }

@@ -106,6 +106,7 @@ ICONS = {
     "video": '<rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/>',
     "cane": '<path d="M9 3.5a3 3 0 0 1 6 0V21"/><path d="M15 9.5v2M15 14v2" stroke-width="3.2"/>',
     "settings": '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+    "download": '<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/>',
     "external": '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
 }
 
@@ -188,8 +189,8 @@ LOGOS = {
     "generalitat": {"file": "generalitat.png", "w": 600, "h": 151, "name": "Generalitat de Catalunya",
                     "url": {"ca": "https://web.gencat.cat/ca/inici", "es": "https://web.gencat.cat/es/inici",
                             "en": "https://web.gencat.cat/en/inici"}},
-    # Fundació Punt de Vista: logotip de la capçalera de pdvista.org (és l'única versió publicada, 118×90 px)
-    "puntdevista": {"file": "puntdevista.jpg", "w": 118, "h": 90, "name": "Fundació Punt de Vista",
+    # Fundació Punt de Vista: logotip facilitat per l'equip del projecte (PNG transparent, reduït a 600 px)
+    "puntdevista": {"file": "puntdevista.png", "w": 600, "h": 444, "name": "Fundació Punt de Vista",
                     "url": "https://pdvista.org/"},
     # COOOC: logotip oficial de coooc.cat (PNG original de 1988×635, reduït a 600 px)
     "coooc": {"file": "coooc.png", "w": 600, "h": 192,
@@ -281,6 +282,10 @@ def render_team(lang):
         out.append(f'<h2 id="g-{gid}">{esc(group["title"][lang])}</h2>')
         if group.get("intro"):
             out.append(f'<p>{esc(group["intro"][lang])}</p>')
+        if group.get("names"):
+            # Agraïments: només noms, sense fitxa.
+            out.append('<ul class="thanks-list">' + "".join(f"<li>{esc(n)}</li>" for n in group["names"]) + "</ul></section>")
+            continue
         out.append('<ul class="team-grid">')
         for m in group["members"]:
             name = m["name"] if isinstance(m["name"], str) else m["name"][lang]
@@ -318,6 +323,94 @@ def sort_key(s):
     return s.lower().translate(table)
 
 
+# --------------------------------------------------------------------------
+# Calendari de dies mundials (efemèrides)
+# --------------------------------------------------------------------------
+MONTHS = {
+    "ca": ["gener", "febrer", "març", "abril", "maig", "juny", "juliol", "agost", "setembre", "octubre", "novembre", "desembre"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+}
+
+
+def fmt_day(d, lang):
+    m = MONTHS[lang][d.month - 1]
+    if lang == "ca":
+        return f"{d.day} d'{m}" if m[0] in "aeiou" else f"{d.day} de {m}"
+    if lang == "es":
+        return f"{d.day} de {m}"
+    return f"{d.day} {m}"
+
+
+def cal_date(rule, year):
+    """Data d'una efemèride en un any: [mes, dia], [mes, n, dia_setmana] (n=-1: l'últim) o "last-feb"."""
+    if rule == "last-feb":
+        return datetime.date(year, 3, 1) - datetime.timedelta(days=1)
+    if len(rule) == 2:
+        return datetime.date(year, rule[0], rule[1])
+    month, n, wd = rule
+    days = [datetime.date(year, month, d) for d in range(1, 32)
+            if d <= 28 or (datetime.date(year, month, 28) + datetime.timedelta(days=d - 28)).month == month]
+    match = [d for d in days if d.weekday() == wd]
+    return match[n] if n < 0 else match[n - 1]
+
+
+# Comprovació amb les dates de 2026 del document original
+assert cal_date([4, -1, 2], 2026) == datetime.date(2026, 4, 29)
+assert cal_date([5, 3, 3], 2026) == datetime.date(2026, 5, 21)
+assert cal_date([6, 1, 0], 2026) == datetime.date(2026, 6, 1)
+assert cal_date([9, 3, 5], 2026) == datetime.date(2026, 9, 19)
+assert cal_date([9, -1, 6], 2026) == datetime.date(2026, 9, 27)
+assert cal_date([10, 2, 3], 2026) == datetime.date(2026, 10, 8)
+
+
+def render_calendar(lang):
+    data = load_json(SRC / "data" / "calendar.json")
+    head = {"ca": ("Data", "Dia", "Qui el promou"), "es": ("Fecha", "Día", "Quién lo promueve"),
+            "en": ("Date", "Day", "Promoted by")}[lang]
+    today = datetime.date.today()
+    by_month = {}
+    for e in data["entries"]:
+        month = 2 if e["rule"] == "last-feb" else e["rule"][0]
+        by_month.setdefault(month, []).append(e)
+    out = []
+    for month in sorted(by_month):
+        name = MONTHS[lang][month - 1]
+        name = name[0].upper() + name[1:]
+        mid = f"mes-{month:02d}"
+        out.append(f'<section aria-labelledby="{mid}"><h2 id="{mid}">{name}</h2>')
+        out.append(f'<div class="table-wrap"><table class="calendar" aria-labelledby="{mid}"><thead><tr><th scope="col">{head[0]}</th>'
+                   f'<th scope="col">{head[1]}</th><th scope="col">{head[2]}</th></tr></thead><tbody>')
+        items = sorted(by_month[month], key=lambda e: cal_date(e["rule"], today.year))
+        for e in items:
+            if "when" in e:
+                nxt = cal_date(e["rule"], today.year)
+                if nxt < today:
+                    nxt = cal_date(e["rule"], today.year + 1)
+                when = f'{esc(e["when"][lang])}<br><span class="calendar__next">{nxt.year}: {fmt_day(nxt, lang)}</span>'
+            else:
+                when = fmt_day(cal_date(e["rule"], 2026), lang)
+            out.append(f'<tr><td>{when}</td><th scope="row">{esc(e["name"][lang])}</th><td>{esc(e["org"][lang])}</td></tr>')
+        out.append("</tbody></table></div></section>")
+    return "\n".join(out)
+
+
+def render_changelog(lang):
+    data = load_json(SRC / "data" / "changelog.json")
+    out = ['<ol class="changelog">']
+    for e in data["entries"]:
+        d = datetime.date.fromisoformat(e["date"])
+        label = fmt_day(d, lang) + (" de " if lang != "en" else " ") + str(d.year)
+        out.append(f'<li><h2 id="v-{e["date"]}"><time datetime="{e["date"]}">{label}</time></h2><ul>')
+        out += [f"<li>{esc(i[lang])}</li>" for i in e["items"]]
+        out.append("</ul></li>")
+    out.append("</ol>")
+    return "\n".join(out)
+
+
+LAYOUT_IDS = set(re.findall(r'id="([^"{]+)"', (SRC / "templates" / "layout.html").read_text(encoding="utf-8")))
+
+
 def render_glossary(lang):
     data = load_json(SRC / "data" / "glossary.json")
     terms = sorted(data["terms"], key=lambda t: sort_key(t["term"][lang]))
@@ -334,7 +427,12 @@ def render_glossary(lang):
         out.append(f'<h2 class="letter" id="lletra-{letter}">{letter}</h2><dl>')
         for t in items:
             slug = re.sub(r"[^a-z0-9]+", "-", sort_key(t["term"][lang])).strip("-")
-            out.append(f'<dt id="{slug}">{esc(t["term"][lang])}</dt><dd>{esc(t["def"][lang])}</dd>')
+            if slug in LAYOUT_IDS:  # p. ex. «reading-guide» ja és un element de la plantilla
+                slug = "terme-" + slug
+            names = I18N["languages"]
+            tr = " · ".join(f'{names[l]["name"]}: <span lang="{l}">{esc(t["term"][l])}</span>' for l in LANGS if l != lang)
+            out.append(f'<dt id="{slug}">{esc(t["term"][lang])}</dt>'
+                       f'<dd><p class="glossary__tr">{tr}</p><p>{esc(t["def"][lang])}</p></dd>')
         out.append("</dl>")
     out.append("</div>")
     return "\n".join(out)
@@ -482,7 +580,7 @@ def render_footer_lists(lang):
     for k in [k for k in I18N["nav_order"] if PAGES[k].get("area")]:
         zones.append(f'<li><a href="{filename(k, lang)}">{esc(nav[k])}</a></li>')
     project = [f'<li><a href="{filename(k, lang)}">{esc(nav[k])}</a></li>'
-               for k in ["assistant", "about", "project", "team", "glossary", "accessibility", "validation"]]
+               for k in ["assistant", "about", "project", "team", "glossary", "accessibility", "validation", "changelog"]]
     return "\n".join(zones), "\n".join(project)
 
 
@@ -728,6 +826,8 @@ def build_page(layout, lang, key):
     lazy = {
         "team": lambda: render_team(lang),
         "glossary": lambda: render_glossary(lang),
+        "calendar": lambda: render_calendar(lang),
+        "changelog": lambda: render_changelog(lang),
         "zone_cards": lambda: render_zone_cards(lang),
         "subpages": lambda: render_subpages(lang, key),
         "assistant": lambda: render_assistant(lang),
