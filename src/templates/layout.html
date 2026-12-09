@@ -25,7 +25,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="{{root}}assets/js/a11y.js" defer></script>
@@ -101,6 +101,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="0"> {{ui:lvl_0}}</label>
             <label class="choice"><input type="radio" name="sp" value="1"> {{ui:lvl_1}}</label>
             <label class="choice"><input type="radio" name="sp" value="2"> {{ui:lvl_2}}</label>
+          </fieldset>
+          <fieldset class="subgroup">
+            <legend>{{ui:font_title}}</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> {{ui:font_0}}</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">{{ui:font_1}}</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">{{ui:font_2}}</span></label>
           </fieldset>
         </div>
 

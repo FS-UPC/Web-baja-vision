@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Wide</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Extra wide</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Typeface</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recommended)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (wider)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">Your device's typeface</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Shortcuts">
         <ul>
+<li><a class="tool-link" href="search.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a></li>
 <li><a class="tool-link" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Resource assistant</span></a></li>
 <li><a class="tool-link" href="about-us.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>About us</span></a></li>
         </ul>
@@ -315,20 +322,20 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <section aria-labelledby="xarxa">
     <h2 id="xarxa">Who does what</h2>
     <div class="table-wrap">
-      <table>
+      <table role="table">
         <caption>Role of each service in low vision care</caption>
-        <thead>
-          <tr><th scope="col">Professional or service</th><th scope="col">Main role</th></tr>
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">Professional or service</th><th role="columnheader" scope="col">Main role</th></tr>
         </thead>
-        <tbody>
-          <tr><th scope="row">Ophthalmology</th><td>Diagnosis, medical and surgical treatment, monitoring, prognosis and referral.</td></tr>
-          <tr><th scope="row">Low vision optometry</th><td>Functional assessment, refraction, prescribing and fitting optical and electronic aids and filters, training.</td></tr>
-          <tr><th scope="row">Vision rehabilitation</th><td>Training in eccentric viewing, reading, orientation and mobility, daily living skills.</td></tr>
-          <tr><th scope="row">Primary care and nursing</th><td>Detection, risk factor control, falls prevention, early referral.</td></tr>
-          <tr><th scope="row">Social work</th><td>Disability certificate, benefits, long-term care and community resources.</td></tr>
-          <tr><th scope="row">Psychology</th><td>Support adjusting to sight loss, for patients and families.</td></tr>
-          <tr><th scope="row">Education</th><td>Adapting materials and the school environment.</td></tr>
-          <tr><th scope="row">Associations and organisations</th><td>Peer support, assistive technology training, activities and rights advocacy.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Ophthalmology</th><td role="cell" data-label="Main role">Diagnosis, medical and surgical treatment, monitoring, prognosis and referral.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Low vision optometry</th><td role="cell" data-label="Main role">Functional assessment, refraction, prescribing and fitting optical and electronic aids and filters, training.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Vision rehabilitation</th><td role="cell" data-label="Main role">Training in eccentric viewing, reading, orientation and mobility, daily living skills.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Primary care and nursing</th><td role="cell" data-label="Main role">Detection, risk factor control, falls prevention, early referral.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Social work</th><td role="cell" data-label="Main role">Disability certificate, benefits, long-term care and community resources.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Psychology</th><td role="cell" data-label="Main role">Support adjusting to sight loss, for patients and families.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Education</th><td role="cell" data-label="Main role">Adapting materials and the school environment.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional or service" scope="row">Associations and organisations</th><td role="cell" data-label="Main role">Peer support, assistive technology training, activities and rights advocacy.</td></tr>
         </tbody>
       </table>
     </div>

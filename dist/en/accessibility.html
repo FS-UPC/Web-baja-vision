@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Wide</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Extra wide</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Typeface</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recommended)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (wider)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">Your device's typeface</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Shortcuts">
         <ul>
+<li><a class="tool-link" href="search.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a></li>
 <li><a class="tool-link" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Resource assistant</span></a></li>
 <li><a class="tool-link" href="about-us.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>About us</span></a></li>
         </ul>
@@ -210,11 +217,13 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <ul>
       <li>seven colour schemes: automatic; light background (light, black on white, black on yellow); dark background (dark, white on black, yellow on black);</li>
       <li>line spacing and letter and word spacing, each with three levels;</li>
+      <li>typeface: Atkinson Hyperlegible, Verdana or your device's typeface;</li>
       <li>highlighted links, reading guide, large cursor and greyscale;</li>
       <li>stopping animations and motion;</li>
       <li>read-aloud with pause and adjustable speed.</li>
     </ul>
-    <p>The guides in the family area also have a <strong>Listen to this guide</strong> button. Preferences are only saved in your browser. No personal data is collected.</p>
+    <p>The guides in the family area also have a <strong>Listen to this guide</strong> button. Preferences are kept as you move from page to page and are only saved in your browser. No personal data is collected. All the controls work with a keyboard and a screen reader.</p>
+    <p>These tools are an <strong>extra</strong>: the website is designed to be accessible without them, and it also works with the zoom, contrast and reading tools of your browser and operating system.</p>
   </section>
 
   <section aria-labelledby="disseny">
@@ -223,12 +232,14 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
       <li><strong>Contrast:</strong> all text and background combinations have a contrast ratio of at least 7:1.</li>
       <li><strong>System contrast modes:</strong> the website respects Windows, macOS and mobile high-contrast modes without hiding icons, symbols or separators.</li>
       <li><strong>Typeface:</strong> Atkinson Hyperlegible, created by the Braille Institute to make reading easier for people with low vision. The base size is 18 pixels.</li>
-      <li><strong>Zoom:</strong> the website adapts to small screens and can be zoomed to 400% without losing content or scrolling horizontally.</li>
+      <li><strong>Zoom:</strong> the website adapts to small screens and can be zoomed to 400% without losing content or scrolling horizontally. On narrow screens or at high zoom, tables are shown as cards and the decorative illustration on the home page is hidden to make room for the content.</li>
+      <li><strong>Large targets:</strong> buttons and menu links are at least 44 × 44 pixels and well spaced.</li>
       <li><strong>Keyboard:</strong> everything can be done with the keyboard. Focus is highly visible and there is a link to skip straight to the content.</li>
       <li><strong>Screen readers and braille:</strong> landmarks (header, navigation, main content, footer) and sequential h1 to h3 headings without gaps, checked automatically by the publishing system. Tested with VoiceOver, TalkBack, NVDA and braille displays.</li>
-      <li><strong>Images:</strong> all informative images have hand-written alternative text, without relying on automatic AI tools.</li>
+      <li><strong>Images:</strong> all informative images have hand-written alternative text, without relying on automatic AI tools. Decorative images are hidden from screen readers, and tables, charts and infographics also give their data as text.</li>
       <li><strong>Videos:</strong> no video is published without captions, audio description and a full transcript.</li>
       <li><strong>Two clicks:</strong> any section can be reached from the home page in one or two clicks, and the resource assistant goes straight to the content.</li>
+      <li><strong>Several ways to find information:</strong> the menu by category, the home page with three entry points depending on what you need, <a href="search.html">keyword search</a> and the assistant. The assistant does not replace navigation: it only links to reviewed content on this website and does not give medical advice.</li>
       <li><strong>Not just colour:</strong> the three areas are also distinguished by name, number and icon.</li>
       <li><strong>Language:</strong> plain language and “In a nutshell” summaries.</li>
     </ul>

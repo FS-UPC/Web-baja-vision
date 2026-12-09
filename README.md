@@ -44,8 +44,9 @@ El script comprova automàticament: enllaços interns i ancoratges, identificado
 | `src/i18n.json` | Textos de la interfície (menú, panell d'accessibilitat, peu) i noms de fitxer per idioma. |
 | `src/templates/layout.html` | Plantilla comuna: capçalera, panell d'accessibilitat, menú i peu. |
 | `src/assets/css/site.css` | Estils i temes de color (tots els textos amb contrast ≥ 7:1). |
-| `src/assets/js/a11y.js` | Barra i panell d'accessibilitat: mida del text, temes, interlineat i espaiat, guia de lectura, lectura en veu alta. |
+| `src/assets/js/a11y.js` | Barra i panell d'accessibilitat: mida del text, temes, interlineat i espaiat, tipus de lletra, guia de lectura, lectura en veu alta. |
 | `src/assets/js/assistant.js` | Assistent de recursos (cercador tancat sobre els continguts validats, entrada per text o veu). |
+| `src/assets/js/search.js` | Cerca convencional per paraules (pàgina `cerca` / `buscar` / `search`) sobre el mateix índex que l'assistent, inclosos els termes del glossari. |
 | `src/assets/js/features.js` | Guies en àudio, simulador, filtres de testimonis, generador PDF/QR, paquet del pacient i formulari de validació. |
 | `src/assets/js/vendor/qrcode.js` | Generador de codis QR de Kazuhiko Arase (llicència MIT), v1.4.4. |
 | `src/assets/fonts/` | Tipografia Atkinson Hyperlegible allotjada localment (llicència SIL OFL). |

@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Amplio</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Muy amplio</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Tipo de letra</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recomendada)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (más ancha)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">La letra de tu dispositivo</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Accesos directos">
         <ul>
+<li><a class="tool-link" href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></a></li>
 <li><a class="tool-link" href="asistente.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Asistente de recursos</span></a></li>
 <li><a class="tool-link" href="quienes-somos.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>Quiénes somos</span></a></li>
         </ul>
@@ -199,81 +206,81 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <p><a class="btn btn--ghost" href="../assets/docs/calendari-efemerides-v1.pdf" download hreflang="ca"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg><span>Descargar el calendario (PDF en catalán, V1)</span></a></p>
   </aside>
 <section aria-labelledby="mes-01"><h2 id="mes-01">Enero</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-01"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>4 de enero</td><th scope="row">Día Mundial del Braille</th><td>ONU · internacional</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-01"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">4 de enero</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Braille</th><td role="cell" data-label="Quién lo promueve">ONU · internacional</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-02"><h2 id="mes-02">Febrero</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-02"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>26 de febrero</td><th scope="row">Día de la Baja Visión</th><td>SEEBV y FOOT UPC · iniciativa difundida en Cataluña y España</td></tr>
-<tr><td>Último día de febrero<br><span class="calendar__next">2027: 28 de febrero</span></td><th scope="row">Día Mundial de las Enfermedades Raras</th><td>FEDER · incluye las enfermedades oculares raras</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-02"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">26 de febrero</td><th role="rowheader" data-label="Día" scope="row">Día de la Baja Visión</th><td role="cell" data-label="Quién lo promueve">SEEBV y FOOT UPC · iniciativa difundida en Cataluña y España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Último día de febrero<br><span class="calendar__next">2027: 28 de febrero</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de las Enfermedades Raras</th><td role="cell" data-label="Quién lo promueve">FEDER · incluye las enfermedades oculares raras</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-03"><h2 id="mes-03">Marzo</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-03"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>6 de marzo</td><th scope="row">Día Internacional de la Enfermedad de Stargardt</th><td>Acción Visión España · campaña asociativa</td></tr>
-<tr><td>12 de marzo</td><th scope="row">Día Mundial del Glaucoma</th><td>AGAF · conmemoración en España</td></tr>
-<tr><td>23 de marzo</td><th scope="row">Día Mundial de la Optometría</th><td>World Council of Optometry · internacional</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-03"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">6 de marzo</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Enfermedad de Stargardt</th><td role="cell" data-label="Quién lo promueve">Acción Visión España · campaña asociativa</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">12 de marzo</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Glaucoma</th><td role="cell" data-label="Quién lo promueve">AGAF · conmemoración en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">23 de marzo</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Optometría</th><td role="cell" data-label="Quién lo promueve">World Council of Optometry · internacional</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-04"><h2 id="mes-04">Abril</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-04"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>7 de abril</td><th scope="row">Día Mundial de la Salud</th><td>OMS · jornada general, también presente en los calendarios de salud visual</td></tr>
-<tr><td>Último miércoles de abril<br><span class="calendar__next">2027: 28 de abril</span></td><th scope="row">Día Internacional del Perro Guía</th><td>Universidad de Burgos · conmemoración internacional y en España</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-04"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">7 de abril</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Salud</th><td role="cell" data-label="Quién lo promueve">OMS · jornada general, también presente en los calendarios de salud visual</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Último miércoles de abril<br><span class="calendar__next">2027: 28 de abril</span></td><th role="rowheader" data-label="Día" scope="row">Día Internacional del Perro Guía</th><td role="cell" data-label="Quién lo promueve">Universidad de Burgos · conmemoración internacional y en España</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-05"><h2 id="mes-05">Mayo</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-05"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>3 de mayo</td><th scope="row">Día Nacional de la Convención Internacional sobre los Derechos de las Personas con Discapacidad</th><td>CERMI · España; incluye la discapacidad visual</td></tr>
-<tr><td>16 de mayo</td><th scope="row">Día Internacional de la Luz</th><td>UNESCO · jornada vinculada a la óptica y las tecnologías de la luz</td></tr>
-<tr><td>20 de mayo</td><th scope="row">Día Mundial de la Enfermedad de Behçet</th><td>Sociedad Española de Reumatología · patología con afectación ocular</td></tr>
-<tr><td>Tercer jueves de mayo<br><span class="calendar__next">2027: 20 de mayo</span></td><th scope="row">Día Mundial de Concienciación sobre la Accesibilidad</th><td>Global Accessibility Awareness Day</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-05"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">3 de mayo</td><th role="rowheader" data-label="Día" scope="row">Día Nacional de la Convención Internacional sobre los Derechos de las Personas con Discapacidad</th><td role="cell" data-label="Quién lo promueve">CERMI · España; incluye la discapacidad visual</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">16 de mayo</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Luz</th><td role="cell" data-label="Quién lo promueve">UNESCO · jornada vinculada a la óptica y las tecnologías de la luz</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">20 de mayo</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Enfermedad de Behçet</th><td role="cell" data-label="Quién lo promueve">Sociedad Española de Reumatología · patología con afectación ocular</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Tercer jueves de mayo<br><span class="calendar__next">2027: 20 de mayo</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de Concienciación sobre la Accesibilidad</th><td role="cell" data-label="Quién lo promueve">Global Accessibility Awareness Day</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-06"><h2 id="mes-06">Junio</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-06"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>Primer lunes de junio<br><span class="calendar__next">2027: 7 de junio</span></td><th scope="row">Día Mundial de la Ortóptica</th><td>International Orthoptic Association · internacional</td></tr>
-<tr><td>4 de junio</td><th scope="row">Día Mundial de las Tecnologías de Apoyo</th><td>ATscale · internacional; incluye las ayudas para la discapacidad visual</td></tr>
-<tr><td>10 de junio</td><th scope="row">Día Nacional de la Miopía</th><td>Sociedad Oftalmológica de Madrid · España</td></tr>
-<tr><td>13 de junio</td><th scope="row">Día Internacional de Sensibilización sobre el Albinismo</th><td>ONU · internacional</td></tr>
-<tr><td>20 de junio</td><th scope="row">Día de Concienciación sobre el Nistagmo</th><td>Nystagmus Network · campaña internacional de origen británico</td></tr>
-<tr><td>21 de junio</td><th scope="row">Día Internacional de la Aniridia</th><td>Acción Visión España · campaña internacional difundida en España</td></tr>
-<tr><td>27 de junio</td><th scope="row">Día Internacional de la Sordoceguera</th><td>ONU · internacional; también conocido como el día de las personas sordociegas</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-06"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">Primer lunes de junio<br><span class="calendar__next">2027: 7 de junio</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Ortóptica</th><td role="cell" data-label="Quién lo promueve">International Orthoptic Association · internacional</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">4 de junio</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de las Tecnologías de Apoyo</th><td role="cell" data-label="Quién lo promueve">ATscale · internacional; incluye las ayudas para la discapacidad visual</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">10 de junio</td><th role="rowheader" data-label="Día" scope="row">Día Nacional de la Miopía</th><td role="cell" data-label="Quién lo promueve">Sociedad Oftalmológica de Madrid · España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">13 de junio</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de Sensibilización sobre el Albinismo</th><td role="cell" data-label="Quién lo promueve">ONU · internacional</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">20 de junio</td><th role="rowheader" data-label="Día" scope="row">Día de Concienciación sobre el Nistagmo</th><td role="cell" data-label="Quién lo promueve">Nystagmus Network · campaña internacional de origen británico</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">21 de junio</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Aniridia</th><td role="cell" data-label="Quién lo promueve">Acción Visión España · campaña internacional difundida en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">27 de junio</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Sordoceguera</th><td role="cell" data-label="Quién lo promueve">ONU · internacional; también conocido como el día de las personas sordociegas</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-07"><h2 id="mes-07">Julio</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-07"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>23 de julio</td><th scope="row">Día Mundial del Ojo Seco</th><td>ICQO · campaña de salud ocular difundida en España</td></tr>
-<tr><td>23 de julio</td><th scope="row">Día Mundial de la Enfermedad de Sjögren</th><td>Asociación Española de Sjögren · también llamado día del síndrome de Sjögren</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-07"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">23 de julio</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Ojo Seco</th><td role="cell" data-label="Quién lo promueve">ICQO · campaña de salud ocular difundida en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">23 de julio</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Enfermedad de Sjögren</th><td role="cell" data-label="Quién lo promueve">Asociación Española de Sjögren · también llamado día del síndrome de Sjögren</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-08"><h2 id="mes-08">Agosto</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-08"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>17 de agosto</td><th scope="row">Día Internacional de la Enfermedad de Coats</th><td>Consejo de Salubridad General · también recogido en el calendario del Ministerio de Sanidad</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-08"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">17 de agosto</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Enfermedad de Coats</th><td role="cell" data-label="Quién lo promueve">Consejo de Salubridad General · también recogido en el calendario del Ministerio de Sanidad</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-09"><h2 id="mes-09">Septiembre</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-09"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>6 de septiembre</td><th scope="row">Día Mundial del Daltonismo</th><td>Acción Visión España · campaña de sensibilización</td></tr>
-<tr><td>6 de septiembre</td><th scope="row">Día Internacional de la Acromatopsia</th><td>IMSERSO y Acrómates · conmemoración en España</td></tr>
-<tr><td>19 de septiembre</td><th scope="row">Día Europeo de la Neuropatía Óptica Hereditaria de Leber</th><td>ASANOL · Europa y España</td></tr>
-<tr><td>Tercer sábado de septiembre<br><span class="calendar__next">2027: 18 de septiembre</span></td><th scope="row">Día de Concienciación sobre el Síndrome de Usher</th><td>Usher Syndrome Coalition · campaña internacional</td></tr>
-<tr><td>Último fin de semana de septiembre<br><span class="calendar__next">2027: 26 de septiembre</span></td><th scope="row">Día Mundial de la Retina</th><td>Retina International · hay que confirmar la fecha de cada edición</td></tr>
-<tr><td>Último domingo de septiembre<br><span class="calendar__next">2027: 26 de septiembre</span></td><th scope="row">Día Mundial de la Retinosis Pigmentaria</th><td>Es Retina · conmemoración en España</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-09"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">6 de septiembre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Daltonismo</th><td role="cell" data-label="Quién lo promueve">Acción Visión España · campaña de sensibilización</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">6 de septiembre</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de la Acromatopsia</th><td role="cell" data-label="Quién lo promueve">IMSERSO y Acrómates · conmemoración en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">19 de septiembre</td><th role="rowheader" data-label="Día" scope="row">Día Europeo de la Neuropatía Óptica Hereditaria de Leber</th><td role="cell" data-label="Quién lo promueve">ASANOL · Europa y España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Tercer sábado de septiembre<br><span class="calendar__next">2027: 18 de septiembre</span></td><th role="rowheader" data-label="Día" scope="row">Día de Concienciación sobre el Síndrome de Usher</th><td role="cell" data-label="Quién lo promueve">Usher Syndrome Coalition · campaña internacional</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Último fin de semana de septiembre<br><span class="calendar__next">2027: 26 de septiembre</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Retina</th><td role="cell" data-label="Quién lo promueve">Retina International · hay que confirmar la fecha de cada edición</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Último domingo de septiembre<br><span class="calendar__next">2027: 26 de septiembre</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Retinosis Pigmentaria</th><td role="cell" data-label="Quién lo promueve">Es Retina · conmemoración en España</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-10"><h2 id="mes-10">Octubre</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-10"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>1 de octubre</td><th scope="row">Día Mundial de Concienciación sobre el Síndrome de Wolfram</th><td>AFASW · campaña en España; síndrome asociado a atrofia óptica</td></tr>
-<tr><td>3 de octubre</td><th scope="row">Día Internacional de Concienciación sobre el Síndrome de Bardet–Biedl</th><td>ONERO · difusión en España; síndrome con distrofia retiniana</td></tr>
-<tr><td>Segundo jueves de octubre<br><span class="calendar__next">2027: 14 de octubre</span></td><th scope="row">Día Mundial de la Visión</th><td>OMS y Agencia Internacional para la Prevención de la Ceguera (IAPB)</td></tr>
-<tr><td>15 de octubre</td><th scope="row">Día Mundial del Bastón Blanco</th><td>ONCE · autonomía y movilidad de las personas con discapacidad visual</td></tr>
-<tr><td>15 de octubre</td><th scope="row">Día Mundial de la Ambliopía</th><td>Acción Visión España · conmemoración en España</td></tr>
-<tr><td>22 de octubre</td><th scope="row">Día Mundial de la Uveítis</th><td>AUVEA · fecha adoptada por la campaña de la asociación</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-10"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">1 de octubre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de Concienciación sobre el Síndrome de Wolfram</th><td role="cell" data-label="Quién lo promueve">AFASW · campaña en España; síndrome asociado a atrofia óptica</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">3 de octubre</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de Concienciación sobre el Síndrome de Bardet–Biedl</th><td role="cell" data-label="Quién lo promueve">ONERO · difusión en España; síndrome con distrofia retiniana</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">Segundo jueves de octubre<br><span class="calendar__next">2027: 14 de octubre</span></td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Visión</th><td role="cell" data-label="Quién lo promueve">OMS y Agencia Internacional para la Prevención de la Ceguera (IAPB)</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">15 de octubre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Bastón Blanco</th><td role="cell" data-label="Quién lo promueve">ONCE · autonomía y movilidad de las personas con discapacidad visual</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">15 de octubre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Ambliopía</th><td role="cell" data-label="Quién lo promueve">Acción Visión España · conmemoración en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">22 de octubre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Uveítis</th><td role="cell" data-label="Quién lo promueve">AUVEA · fecha adoptada por la campaña de la asociación</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-11"><h2 id="mes-11">Noviembre</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-11"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>10 de noviembre</td><th scope="row">Día Mundial del Queratocono</th><td>National Keratoconus Foundation · campaña internacional</td></tr>
-<tr><td>14 de noviembre</td><th scope="row">Día Mundial de la Diabetes</th><td>ONU · jornada general con campañas sobre las complicaciones oculares</td></tr>
-<tr><td>14 de noviembre</td><th scope="row">Día Mundial de la Retinopatía Diabética</th><td>Colegio de Ópticos Optometristas de la Región de Murcia · denominación divulgativa en España</td></tr>
-<tr><td>16 de noviembre</td><th scope="row">Día de Concienciación sobre el Síndrome de Charles Bonnet</th><td>RNIB · campaña británica de interés para la baja visión</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-11"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">10 de noviembre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial del Queratocono</th><td role="cell" data-label="Quién lo promueve">National Keratoconus Foundation · campaña internacional</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">14 de noviembre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Diabetes</th><td role="cell" data-label="Quién lo promueve">ONU · jornada general con campañas sobre las complicaciones oculares</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">14 de noviembre</td><th role="rowheader" data-label="Día" scope="row">Día Mundial de la Retinopatía Diabética</th><td role="cell" data-label="Quién lo promueve">Colegio de Ópticos Optometristas de la Región de Murcia · denominación divulgativa en España</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">16 de noviembre</td><th role="rowheader" data-label="Día" scope="row">Día de Concienciación sobre el Síndrome de Charles Bonnet</th><td role="cell" data-label="Quién lo promueve">RNIB · campaña británica de interés para la baja visión</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="mes-12"><h2 id="mes-12">Diciembre</h2>
-<div class="table-wrap"><table class="calendar" aria-labelledby="mes-12"><thead><tr><th scope="col">Fecha</th><th scope="col">Día</th><th scope="col">Quién lo promueve</th></tr></thead><tbody>
-<tr><td>3 de diciembre</td><th scope="row">Día Internacional de las Personas con Discapacidad</th><td>ONU · incluye a las personas con discapacidad visual</td></tr>
-<tr><td>3 de diciembre</td><th scope="row">Día Europeo del Síndrome de Marfan</th><td>SIMA · conmemoración en España; incluye las afectaciones oculares</td></tr>
-<tr><td>13 de diciembre</td><th scope="row">Santa Lucía y aniversario de la fundación de la ONCE</th><td>ONCE · celebración tradicional vinculada a las personas ciegas en Cataluña y España</td></tr>
+<div class="table-wrap"><table role="table" class="calendar" aria-labelledby="mes-12"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Fecha</th><th role="columnheader" scope="col">Día</th><th role="columnheader" scope="col">Quién lo promueve</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Fecha">3 de diciembre</td><th role="rowheader" data-label="Día" scope="row">Día Internacional de las Personas con Discapacidad</th><td role="cell" data-label="Quién lo promueve">ONU · incluye a las personas con discapacidad visual</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">3 de diciembre</td><th role="rowheader" data-label="Día" scope="row">Día Europeo del Síndrome de Marfan</th><td role="cell" data-label="Quién lo promueve">SIMA · conmemoración en España; incluye las afectaciones oculares</td></tr>
+<tr role="row"><td role="cell" data-label="Fecha">13 de diciembre</td><th role="rowheader" data-label="Día" scope="row">Santa Lucía y aniversario de la fundación de la ONCE</th><td role="cell" data-label="Quién lo promueve">ONCE · celebración tradicional vinculada a las personas ciegas en Cataluña y España</td></tr>
 </tbody></table></div></section>
 </div>
 

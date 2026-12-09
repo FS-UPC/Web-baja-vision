@@ -15,7 +15,7 @@
   var SIZES = [100, 125, 150, 175, 200, 250, 300];
   var BASE = 112.5; // mida base del document (%), equivalent a 18 px
   var TOGGLES = ["grayscale", "links", "cursor", "motion"];
-  var LEVELS = ["lh", "sp"]; // interlineat i espaiat entre lletres i paraules (0, 1, 2)
+  var LEVELS = ["lh", "sp", "font"]; // interlineat, espaiat entre lletres i paraules, i tipus de lletra (0, 1, 2)
   var root = document.documentElement;
   var T = {};
   try { T = JSON.parse(document.getElementById("ui-strings").textContent); } catch (e) {}

@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Ampli</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Molt ampli</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Tipus de lletra</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recomanada)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (més ampla)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">La lletra del teu dispositiu</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Accessos directes">
         <ul>
+<li><a class="tool-link" href="cerca.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Cerca</span></a></li>
 <li><a class="tool-link" href="assistent.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Assistent de recursos</span></a></li>
 <li><a class="tool-link" href="qui-som.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>Qui som</span></a></li>
         </ul>
@@ -315,20 +322,20 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <section aria-labelledby="xarxa">
     <h2 id="xarxa">Qui fa què</h2>
     <div class="table-wrap">
-      <table>
+      <table role="table">
         <caption>Paper de cada agent en l'atenció a persones amb baixa visió</caption>
-        <thead>
-          <tr><th scope="col">Professional o servei</th><th scope="col">Paper principal</th></tr>
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">Professional o servei</th><th role="columnheader" scope="col">Paper principal</th></tr>
         </thead>
-        <tbody>
-          <tr><th scope="row">Oftalmologia</th><td>Diagnòstic, tractament mèdic i quirúrgic, seguiment de la patologia, informació pronòstica i derivació.</td></tr>
-          <tr><th scope="row">Optometria especialitzada en baixa visió</th><td>Avaluació funcional, refracció, prescripció i adaptació d'ajudes òptiques, electròniques i filtres, entrenament.</td></tr>
-          <tr><th scope="row">Rehabilitació visual</th><td>Entrenament en visió excèntrica, lectura, orientació i mobilitat, habilitats de la vida diària.</td></tr>
-          <tr><th scope="row">Atenció primària i infermeria</th><td>Detecció, control de factors de risc, prevenció de caigudes, derivació precoç.</td></tr>
-          <tr><th scope="row">Treball social</th><td>Certificat de discapacitat, ajuts, dependència i recursos comunitaris.</td></tr>
-          <tr><th scope="row">Psicologia</th><td>Suport en l'adaptació a la pèrdua visual, per al pacient i la família.</td></tr>
-          <tr><th scope="row">Educació</th><td>Adaptació de materials i de l'entorn escolar.</td></tr>
-          <tr><th scope="row">Associacions i entitats</th><td>Suport entre iguals, formació en tiflotecnologia, activitats i defensa de drets.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Oftalmologia</th><td role="cell" data-label="Paper principal">Diagnòstic, tractament mèdic i quirúrgic, seguiment de la patologia, informació pronòstica i derivació.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Optometria especialitzada en baixa visió</th><td role="cell" data-label="Paper principal">Avaluació funcional, refracció, prescripció i adaptació d'ajudes òptiques, electròniques i filtres, entrenament.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Rehabilitació visual</th><td role="cell" data-label="Paper principal">Entrenament en visió excèntrica, lectura, orientació i mobilitat, habilitats de la vida diària.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Atenció primària i infermeria</th><td role="cell" data-label="Paper principal">Detecció, control de factors de risc, prevenció de caigudes, derivació precoç.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Treball social</th><td role="cell" data-label="Paper principal">Certificat de discapacitat, ajuts, dependència i recursos comunitaris.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Psicologia</th><td role="cell" data-label="Paper principal">Suport en l'adaptació a la pèrdua visual, per al pacient i la família.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Educació</th><td role="cell" data-label="Paper principal">Adaptació de materials i de l'entorn escolar.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Professional o servei" scope="row">Associacions i entitats</th><td role="cell" data-label="Paper principal">Suport entre iguals, formació en tiflotecnologia, activitats i defensa de drets.</td></tr>
         </tbody>
       </table>
     </div>

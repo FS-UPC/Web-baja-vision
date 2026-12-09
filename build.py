@@ -408,6 +408,36 @@ def render_changelog(lang):
     return "\n".join(out)
 
 
+def stack_tables(html_text):
+    """Afegeix a cada cel·la l'encapçalament de la seva columna (data-label) i rols ARIA explícits.
+    Així, en pantalles estretes o amb molt de zoom, la CSS pot mostrar cada fila com una fitxa
+    (sense desplaçament horitzontal) i els lectors de pantalla continuen reconeixent la taula."""
+    def one(m):
+        t = m.group(0)
+        heads = [strip_tags(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", (re.search(r"<thead>(.*?)</thead>", t, re.S) or [None, ""])[1], re.S)]
+        if not heads:
+            return t
+        t = re.sub(r"<table\b", '<table role="table"', t, count=1)
+        t = re.sub(r"<(thead|tbody)\b", r'<\1 role="rowgroup"', t)
+        t = re.sub(r"<tr\b", '<tr role="row"', t)
+        t = re.sub(r'(<thead[^>]*>.*?</thead>)', lambda h: re.sub(r"<th\b", '<th role="columnheader"', h.group(1)), t, flags=re.S)
+
+        def row(r):
+            i = [0]
+
+            def cell(c):
+                tag, attrs = c.group(1), c.group(2)
+                label = heads[i[0]] if i[0] < len(heads) else ""
+                i[0] += 1
+                role = "rowheader" if tag == "th" else "cell"
+                return f'<{tag} role="{role}" data-label="{esc(label)}"{attrs}>'
+            return re.sub(r"<(td|th)\b([^>]*)>", cell, r.group(0))
+        t = re.sub(r'(<tbody[^>]*>)(.*?)(</tbody>)',
+                   lambda b: b.group(1) + re.sub(r"<tr\b[^>]*>.*?</tr>", row, b.group(2), flags=re.S) + b.group(3), t, flags=re.S)
+        return t
+    return re.sub(r"<table\b.*?</table>", one, html_text, flags=re.S)
+
+
 LAYOUT_IDS = set(re.findall(r'id="([^"{]+)"', (SRC / "templates" / "layout.html").read_text(encoding="utf-8")))
 
 
@@ -587,6 +617,24 @@ def render_footer_lists(lang):
 # --------------------------------------------------------------------------
 # Eines: assistent, simulador, testimonis, generador de recursos
 # --------------------------------------------------------------------------
+def render_search(lang):
+    ui = I18N["ui"][lang]
+    data = " ".join(f'data-{k.replace("_", "-")}="{esc(ui[k])}"' for k in ["search_none", "search_count", "search_count1"])
+    return f'''<div class="site-search" data-search {data}>
+  <form class="assistant__form" role="search" action="{filename("search", lang)}" method="get">
+    <label class="assistant__label" for="sr-q">{esc(ui["search_label"])}</label>
+    <div class="assistant__row">
+      <input type="search" id="sr-q" name="q" autocomplete="off" spellcheck="true" aria-describedby="sr-hint">
+      <button type="submit" class="btn">{icon("search")}<span>{esc(ui["search_button"])}</span></button>
+    </div>
+    <p class="note" id="sr-hint">{esc(ui["search_hint"])}</p>
+  </form>
+  <p class="site-search__status" id="sr-status" role="status"></p>
+  <ol class="site-search__results" id="sr-results" aria-labelledby="sr-status"></ol>
+  <noscript><p class="note">{esc(ui["search_noscript"])}</p></noscript>
+</div>'''
+
+
 def render_assistant(lang):
     a = load_json(SRC / "data" / "assistant.json")[lang]
     ex = "".join(f'<li><button type="button" class="chip" data-example>{esc(e)}</button></li>' for e in a["examples"])
@@ -757,7 +805,7 @@ def build_page(layout, lang, key):
     header_links = []
     for k in I18N["header_links"]:
         cur = ' aria-current="page"' if k == key else (' aria-current="true"' if k in ancestors(key) else "")
-        ic = {"assistant": "chat", "about": "users"}[k]
+        ic = {"search": "search", "assistant": "chat", "about": "users"}[k]
         header_links.append(f'<li><a class="tool-link" href="{filename(k, lang)}"{cur}>{icon(ic)}<span>{nav[k]}</span></a></li>')
 
     if key == "home":
@@ -789,6 +837,9 @@ def build_page(layout, lang, key):
     if "{{assistant}}" in body:
         scripts.append(f'<script src="{root}assets/js/index-{lang}.js" defer></script>')
         scripts.append(f'<script src="{root}assets/js/assistant.js" defer></script>')
+    if "{{search}}" in body:
+        scripts.append(f'<script src="{root}assets/js/index-{lang}.js" defer></script>')
+        scripts.append(f'<script src="{root}assets/js/search.js" defer></script>')
     if "{{qr_box}}" in body:
         scripts.append(f'<script src="{root}assets/js/vendor/qrcode.js" defer></script>')
 
@@ -827,6 +878,7 @@ def build_page(layout, lang, key):
         "team": lambda: render_team(lang),
         "glossary": lambda: render_glossary(lang),
         "calendar": lambda: render_calendar(lang),
+        "search": lambda: render_search(lang),
         "changelog": lambda: render_changelog(lang),
         "zone_cards": lambda: render_zone_cards(lang),
         "subpages": lambda: render_subpages(lang, key),
@@ -841,7 +893,7 @@ def build_page(layout, lang, key):
         if "{{" + name + "}}" in body:
             extra[name] = fn()
 
-    content = substitute(body, lang, root, extra)
+    content = stack_tables(substitute(body, lang, root, extra))
     CONTENT[(lang, key)] = (meta, content)
     extra["content"] = content
     out = substitute(layout, lang, root, extra)
@@ -859,7 +911,7 @@ def build_page(layout, lang, key):
 # Índex de l'assistent de recursos: corpus tancat amb els continguts validats
 # --------------------------------------------------------------------------
 CONTENT = {}
-NO_INDEX = {"home", "assistant", "pack", "validation"}
+NO_INDEX = {"home", "assistant", "pack", "validation", "search"}
 
 
 def strip_tags(h):
@@ -890,6 +942,12 @@ def build_index(lang):
             snippet = re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0][:220]
             entries.append({"u": f"{filename(key, lang)}#{m.group(1)}", "p": nav[key], "t": title, "z": z, "k": key,
                             "s": snippet, "x": (title + " " + text)[:1600] + " " + kw})
+        # Glossari: cada terme és una entrada pròpia
+        for m in re.finditer(r'<dt id="([^"]+)">(.*?)</dt><dd>(.*?)</dd>', content, flags=re.S):
+            title, text = strip_tags(m.group(2)), strip_tags(m.group(3))
+            definition = strip_tags(re.sub(r'<p class="glossary__tr">.*?</p>', " ", m.group(3), flags=re.S))
+            entries.append({"u": f"{filename(key, lang)}#{m.group(1)}", "p": nav[key], "t": title, "z": z, "k": key,
+                            "s": definition[:220], "x": (title + " " + title + " " + text)[:1600]})
         # Targetes amb identificador propi (p. ex. cada patologia): fragments més precisos
         for m in re.finditer(r'<(li|div|article)[^>]*\bid="([^"]+)"[^>]*>\s*<h3[^>]*>(.*?)</h3>(.*?)</\1>', content, flags=re.S):
             title, text = strip_tags(m.group(3)), strip_tags(m.group(4))

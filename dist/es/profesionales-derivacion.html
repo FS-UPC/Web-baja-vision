@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Amplio</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Muy amplio</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Tipo de letra</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recomendada)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (más ancha)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">La letra de tu dispositivo</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Accesos directos">
         <ul>
+<li><a class="tool-link" href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></a></li>
 <li><a class="tool-link" href="asistente.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Asistente de recursos</span></a></li>
 <li><a class="tool-link" href="quienes-somos.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>Quiénes somos</span></a></li>
         </ul>
@@ -315,20 +322,20 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <section aria-labelledby="xarxa">
     <h2 id="xarxa">Quién hace qué</h2>
     <div class="table-wrap">
-      <table>
+      <table role="table">
         <caption>Papel de cada agente en la atención a personas con baja visión</caption>
-        <thead>
-          <tr><th scope="col">Profesional o servicio</th><th scope="col">Papel principal</th></tr>
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">Profesional o servicio</th><th role="columnheader" scope="col">Papel principal</th></tr>
         </thead>
-        <tbody>
-          <tr><th scope="row">Oftalmología</th><td>Diagnóstico, tratamiento médico y quirúrgico, seguimiento de la patología, información pronóstica y derivación.</td></tr>
-          <tr><th scope="row">Optometría especializada en baja visión</th><td>Evaluación funcional, refracción, prescripción y adaptación de ayudas ópticas, electrónicas y filtros, entrenamiento.</td></tr>
-          <tr><th scope="row">Rehabilitación visual</th><td>Entrenamiento en visión excéntrica, lectura, orientación y movilidad, habilidades de la vida diaria.</td></tr>
-          <tr><th scope="row">Atención primaria y enfermería</th><td>Detección, control de factores de riesgo, prevención de caídas, derivación precoz.</td></tr>
-          <tr><th scope="row">Trabajo social</th><td>Certificado de discapacidad, ayudas, dependencia y recursos comunitarios.</td></tr>
-          <tr><th scope="row">Psicología</th><td>Apoyo en la adaptación a la pérdida visual, para el paciente y la familia.</td></tr>
-          <tr><th scope="row">Educación</th><td>Adaptación de materiales y del entorno escolar.</td></tr>
-          <tr><th scope="row">Asociaciones y entidades</th><td>Apoyo entre iguales, formación en tiflotecnología, actividades y defensa de derechos.</td></tr>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Oftalmología</th><td role="cell" data-label="Papel principal">Diagnóstico, tratamiento médico y quirúrgico, seguimiento de la patología, información pronóstica y derivación.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Optometría especializada en baja visión</th><td role="cell" data-label="Papel principal">Evaluación funcional, refracción, prescripción y adaptación de ayudas ópticas, electrónicas y filtros, entrenamiento.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Rehabilitación visual</th><td role="cell" data-label="Papel principal">Entrenamiento en visión excéntrica, lectura, orientación y movilidad, habilidades de la vida diaria.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Atención primaria y enfermería</th><td role="cell" data-label="Papel principal">Detección, control de factores de riesgo, prevención de caídas, derivación precoz.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Trabajo social</th><td role="cell" data-label="Papel principal">Certificado de discapacidad, ayudas, dependencia y recursos comunitarios.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Psicología</th><td role="cell" data-label="Papel principal">Apoyo en la adaptación a la pérdida visual, para el paciente y la familia.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Educación</th><td role="cell" data-label="Papel principal">Adaptación de materiales y del entorno escolar.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Profesional o servicio" scope="row">Asociaciones y entidades</th><td role="cell" data-label="Papel principal">Apoyo entre iguales, formación en tiflotecnología, actividades y defensa de derechos.</td></tr>
         </tbody>
       </table>
     </div>

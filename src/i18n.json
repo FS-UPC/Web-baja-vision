@@ -173,6 +173,11 @@
       "es": "paquete-recursos",
       "en": "resource-pack"
     },
+    "search": {
+      "ca": "cerca",
+      "es": "buscar",
+      "en": "search"
+    },
     "assistant": {
       "ca": "assistent",
       "es": "asistente",
@@ -241,6 +246,7 @@
       "pro_training": "Formació i especialització",
       "pro_specialists": "Especialistes en baixa visió",
       "pack": "El teu paquet de recursos",
+      "search": "Cerca",
       "assistant": "Assistent de recursos",
       "about": "Qui som",
       "project": "El projecte",
@@ -271,6 +277,7 @@
       "pro_training": "Formación y especialización",
       "pro_specialists": "Especialistas en baja visión",
       "pack": "Tu paquete de recursos",
+      "search": "Buscar",
       "assistant": "Asistente de recursos",
       "about": "Quiénes somos",
       "project": "El proyecto",
@@ -301,6 +308,7 @@
       "pro_training": "Training and specialisation",
       "pro_specialists": "Low vision specialists",
       "pack": "Your resource pack",
+      "search": "Search",
       "assistant": "Resource assistant",
       "about": "About us",
       "project": "The project",
@@ -398,6 +406,10 @@
       "theme_group_light": "Fons clar",
       "lh_title": "Espai entre línies",
       "sp_title": "Espai entre lletres i paraules",
+      "font_title": "Tipus de lletra",
+      "font_0": "Atkinson Hyperlegible (recomanada)",
+      "font_1": "Verdana (més ampla)",
+      "font_2": "La lletra del teu dispositiu",
       "lvl_0": "Normal",
       "lvl_1": "Ampli",
       "lvl_2": "Molt ampli",
@@ -412,7 +424,14 @@
       "footer_more": "Més informació",
       "subpages_title": "Què hi trobaràs",
       "zone_enter": "Entra a l'espai",
-      "logo_partner_coooc": "Amb la col·laboració del Col·legi Oficial d'Òptics Optometristes de Catalunya (COOOC)"
+      "logo_partner_coooc": "Amb la col·laboració del Col·legi Oficial d'Òptics Optometristes de Catalunya (COOOC)",
+      "search_label": "Què busques?",
+      "search_button": "Cerca",
+      "search_hint": "Escriu una o més paraules, per exemple «lupa», «glaucoma» o «bastó blanc». Cerca a tots els continguts de la web i al glossari.",
+      "search_none": "No hem trobat res amb «{q}». Prova amb una altra paraula o fes servir el menú per categories.",
+      "search_count": "{n} resultats per a «{q}»",
+      "search_count1": "1 resultat per a «{q}»",
+      "search_noscript": "La cerca necessita JavaScript. Pots fer servir el menú per categories o l'índex de cada pàgina."
     },
     "es": {
       "skip": "Saltar al contenido principal",
@@ -500,6 +519,10 @@
       "theme_group_light": "Fondo claro",
       "lh_title": "Espacio entre líneas",
       "sp_title": "Espacio entre letras y palabras",
+      "font_title": "Tipo de letra",
+      "font_0": "Atkinson Hyperlegible (recomendada)",
+      "font_1": "Verdana (más ancha)",
+      "font_2": "La letra de tu dispositivo",
       "lvl_0": "Normal",
       "lvl_1": "Amplio",
       "lvl_2": "Muy amplio",
@@ -514,7 +537,14 @@
       "footer_more": "Más información",
       "subpages_title": "Qué encontrarás",
       "zone_enter": "Entrar en el espacio",
-      "logo_partner_coooc": "Con la colaboración del Col·legi Oficial d'Òptics Optometristes de Catalunya (COOOC)"
+      "logo_partner_coooc": "Con la colaboración del Col·legi Oficial d'Òptics Optometristes de Catalunya (COOOC)",
+      "search_label": "¿Qué buscas?",
+      "search_button": "Buscar",
+      "search_hint": "Escribe una o más palabras, por ejemplo «lupa», «glaucoma» o «bastón blanco». Busca en todos los contenidos de la web y en el glosario.",
+      "search_none": "No hemos encontrado nada con «{q}». Prueba con otra palabra o usa el menú por categorías.",
+      "search_count": "{n} resultados para «{q}»",
+      "search_count1": "1 resultado para «{q}»",
+      "search_noscript": "La búsqueda necesita JavaScript. Puedes usar el menú por categorías o el índice de cada página."
     },
     "en": {
       "skip": "Skip to main content",
@@ -602,6 +632,10 @@
       "theme_group_light": "Light background",
       "lh_title": "Line spacing",
       "sp_title": "Letter and word spacing",
+      "font_title": "Typeface",
+      "font_0": "Atkinson Hyperlegible (recommended)",
+      "font_1": "Verdana (wider)",
+      "font_2": "Your device's typeface",
       "lvl_0": "Normal",
       "lvl_1": "Wide",
       "lvl_2": "Extra wide",
@@ -616,10 +650,18 @@
       "footer_more": "More information",
       "subpages_title": "What you will find",
       "zone_enter": "Go to this area",
-      "logo_partner_coooc": "With the collaboration of the Official College of Opticians and Optometrists of Catalonia (COOOC)"
+      "logo_partner_coooc": "With the collaboration of the Official College of Opticians and Optometrists of Catalonia (COOOC)",
+      "search_label": "What are you looking for?",
+      "search_button": "Search",
+      "search_hint": "Type one or more words, for example \"magnifier\", \"glaucoma\" or \"white cane\". It searches all the website's content and the glossary.",
+      "search_none": "Nothing found for \"{q}\". Try another word or use the menu to browse by category.",
+      "search_count": "{n} results for \"{q}\"",
+      "search_count1": "1 result for \"{q}\"",
+      "search_noscript": "Search needs JavaScript. You can use the menu to browse by category, or the contents list on each page."
     }
   },
   "header_links": [
+    "search",
     "assistant",
     "about"
   ]

@@ -2,6 +2,36 @@
   "_nota": "Historial de canvis de la web. Afegiu una entrada nova a dalt de tot a cada publicació (data AAAA-MM-DD i una frase per canvi en els tres idiomes). Si s'incorpora un recurs de l'equip, indiqueu-ne la versió.",
   "entries": [
     {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "ca": "Portada: nou bloc «Què necessites ara?» amb tres entrades segons la situació (diagnòstic recent, recursos, familiars i professionals).",
+          "es": "Portada: nuevo bloque «¿Qué necesitas ahora?» con tres entradas según la situación (diagnóstico reciente, recursos, familiares y profesionales).",
+          "en": "Home page: new \"What do you need right now?\" block with three entry points by situation (recent diagnosis, resources, families and professionals)."
+        },
+        {
+          "ca": "Nova pàgina de cerca per paraules, a més del menú per categories i de l'assistent. També troba els termes del glossari.",
+          "es": "Nueva página de búsqueda por palabras, además del menú por categorías y del asistente. También encuentra los términos del glosario.",
+          "en": "New keyword search page, alongside the category menu and the assistant. It also finds glossary terms."
+        },
+        {
+          "ca": "Panell d'accessibilitat: nova opció per triar el tipus de lletra.",
+          "es": "Panel de accesibilidad: nueva opción para elegir el tipo de letra.",
+          "en": "Accessibility panel: new typeface option."
+        },
+        {
+          "ca": "Mòbil i zoom alt: les taules es mostren com a fitxes, sense desplaçament horitzontal.",
+          "es": "Móvil y zoom alto: las tablas se muestran como fichas, sin desplazamiento horizontal.",
+          "en": "Mobile and high zoom: tables are shown as cards, with no horizontal scrolling."
+        },
+        {
+          "ca": "Declaració d'accessibilitat ampliada amb els suggeriments de l'especialista en accessibilitat.",
+          "es": "Declaración de accesibilidad ampliada con las sugerencias del especialista en accesibilidad.",
+          "en": "Accessibility statement expanded with the accessibility specialist's suggestions."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "items": [
         {

@@ -131,6 +131,9 @@
 :root.lh-2 { --lh: 2.3; --para-gap: 2em; }
 :root.sp-1 { --ls: 0.12em; --ws: 0.16em; }
 :root.sp-2 { --ls: 0.18em; --ws: 0.3em; }
+/* Tipus de lletra: 0 = Atkinson Hyperlegible (per defecte), 1 = Verdana (ampla i oberta), 2 = la lletra del sistema */
+:root.font-1 { --font: "Verdana", "DejaVu Sans", "Tahoma", sans-serif; }
+:root.font-2 { --font: system-ui, -apple-system, "Segoe UI", "Roboto", "Noto Sans", sans-serif; }
 :root.opt-grayscale .site-header,
 :root.opt-grayscale main,
 :root.opt-grayscale .site-footer { filter: grayscale(1); }
@@ -356,6 +359,7 @@ main { display: block; padding-bottom: 3rem; }
 .hero__kicker { font-weight: 700; color: var(--muted); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; }
 .hero h1 { margin-top: 0.2em; }
 .hero__art { color: var(--primary); max-width: 22rem; justify-self: center; width: 100%; }
+@media (max-width: 40em) { .hero__art { display: none; } }
 .hero .btn-row { margin-top: 1.5rem; }
 
 /* Targetes de les tres zones */
@@ -464,6 +468,21 @@ caption { text-align: left; font-weight: 700; padding: 0.75rem 1rem; caption-sid
 th, td { text-align: left; vertical-align: top; padding: 0.7rem 1rem; border-top: 1px solid var(--border-soft); }
 thead th { background: var(--surface-2); border-top: 0; }
 tbody th { font-weight: 700; }
+/* Pantalles estretes o zoom alt (p. ex. 400 %): cada fila es mostra com una fitxa, sense desplaçament horitzontal.
+   Les cel·les porten data-label i rols ARIA (afegits en compilar) perquè la taula no perdi la semàntica. */
+@media (max-width: 40em) {
+  .table-wrap { overflow-x: visible; border: 0; }
+  .table-wrap table, .table-wrap table[role] { min-width: 0; }
+  .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .table-wrap tbody, .table-wrap tr, .table-wrap tbody td, .table-wrap tbody th { display: block; width: auto !important; }
+  .table-wrap caption { display: block; border-radius: var(--radius); margin-bottom: 0.75rem; }
+  .table-wrap tbody tr { border: 2px solid var(--border-soft); border-radius: var(--radius); margin-bottom: 0.75rem; background: var(--bg); }
+  .table-wrap tbody td, .table-wrap tbody th { border-top: 0; padding: 0.35rem 1rem; }
+  .table-wrap tbody tr > :first-child { padding-top: 0.75rem; }
+  .table-wrap tbody tr > :last-child { padding-bottom: 0.75rem; }
+  .table-wrap [data-label]::before { content: attr(data-label); display: block; font-size: 0.85em; font-weight: 700; color: var(--muted); }
+  .table-wrap [data-label=""]::before { content: none; }
+}
 .calendar { table-layout: fixed; }
 .calendar th:first-child, .calendar td:first-child { width: 28%; }
 .calendar th:last-child, .calendar td:last-child { width: 36%; }
@@ -744,3 +763,26 @@ legend { font-weight: 700; padding: 0 0.3rem; }
   .qr-box__code { width: 4cm; height: 4cm; }
   .sheet__more a::after { content: ""; }
 }
+
+/* ---------- Cerca convencional ---------- */
+.site-search__status { font-weight: 700; font-size: 1.15rem; margin-top: 1.5rem; }
+.site-search__results { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.75rem; max-width: var(--measure); }
+.site-search__results > li + li { margin-top: 0; }
+.site-search__item { border: 2px solid var(--border-soft); border-left: 6px solid var(--zone, var(--primary)); border-radius: var(--radius); padding: 0.9rem 1.25rem; background: var(--bg); }
+.site-search__item h3 { margin: 0 0 0.25rem; font-size: 1.15rem; }
+.site-search__item p { margin: 0.25rem 0 0; }
+.site-search__where { font-size: 0.9em; font-weight: 700; color: var(--muted); }
+
+/* ---------- Portada: «Què necessites ara?» (tres entrades segons la necessitat) ---------- */
+.needs-section { padding-bottom: 0; }
+.needs { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.needs > li + li { margin-top: 0; }
+.need { --zone: var(--z-pat); display: flex; flex-direction: column; border: 2px solid var(--border); border-left: 8px solid var(--zone); border-radius: var(--radius); background: var(--bg); }
+.need[data-zone="fam"] { --zone: var(--z-fam); }
+.need__main { display: flex; gap: 0.75rem; align-items: flex-start; margin: 0; padding: 1rem 1.25rem; color: var(--text); text-decoration: none; }
+a.need__main strong { color: var(--link, var(--primary)); text-decoration: underline; text-underline-offset: 0.15em; }
+a.need__main:hover strong { text-decoration-thickness: 3px; }
+.need__main svg { flex: none; width: 1.5em; height: 1.5em; margin-top: 0.1em; color: var(--zone); }
+.need__main strong { display: block; font-size: 1.15rem; line-height: 1.35; }
+.need__sub { display: block; color: var(--muted); margin-top: 0.25rem; }
+.need__links { margin: 0; padding: 0 1.25rem 1rem 3.5rem; font-weight: 700; }

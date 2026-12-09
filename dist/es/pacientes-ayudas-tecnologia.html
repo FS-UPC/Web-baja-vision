@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Amplio</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Muy amplio</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Tipo de letra</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recomendada)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (más ancha)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">La letra de tu dispositivo</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Accesos directos">
         <ul>
+<li><a class="tool-link" href="buscar.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></a></li>
 <li><a class="tool-link" href="asistente.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Asistente de recursos</span></a></li>
 <li><a class="tool-link" href="quienes-somos.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>Quiénes somos</span></a></li>
         </ul>
@@ -277,15 +284,15 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <h2 id="apps">Apps para el día a día</h2>
     <p class="prose">Directorio orientativo de aplicaciones que las personas participantes usan o han recomendado. No hacemos publicidad ni hemos verificado su funcionamiento en todos los móviles; búscalas en la tienda de aplicaciones de tu teléfono. Revisado: noviembre de 2026.</p>
     <div class="table-wrap">
-      <table>
+      <table role="table">
         <caption>Aplicaciones útiles para personas con baja visión o ceguera</caption>
-        <thead><tr><th scope="col">Para qué</th><th scope="col">Ejemplos</th><th scope="col">Cómo funciona</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Leer textos y describir imágenes con IA</th><td>Seeing AI, Envision AI, Lookout (Android), Be My Eyes (función Be My AI)</td><td>Haces una foto o apuntas con la cámara y la app lee el texto o describe lo que hay.</td></tr>
-          <tr><th scope="row">Ayuda de una persona voluntaria</th><td>Be My Eyes</td><td>Una persona voluntaria ve lo que enfoca tu cámara y te lo explica por videollamada.</td></tr>
-          <tr><th scope="row">Ampliar y mejorar el contraste</th><td>Lupa del iPhone, lupa de Android</td><td>Usa la cámara como lupa, con luz y filtros de color.</td></tr>
-          <tr><th scope="row">Orientarse por la calle</th><td>Lazarillo, Google Maps con indicaciones de voz</td><td>Indica por voz dónde estás, las calles y los lugares cercanos.</td></tr>
-          <tr><th scope="row">Accesibilidad del móvil</th><td>VoiceOver, TalkBack, Seleccionar para pronunciar</td><td>Leen la pantalla en voz alta. Ya vienen instalados.</td></tr>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Para qué</th><th role="columnheader" scope="col">Ejemplos</th><th role="columnheader" scope="col">Cómo funciona</th></tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" data-label="Para qué" scope="row">Leer textos y describir imágenes con IA</th><td role="cell" data-label="Ejemplos">Seeing AI, Envision AI, Lookout (Android), Be My Eyes (función Be My AI)</td><td role="cell" data-label="Cómo funciona">Haces una foto o apuntas con la cámara y la app lee el texto o describe lo que hay.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Para qué" scope="row">Ayuda de una persona voluntaria</th><td role="cell" data-label="Ejemplos">Be My Eyes</td><td role="cell" data-label="Cómo funciona">Una persona voluntaria ve lo que enfoca tu cámara y te lo explica por videollamada.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Para qué" scope="row">Ampliar y mejorar el contraste</th><td role="cell" data-label="Ejemplos">Lupa del iPhone, lupa de Android</td><td role="cell" data-label="Cómo funciona">Usa la cámara como lupa, con luz y filtros de color.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Para qué" scope="row">Orientarse por la calle</th><td role="cell" data-label="Ejemplos">Lazarillo, Google Maps con indicaciones de voz</td><td role="cell" data-label="Cómo funciona">Indica por voz dónde estás, las calles y los lugares cercanos.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="Para qué" scope="row">Accesibilidad del móvil</th><td role="cell" data-label="Ejemplos">VoiceOver, TalkBack, Seleccionar para pronunciar</td><td role="cell" data-label="Cómo funciona">Leen la pantalla en voz alta. Ya vienen instalados.</td></tr>
         </tbody>
       </table>
     </div>

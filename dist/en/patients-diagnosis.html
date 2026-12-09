@@ -26,7 +26,7 @@ if(!p){try{p=JSON.parse(localStorage.getItem("bvx-prefs"))}catch(e){}}
 p=(p&&typeof p==="object")?p:{};if(p.spacing&&p.lh==null){p.lh=1;p.sp=1}window.__bvxPrefs=p;
 if([100,125,150,175,200,250,300].indexOf(p.size)>=0)d.style.fontSize=(112.5*p.size/100)+"%";
 if(/^[a-z-]+$/.test(p.theme||""))d.setAttribute("data-theme",p.theme);
-if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);
+if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classList.add("sp-"+p.sp);if(p.font===1||p.font===2)d.classList.add("font-"+p.font);
 ["grayscale","links","cursor","motion"].forEach(function(t){if(p[t])d.classList.add("opt-"+t)})})();
 </script>
 <script src="../assets/js/a11y.js" defer></script>
@@ -103,6 +103,12 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
             <label class="choice"><input type="radio" name="sp" value="1"> Wide</label>
             <label class="choice"><input type="radio" name="sp" value="2"> Extra wide</label>
           </fieldset>
+          <fieldset class="subgroup">
+            <legend>Typeface</legend>
+            <label class="choice"><input type="radio" name="font" value="0"> Atkinson Hyperlegible (recommended)</label>
+            <label class="choice"><input type="radio" name="font" value="1"> <span style="font-family:Verdana,'DejaVu Sans',sans-serif">Verdana (wider)</span></label>
+            <label class="choice"><input type="radio" name="font" value="2"> <span style="font-family:system-ui,sans-serif">Your device's typeface</span></label>
+          </fieldset>
         </div>
 
         <fieldset class="a11y-group">
@@ -154,6 +160,7 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
     <div class="header-tools">
       <nav class="tool-links" aria-label="Shortcuts">
         <ul>
+<li><a class="tool-link" href="search.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a></li>
 <li><a class="tool-link" href="assistant.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Resource assistant</span></a></li>
 <li><a class="tool-link" href="about-us.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5M13.5 13.6a5.5 5.5 0 0 1 8 5.4"/></svg><span>About us</span></a></li>
         </ul>
@@ -255,16 +262,16 @@ if(p.lh===1||p.lh===2)d.classList.add("lh-"+p.lh);if(p.sp===1||p.sp===2)d.classL
   <section aria-labelledby="mites" data-listen>
     <h2 id="mites">Myths and facts</h2>
     <div class="table-wrap">
-      <table>
+      <table role="table">
         <caption>Common misconceptions about low vision</caption>
-        <thead><tr><th scope="col">People say…</th><th scope="col">The facts</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">“Using my eyes a lot will wear them out.”</th><td>No. Reading close up, with a magnifier or close to the screen does not make the condition worse. If you get tired, rest.</td></tr>
-          <tr><th scope="row">“Nothing more can be done.”</th><td>Even when a condition has no cure, aids, rehabilitation, technology and support make daily life much better.</td></tr>
-          <tr><th scope="row">“Anyone with a white cane is totally blind.”</th><td>No. Many people with low vision see partly and use a cane only at night, in unfamiliar places or in poor light.</td></tr>
-          <tr><th scope="row">“If she can read her phone, she sees fine.”</th><td>You can have good central vision and a very narrow field at the same time, so you may trip or walk into doors.</td></tr>
-          <tr><th scope="row">“With a positive attitude you can do anything.”</th><td>Not quite. Some things will be harder or need doing differently. Saying so is not being negative.</td></tr>
-          <tr><th scope="row">“Aids are for older people.”</th><td>Aids and technology are useful at any age, including for study and work.</td></tr>
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">People say…</th><th role="columnheader" scope="col">The facts</th></tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“Using my eyes a lot will wear them out.”</th><td role="cell" data-label="The facts">No. Reading close up, with a magnifier or close to the screen does not make the condition worse. If you get tired, rest.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“Nothing more can be done.”</th><td role="cell" data-label="The facts">Even when a condition has no cure, aids, rehabilitation, technology and support make daily life much better.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“Anyone with a white cane is totally blind.”</th><td role="cell" data-label="The facts">No. Many people with low vision see partly and use a cane only at night, in unfamiliar places or in poor light.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“If she can read her phone, she sees fine.”</th><td role="cell" data-label="The facts">You can have good central vision and a very narrow field at the same time, so you may trip or walk into doors.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“With a positive attitude you can do anything.”</th><td role="cell" data-label="The facts">Not quite. Some things will be harder or need doing differently. Saying so is not being negative.</td></tr>
+          <tr role="row"><th role="rowheader" data-label="People say…" scope="row">“Aids are for older people.”</th><td role="cell" data-label="The facts">Aids and technology are useful at any age, including for study and work.</td></tr>
         </tbody>
       </table>
     </div>
