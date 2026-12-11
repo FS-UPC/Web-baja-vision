@@ -303,7 +303,10 @@ main:focus { outline: none; }
 .a11y-panel__intro { margin-bottom: 1rem; color: var(--muted); }
 .a11y-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .a11y-group { margin: 0; padding: 1rem; border: 1px solid var(--border-soft); border-radius: var(--radius); background: var(--bg); min-width: 0; }
-.a11y-group legend, .a11y-group__title { font-weight: 700; font-size: 1.05rem; padding: 0 0.25rem; margin-bottom: 0.25rem; }
+.a11y-group legend, .a11y-group__title { font-weight: 700; font-size: 1.05rem; padding: 0; margin-bottom: 0.25rem; }
+/* Per defecte, el navegador dibuixa la llegenda damunt de la vora del fieldset: la fem flotar perquè quedi a dins de la caixa */
+fieldset.a11y-group > legend { float: left; width: 100%; }
+fieldset.a11y-group > legend ~ * { clear: left; }
 .a11y-group p { margin-bottom: 0.5rem; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 .size-value { font-weight: 700; min-width: 4ch; text-align: center; }
